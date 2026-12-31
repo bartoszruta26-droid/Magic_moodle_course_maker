@@ -166,9 +166,24 @@ Shraim i wsp. [11] uporządkowali wcześniej uzgodnione cechy i wykorzystali por
 
 **Warsztat:** wybierz spośród neutralnych opisów dokumentów A, B i C ten, który zawiera lepsze wskazanie pochodzenia informacji. W fikcyjnych parach A/B, A/C, B/C dwóch oceniających uzgodniło odpowiednio trzy i dwa rozstrzygnięcia zgodne z wzorcową kartą (3/3 oraz 2/3). Ustal, że trzy pytania i dwóch oceniających oznaczają sześć odpowiedzi, ale tylko trzy porównywane pary. Zgodność ocen nie jest trafnością kliniczną. Nie przeprowadzaj badania, nie wywołuj bólu i nie dobieraj leczenia.
 
+## 3.9. Stacja K. Grupowanie statystyczne a znaczenie kliniczne
+
+Hodges i wsp. [12] analizowali dane 350 osób z przewlekłym bólem mięśniowo-szkieletowym uczestniczących w programie leczenia bólu. Dane najlepiej opisano za pomocą trzech skupień; przyporządkowanie wykazywało 82% zgodności z klasyfikacją dokonaną przez doświadczonego klinicystę. Autorzy analizowali także możliwość współwystępowania różnych typów bólu. Skupienie statystyczne jest wynikiem sposobu reprezentacji dostępnych cech, nie bezpośrednio zaobserwowanym mechanizmem biologicznym. Zgodność z klinicystą nie zastępuje walidacji względem niezależnego punktu odniesienia ani oceny przydatności klinicznej w nowych populacjach.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MB55 | Trzy skupienia uznano za trzy wykluczające się przyczyny. | Zachowaj możliwość współwystępowania. |
+| MB56 | Zgodność z klasyfikacją klinicysty nazwano bezpośrednim pomiarem mechanizmu. | Wskaż przedmiot porównania. |
+| MB57 | Kohortę programu leczenia uznano za reprezentację wszystkich ludzi. | Ogranicz zakres uogólnienia. |
+| MB58 | Zgodność zbiorową przypisano każdej podgrupie. | Sprawdź odrębne wyniki. |
+| MB59 | Grupowanie nazwano dowodem przewagi określonej terapii. | Rozróżnij klasyfikację i ocenę efektów. |
+| MB60 | Przykład ma posłużyć diagnozowaniu uczestników. | Użyj wyłącznie fikcyjnych danych. |
+
+**Warsztat:** przygotuj 20 kart abstrakcyjnych figur, opisanych neutralnymi kategoriami A, B i C przez dwa zespoły. Załóż 16 zgodnych par (80%). Sprawdź, czy same 80% określa zgodność osobno dla każdej kategorii — odpowiedź: nie, potrzebna jest tabela przypisań. Nie jest to analiza bólu ani dane kliniczne. Nie wykonuj prób i nie dobieraj leczenia.
+
 ## 4. Ćwiczenie interaktywne H5P
 
-[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H, I i J. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
+[Otwórz pakiet H5P do importu w środowisku testowym](h5p/04_04_cztery_pola_opisu_mechanizmow_bolu.h5p). Czterostopniowa animacja wprowadza schemat opisu. Trzy pytania wyboru sprawdzają rozpoznawanie nieuprawnionego wniosku, brakujących danych i różnicy między stanem dokumentacji a stanem klinicznym. Alternatywą są tabele ze stacji A, C, D, E, F, G, H, I, J i K. Pakiet nie został jeszcze uruchomiony w docelowym Moodle.
 
 ## Źródła
 
@@ -191,5 +206,7 @@ Shraim i wsp. [11] uporządkowali wcześniej uzgodnione cechy i wykorzystali por
 10. Bilika P, Nijs J, Billis E i wsp. Applying Nociplastic Pain Criteria in Chronic Musculoskeletal Conditions: A Vignette Study. J Clin Med. 2025;14(4):1179. [PMID 40004711](https://pubmed.ncbi.nlm.nih.gov/40004711/), DOI 10.3390/jcm14041179. Odczyt 31.12.2026; parafraza bez reprodukcji winiet lub kryteriów.
 
 11. Shraim MA i wsp. Towards a tool to discriminate between pain mechanistic descriptors: expert ranking of clinical features and allocation of weights using a forced choice paradigm. Pain. 2026;167(7):1669–1682. [PMID 42048572](https://pubmed.ncbi.nlm.nih.gov/42048572/), DOI 10.1097/j.pain.0000000000003979. EN, odczyt 31.12.2026. Parafraza autorska; bez reprodukcji kryteriów i wag.
+
+12. Hodges PW i wsp. Toward Validation of Clinical Measures to Discriminate Between Nociceptive, Neuropathic, and Nociplastic Pain: Cluster Analysis of a Cohort With Chronic Musculoskeletal Pain. Clin J Pain. 2025;41:e1281. [PMID 40035192](https://pubmed.ncbi.nlm.nih.gov/40035192/), DOI 10.1097/AJP.0000000000001281. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji kryteriów.
 
 Wymagana niezależna recenzja kliniczna i pedagogiczna. Grafika i przypadki autorskie; nie wykorzystują danych pacjentów.
