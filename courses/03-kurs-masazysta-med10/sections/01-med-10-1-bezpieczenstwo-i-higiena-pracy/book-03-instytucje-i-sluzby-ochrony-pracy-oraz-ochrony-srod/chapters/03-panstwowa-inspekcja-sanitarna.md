@@ -149,9 +149,24 @@ W tekście jednolitym ustawy o PIS z 2024 r. [12] art. 23 odnosi się do kontrol
 
 **Symulacja:** porównaj dwie fikcyjne metryki aktów prawnych. Wskaż nazwę, datę, wersję, status wskazanego artykułu i elementy wymagające weryfikacji. Nie przygotowuj rozstrzygnięcia administracyjnego, nie wykorzystuj realnych danych. H5P pozostaje powiązany.
 
+## 4.7. Pracownia I — nadzór zapobiegawczy i bieżący
+
+W tekście jednolitym ustawy o PIS z 2024 r. [14] art. 3 wymienia działania związane z zapobiegawczym nadzorem sanitarnym, m.in. zagadnienia planowania przestrzennego, dokumentacji projektowej i dopuszczenia określonych obiektów do użytku. Art. 4 odnosi się do kontroli przestrzegania wymagań higienicznych i zdrowotnych w ramach nadzoru bieżącego. Nie oznacza to, że każdy projekt gabinetu wymaga identycznego zestawu czynności albo że wcześniejsze uzgodnienia zastępują odpowiedzialność za późniejsze funkcjonowanie stanowiska. Konkretna sytuacja wymaga ustalenia aktualnych przepisów, charakteru działalności i właściwości organu. W ćwiczeniu nie wystawia się dokumentów w imieniu instytucji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS49 | Projekt wyposażenia nazwano wynikiem kontroli działającej placówki. | Rozdziel plan i stan faktyczny. |
+| PS50 | Dawne uzgodnienie uznano za dowód aktualnej zgodności. | Zapisz datę i zakres potwierdzenia. |
+| PS51 | Jeden rodzaj działalności przyjęto za wzór dla wszystkich. | Sprawdź właściwe wymagania. |
+| PS52 | Wewnętrzny rejestr nazwano decyzją inspektora. | Zachowaj źródło dokumentu. |
+| PS53 | Nieustalony status zastąpiono potwierdzeniem. | Oznacz niewiadomą. |
+| PS54 | Realne zagrożenie ma czekać na etap projektu. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** opracuj opis trzech fikcyjnych zapisów: planowane wyposażenie, uzgodnienie o określonym zakresie i późniejsza obserwacja. Wskaż ich daty, źródła, status oraz pytanie wymagające wyjaśnienia. Nie oceniaj realnego lokalu ani nie wysyłaj dokumentów. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS48. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
+[H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS54. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
 
 Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompetencji. Błąd polegający na przypisaniu sobie władzy urzędowej lub opóźnianiu pomocy wymaga ponownego omówienia. Docelowo 2500–3500 słów, minimum połowa poświęcona praktyce dokumentacyjnej. Materiał nie nadaje kwalifikacji państwowej ani nie zastępuje rzeczywistego szkolenia BHP.
 
@@ -176,6 +191,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 
 12. Ustawa o PIS, art. 23–24. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text/T/D20240416L.pdf#page=14), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany.
 13. Ustawa o PIS, [historyczny tekst Dz.U. 1998 poz. 575](https://eli.gov.pl/api/acts/DU/1998/575/text.html), odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+14. Ustawa o PIS, art. 3–4. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
