@@ -1,0 +1,8 @@
+flowchart TD
+ A["Podejrzenie RZS u dorosłego"] --> B{"Utrzymujące się niewyjaśnione zapalenie błony maziowej?"}
+ B -->|Tak| C["Skieruj bez czekania na serologię"]
+ B -->|Nie| D["Oceń inne przyczyny i ustal kontrolę"]
+ C --> E{"Drobne stawy rąk lub stóp, więcej niż jeden staw lub zwłoka co najmniej 3 miesiące do zgłoszenia?"}
+ E -->|Tak| F["Pilne skierowanie także przy ujemnym RF i anty-CCP"]
+ E -->|Nie| G["Konsultacja specjalistyczna"]
+ D -->|Nowy obrzęk| B
