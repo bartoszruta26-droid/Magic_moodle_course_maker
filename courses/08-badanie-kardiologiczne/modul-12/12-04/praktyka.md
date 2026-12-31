@@ -56,14 +56,31 @@ Wytyczne ESC z 2023 r. dotyczące kardiomiopatii [2] rozróżniają ocenę fenot
 
 **Warsztat:** przygotuj trzy modelowe metryki bez nazwisk, sekwencji DNA i danych rodzinnych. W pierwszej odnotowano jedynie fenotyp, w drugiej nieustalone znaczenie wariantu, w trzeciej plan konsultacji. Wskaż, której informacji brakuje i kto jest kompetentny do jej rozstrzygnięcia. Nie interpretuj rzeczywistych badań ani nie proponuj testowania osób, procedur czy terapii.
 
+## Stanowisko D. Alert urządzenia i potwierdzony zapis rytmu
+
+W wytycznych ESC z 2024 r. dotyczących migotania przedsionków [3] rozróżnia się rozwiązania rejestrujące EKG i urządzenia wykorzystujące inne sygnały, np. fotopletyzmografię. Sygnał optyczny i elektryczny mają odmienne znaczenie. Alert generowany przez urządzenie przesiewowe nie ustanawia samodzielnie rozpoznania migotania przedsionków; wytyczne wskazują potrzebę potwierdzenia na podstawie odpowiedniego zapisu EKG ocenionego przez lekarza. Nie należy utożsamiać braku powiadomienia z pewnym brakiem zaburzeń rytmu. W ćwiczeniu nie wykonujemy rejestracji, nie interpretujemy rzeczywistych przebiegów i nie podejmujemy decyzji o leczeniu.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| DS13 | Powiadomienie z urządzenia optycznego nazwano zapisem EKG. | Rozróżnij rodzaje sygnałów. |
+| DS14 | Alert został przepisany jako potwierdzone rozpoznanie. | Zachowaj status i potrzebę właściwej oceny. |
+| DS15 | W raporcie nie podano daty zdarzenia. | Nie zastępuj nieznanego czasu datą odczytania wiadomości. |
+| DS16 | Brak powiadomienia uznano za wykluczenie każdej arytmii. | Zachowaj ograniczenia metody i czasu obserwacji. |
+| DS17 | Wstępny opis automatyczny nazwano weryfikacją lekarza. | Oznacz odrębne źródła i etapy. |
+| DS18 | Rzeczywiste nagłe zagrożenie ma czekać na odczyt urządzenia. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki, w których oznaczysz rodzaj sygnału, czas, status potwierdzenia i ograniczenie. Rozdziel opis alertu od zweryfikowanego raportu. Wśród 12 kart osiem zawiera nazwę metody i pięć potwierdzony czas; oba pola mają cztery. Kompletność obu: 4/12 = 33,3%; co najmniej jedno: 9/12 = 75%. To wskaźnik kompletności dokumentacji, nie skuteczności wykrywania arytmii. Nie wykorzystuj realnych danych urządzeń ani nie dokonuj interpretacji klinicznej.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS12. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS18. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
 1. Richards S, Aziz N, Bale S i wsp. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the ACMG and AMP. Genet Med. 2015;17(5):405–424. [PMID 25741868](https://pubmed.ncbi.nlm.nih.gov/25741868/), DOI 10.1038/gim.2015.30. Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przy rzeczywistym zastosowaniu sprawdzić aktualne specyfikacje i właściwe wytyczne; niezależna recenzja kliniczna otwarta.
 
 2. Arbelo E i wsp. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44:3503–3626. [Wytyczne, rozdział 6.8](https://academic.oup.com/eurheartj/article/44/37/3503/7246608), DOI 10.1093/eurheartj/ehad194. Odczyt 31.12.2026, EN; parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
+
+3. Van Gelder IC, Rienstra M, Bunting KV i wsp. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with EACTS. Eur Heart J. 2024;45:3314–3414. [Wytyczne, rozdziały 3.2 i 10](https://academic.oup.com/eurheartj/article/45/36/3314/7738779), DOI 10.1093/eurheartj/ehae176. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Sprawdzić aktualizacje przed użyciem.
