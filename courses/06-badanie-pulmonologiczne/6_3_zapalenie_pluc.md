@@ -89,7 +89,7 @@ Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapale
 
 **Warsztat:** w 25 fikcyjnych raportach 18 wskazuje datę, 17 źródło, 13 obie informacje; kompletność obu pól: 52%, tylko data: pięć, tylko źródło: cztery, żadne: trzy. Nie są to dane z badania [6]. Opracuj krótką notę z trzema perspektywami i ograniczeniami porównania. Nie badaj osób, nie interpretuj indywidualnych wyników klinicznych, nie zmieniaj leczenia.
 
-[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP12. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP18. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
 
 ## 7.1. Stacja F — ustępowanie objawów a powrót do codzienności
 
@@ -106,6 +106,21 @@ W badaniu Marrie i wsp. [7] uczestniczyło 399 osób leczonych ambulatoryjnie z 
 
 **Warsztat:** przygotuj dwa fikcyjne opisy tego samego okresu: relację o funkcjonowaniu i zapis z konsultacji. Oddziel czas, źródło, wynik i ograniczenie. Nie odtwarzaj skali badawczej ani nie ustalaj terminu powrotu do aktywności. H5P pozostaje powiązany.
 
+## 7.2. Stacja G — wyniki zgłaszane przez pacjentów po hospitalizacji
+
+Przegląd systematyczny [8] dotyczący powrotu do zdrowia dorosłych hospitalizowanych z powodu pozaszpitalnego zapalenia płuc opisywał między innymi utrzymywanie się zgłaszanych dolegliwości i ograniczeń funkcjonalnych. W dwóch badaniach po czterech tygodniach od wypisu odsetki osób z ograniczeniem funkcji wynosiły od 18% do 51%, natomiast w trzech pracach mediany powrotu do zwyczajowych aktywności mieściły się między 15 i 28 dniami. Są to zakresy wartości raportowanych w odrębnych projektach, nie przedział ufności wspólnego oszacowania ani harmonogram powrotu do sprawności konkretnej osoby. Wyniki przeglądu mogą obejmować wcześniejsze publikacje i przed sumowaniem prób wymagają analizy pokrywania się danych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP13 | Zakres 18–51% nazwano przedziałem ufności. | Rozróżnij zakres między badaniami i niepewność estymacji. |
+| ZP14 | Dwie publikacje opisano jako dwie osoby. | Zachowaj jednostki syntezy. |
+| ZP15 | Medianę uznano za termin powrotu każdej osoby. | Oddziel miarę grupową od indywidualnego przebiegu. |
+| ZP16 | Brak dolegliwości w jednej domenie utożsamiono z pełną sprawnością. | Zachowaj odrębne punkty końcowe. |
+| ZP17 | Wnioski przeglądu przedstawiono jako zalecenie odstawienia leczenia. | Nie modyfikuj terapii na podstawie tych danych. |
+| ZP18 | Realne nagłe pogorszenie ma czekać na planową obserwację. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj fikcyjną notatkę rozróżniającą datę wypisu, źródło relacji, stopień ograniczenia funkcjonalnego według opisu i status dalszego kontaktu. Nie odtwarzaj skal ani nie ustalaj terminu powrotu do pracy. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -119,3 +134,5 @@ Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu 
 6. Bruns AHW, Oosterheert JJ, El Moussaoui R, Opmeer BC, Hoepelman AIM, Prins JM. Pneumonia recovery; discrepancies in perspectives of the radiologist, physician and patient. J Gen Intern Med. 2010;25(3):203–206. [PMID 19967464](https://pubmed.ncbi.nlm.nih.gov/19967464/); [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2839328/). DOI 10.1007/s11606-009-1182-7. Odczyt 31.12.2026; odsyłacz bez reprodukcji, autorskie ćwiczenia.
 
 7. Marrie TJ, Beecroft MD, Herman-Gnjidic Z. Resolution of symptoms in patients with community-acquired pneumonia treated on an ambulatory basis. J Infect. 2004;49(4):302–309. [PMID 15474628](https://pubmed.ncbi.nlm.nih.gov/15474628/), DOI 10.1016/j.jinf.2003.11.013. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Patient-reported outcome measures in the recovery of adults hospitalised with community-acquired pneumonia: a systematic review. [PMID 30635298](https://pubmed.ncbi.nlm.nih.gov/30635298/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
