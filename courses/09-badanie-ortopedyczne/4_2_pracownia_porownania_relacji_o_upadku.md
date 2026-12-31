@@ -186,6 +186,21 @@ Ganz i wsp. [11] uwzględnili sześć badań porównujących retrospektywne wspo
 
 **Ćwiczenie:** w modelowych 50 zdarzeniach rejestru 40 zostało przywołanych w relacji, a 10 nie. Udział zgodnych zgłoszeń to 80% przy założeniu tego odniesienia; sama ta liczba nie określa swoistości. Zapisz ograniczenia, nie oceniaj wiarygodności osoby jako cechy charakteru. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
 
+## Pracownia M — odróżnienie przerwania obserwacji od braku zdarzenia
+
+Demiris, Chaudhuri i Thompson [12] badali użyteczność konkretnego urządzenia wykrywającego upadki w codziennym otoczeniu starszych osób. Spośród 18 uczestników osiem ukończyło czteromiesięczną obserwację. Zebrano 38 wywiadów, a zgłaszane trudności obejmowały fałszywe alarmy oraz niewygodę związaną z noszeniem urządzenia. Badanie dotyczyło doświadczenia użytkowników, a nie potwierdzania rodzaju obrażeń. W dokumentacji ćwiczeniowej należy odróżnić czas objęty obserwacją od okresu bez danych. Uczestnik może nie chcieć korzystać z określonej technologii; nie wolno utożsamiać tego z brakiem współpracy ani dowodem, że nic się nie wydarzyło.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| A67 | Brak zapisu po rezygnacji z urządzenia nazwano brakiem zdarzeń. | Oznacz okres bez obserwacji. |
+| A68 | Osiem osób ukończyło badanie; pozostałych dziesięć uznano za osoby bez upadku. | Nie wnioskuj o zdarzeniach z ukończenia obserwacji. |
+| A69 | Liczbę wywiadów utożsamiono z liczbą uczestników. | Rozdziel jednostki analizy. |
+| A70 | Fałszywy alarm wpisano jako potwierdzony uraz. | Zachowaj status niepotwierdzony. |
+| A71 | Dyskomfort osoby zlekceważono jako nieistotny. | Uwzględnij jej preferencje i dostępność narzędzia. |
+| A72 | W realnym zagrożeniu oczekuje się na odpowiedź urządzenia. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** oblicz 8/18 ≈ 44,4% jako udział osób kończących obserwację w tej próbie. Nie nazywaj go skutecznością urządzenia. W fikcyjnym formularzu zapisz datę ostatniej dostępnej obserwacji, źródło wiadomości, przyczynę braku zapisu (jeśli znana) i status zdarzenia. Wskaż, czego nie można ustalić bez dodatkowej informacji. Nie odtwarzaj upadku ani nie badaj uczestników. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Mackenzie L, Byles J, D'Este C. Validation of self-reported fall events in intervention studies. Clin Rehabil. 2006;20(4):331–339. [PMID 16719031](https://pubmed.ncbi.nlm.nih.gov/16719031/), DOI 10.1191/0269215506cr947oa. EN, abstrakt sprawdzony 30.12.2026. Parafraza autorska; dane ćwiczenia fikcyjne.
@@ -211,3 +226,5 @@ Cel rozbudowy 2500–3500 słów dla pracowni; niezależna recenzja ortopedyczna
 10. Hauer K, Lamb SE, Jorstad EC, Todd C, Becker C; PROFANE-Group. Systematic review of definitions and methods of measuring falls in randomised controlled fall prevention trials. Age Ageing. 2006;35(1):5–10. [PMID 16364930](https://pubmed.ncbi.nlm.nih.gov/16364930/), DOI 10.1093/ageing/afi218. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Ganz DA, Higashi T, Rubenstein LZ. Monitoring falls in cohort studies of community-dwelling older people: effect of the recall interval. J Am Geriatr Soc. 2005;53(12):2190–2194. [PMID 16398908](https://pubmed.ncbi.nlm.nih.gov/16398908/), DOI 10.1111/j.1532-5415.2005.00509.x. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+12. Demiris G, Chaudhuri S, Thompson HJ. Older Adults' Experience with a Novel Fall Detection Device. Telemed J E Health. 2016;22(9):726–732. [PMID 26959299](https://pubmed.ncbi.nlm.nih.gov/26959299/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5031094/), DOI 10.1089/tmj.2015.0218. EN, abstrakt i dane bibliograficzne odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
