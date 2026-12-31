@@ -82,6 +82,31 @@ flowchart TD
 
 Ocena 0–4 punkty za rozpoznanie kategorii leku, kompletność karty, poprawność obliczeń, identyfikację ryzyka i bezpieczną komunikację. Próg: 16/20 po poprawieniu błędów wpływających na bezpieczeństwo.
 
+## 7. Pracownia D — recepta, wykupienie i potwierdzona ekspozycja
+
+W retrospektywnym badaniu brytyjskim [5] wykorzystano bazę OPCRD do analizy przebiegu okresowego przepisywania doustnych glikokortykosteroidów osobom z astmą. Spośród 105 229 osób z okresowymi receptami 60 083 (57,1%) miało w pewnym momencie analizowanego okresu wzorzec częstego przepisywania w rozumieniu definicji autorów. To nie jest odsetek wszystkich osób z astmą ani dowód, że każda recepta została zrealizowana. Wynik nie wyznacza indywidualnego schematu terapii. W warsztacie zachowujemy źródło dokumentu, czas, drogę podania i status; nie przeliczamy dawek.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK1 | Recepta widnieje w kartotece, brak danych o jej realizacji. | Zapisz wystawienie, realizacja nieustalona. |
+| GK2 | Dwie wersje listy preparatów uznano za dwa niezależne okresy stosowania. | Sprawdź identyfikatory i daty, nie licz duplikatu. |
+| GK3 | Czas leczenia w domu zastąpiono datą wystawienia recepty. | Zachowaj odrębne zdarzenia. |
+| GK4 | 57,1% przypisano wszystkim osobom z astmą. | Wskaż mianownik badania i jego definicje. |
+| GK5 | Brak zapisu o innej drodze podania oznaczono jako brak ekspozycji. | Zachowaj niewiadomą. |
+| GK6 | Realne nagłe zagrożenie ma czekać na uzgodnienie dokumentów. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** w 15 fikcyjnych rekordach 11 ma datę wystawienia, osiem status realizacji, sześć oba pola. Oba posiada 40% wszystkich kart, a przynajmniej jedno 13/15 = 86,7%. Dwa nie mają żadnego. Są to miary dokumentacji, nie ekspozycji ani skuteczności leczenia.
+
+~~~mermaid
+flowchart TD
+ A[Zrodlo] --> B[Data]
+ B --> C[Droga]
+ C --> D[Status informacji]
+ D --> E[Uzgodnienie z wlasciwym zespolem]
+~~~
+
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK6. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -90,3 +115,5 @@ Ocena 0–4 punkty za rozpoznanie kategorii leku, kompletność karty, poprawno�
 4. ESE; Endocrine Society. *Glucocorticoid-Induced Adrenal Insufficiency Clinical Practice Guideline*. 2024. [Wytyczna](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency).
 
 Źródła sprawdzono 24.12.2026. Wymagane pozostają niezależna recenzja kliniczna i próba importu Moodle.
+
+5. Longitudinal patterns of intermittent oral corticosteroid therapy for asthma in the United Kingdom. [PMID 38524787](https://pubmed.ncbi.nlm.nih.gov/38524787/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
