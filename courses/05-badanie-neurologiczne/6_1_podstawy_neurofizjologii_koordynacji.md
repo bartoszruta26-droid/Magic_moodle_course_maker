@@ -1326,6 +1326,23 @@ W syntetycznym modelu umowne wagi A=0,5, B=0,3, C=0,2 sumują się do 1. W zmien
 
 [H5P: cztery pola integracji czuciowej](h5p/06_01_cztery_pola_integracji_czuciowej.h5p) łączy hotspoty, cztery obrazy, autorski GIF 3,2 s i trzy zadania z wyjaśnieniami. Alternatywa: model liczbowy i tabela. Bezstratnie skompresowano pięć PNG. Pakiet content-only, render i Moodle otwarte; ćwiczenia wyłącznie na danych, bez prób równowagi osób.
 
+## 23b. Pracownia danych: dynamika dostosowania i zakres obserwacji
+
+W pracy eksperymentalnej Assländer i Peterka (2014), przywołanej w bibliografii, badano dynamikę zmiany udziału informacji wzrokowej i proprioceptywnej. Autorzy opisali różnice w przebiegu czasowym odpowiedzi zależnie od kierunku zmiany warunków oraz rodzaju relacji między źródłami czuciowymi. Nie jest to podstawa do przypisania każdej osobie identycznego czasu dostosowania. Wynik stacjonarny i tempo dochodzenia do niego opisują odmienne właściwości układu. Uczymy się interpretacji wykresów, nie odtwarzamy eksperymentu na uczestnikach ani nie wywołujemy niestabilności.
+
+W modelu numerycznym A i B obie krzywe zaczynają się od umownej wartości 0 i osiągają 10. W jednostce czasu 1 wartości wynoszą odpowiednio 7 i 3, zaś w jednostce 2: 9 i 8. Różnica w chwili 1 wynosi 4, w chwili 2 wynosi 1, ale wynik końcowy jest taki sam. Jednostki i krzywe są autorskie; nie przedstawiają pomiarów człowieka ani progu bezpieczeństwa.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| KO7 | Równe końcowe wartości uznano za identyczny przebieg. | Oddziel punkt końcowy i dynamikę. |
+| KO8 | Porównano krzywe po różnych odstępach czasu. | Wskaż brak wspólnego odniesienia czasowego. |
+| KO9 | W raporcie nie podano warunków. | Nie wnioskuj o przyczynie różnic. |
+| KO10 | Liczbę z modelu nazwano normą kliniczną. | Zachowaj status modelu. |
+| KO11 | Wynik zdrowych młodych uczestników rozszerzono na każdą populację. | Zawęź wniosek do zakresu badania. |
+| KO12 | Nierozstrzygnięte pochodzenie nagłego zaburzenia uznano za powód zwłoki. | W realnym przypadku nie opóźniaj pilnej pomocy. |
+
+**Warsztat:** rozrysuj obie fikcyjne krzywe i zaznacz wspólny punkt końcowy oraz różne wartości po jednostce czasu. Wskaż dwie informacje, których potrzebowałbyś do interpretacji rzeczywistego raportu. H5P pozostaje powiązany, bez nowych prób na osobach.
+
 ## 24. Bibliografia i źródła uzupełniające
 
 Poniższe pozycje obejmują przeglądy naukowe, opracowania neuroanatomiczne i zalecenia kliniczne. Materiał syntetyzuje ich treść własnymi słowami. Przed wykorzystaniem w praktyce należy sprawdzić aktualność zaleceń i odnieść je do lokalnych procedur.
@@ -1377,6 +1394,8 @@ Poniższe pozycje obejmują przeglądy naukowe, opracowania neuroanatomiczne i z
 - SAEM – GRACE-3: https://www.saem.org/publications/grace/grace-3
 
 - Peterka RJ. [Sensorimotor integration in human postural control](https://pubmed.ncbi.nlm.nih.gov/12205132/). J Neurophysiol. 2002;88:1097–1118, EN, ponowny odczyt 28.12.2026; odsyłacz do publikacji, bez reprodukcji procedury eksperymentalnej.
+
+- Assländer L, Peterka RJ. Sensory reweighting dynamics in human postural control. J Neurophysiol. 2014. [PMID 24501263](https://pubmed.ncbi.nlm.nih.gov/24501263/), DOI 10.1152/jn.00669.2013. Odczyt 31.12.2026. Badanie eksperymentalne; przykłady liczbowe autorskie, nie są odtworzeniem wyników.
 
 ### 24.2. Uwagi do bibliografii
 
