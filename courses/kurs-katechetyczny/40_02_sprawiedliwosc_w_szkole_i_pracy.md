@@ -194,6 +194,21 @@ W *Fratelli tutti* 124–125 [11] godność człowieka i wspólne przeznaczenie 
 
 **Warsztat:** dwa fikcyjne ośrodki planują wspólne zajęcia dla 24 osób. Materiały odebrało 18, a wykonanie zadania potwierdziło 12. Oblicz odsetek odbioru (18/24 = 75%) i wykonania (12/24 = 50%). Wyjaśnij, dlaczego dane nie dowodzą przyczyny różnicy. Zaproponuj jedno wspólne kryterium merytoryczne, dostępny sposób przekazu i dobrowolny kanał informacji zwrotnej. Nie stosuj tych zasad jako samodzielnego rozstrzygnięcia prawnego. H5P pozostaje powiązany.
 
+## 15. Pracownia L. Sprawiedliwość zobowiązań i współpraca instytucji
+
+W *Fratelli tutti* 126–127 [12] Franciszek łączy sprawiedliwość w relacjach między narodami z poszanowaniem praw społecznych i możliwości rozwoju. Wskazuje, że realizowanie zobowiązań finansowych powinno uwzględniać ochronę egzystencji i przyszłości słabszych krajów. W modelowym zadaniu szkolnym przekładamy tę perspektywę na przejrzyste planowanie wspólnych przedsięwzięć: uzgodniony cel, odpowiedzialność, rzeczywiste możliwości i ocena skutków dla partnerów. Nie stanowi to porady dotyczącej zadłużenia rzeczywistych osób, prawa pracy ani podstawy do jednostronnego ignorowania zobowiązań.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| SP67 | Wszystkie koszty projektu przeniesiono na mniej wyposażoną szkołę. | Sprawdź uzasadnienie i warunki współpracy. |
+| SP68 | Przyjęte zobowiązanie opisano inaczej w dwóch wersjach umowy. | Wyjaśnij rozbieżność przed oceną. |
+| SP69 | Zmianę zasad uzgodniono bez udziału partnera. | Zaplanuj przejrzystą konsultację. |
+| SP70 | Dostęp do nauki utożsamiono z możliwością zakupu sprzętu. | Rozważ równorzędne formy udziału. |
+| SP71 | Ogólną zasadę moralną przedstawiono jako konkretny wyrok. | Zachowaj granice porządków i kompetencji. |
+| SP72 | Uczestnika proszono o ujawnienie zadłużenia rodziny. | Korzystaj wyłącznie z fikcyjnych danych. |
+
+**Warsztat:** przygotuj wspólną kartę przedsięwzięcia zawierającą cel, zobowiązania partnerów, dostępność oraz sposób weryfikacji. Zaproponuj neutralne pytanie o możliwość realizacji zadania bez żądania prywatnych danych. Oceniaj argumentację i szacunek, nie osobiste przekonania. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK 1807. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN, odczyt 30.12.2026.
@@ -216,3 +231,5 @@ W *Fratelli tutti* 124–125 [11] godność człowieka i wspólne przeznaczenie 
 10. Franciszek. *Fratelli tutti*, 121–123. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 11. Franciszek. *Fratelli tutti*, 124–125. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze i liczby fikcyjne.
+
+12. Franciszek. *Fratelli tutti*, 126–127. [PL](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
