@@ -89,7 +89,7 @@ Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapale
 
 **Warsztat:** w 25 fikcyjnych raportach 18 wskazuje datę, 17 źródło, 13 obie informacje; kompletność obu pól: 52%, tylko data: pięć, tylko źródło: cztery, żadne: trzy. Nie są to dane z badania [6]. Opracuj krótką notę z trzema perspektywami i ograniczeniami porównania. Nie badaj osób, nie interpretuj indywidualnych wyników klinicznych, nie zmieniaj leczenia.
 
-[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP24. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP30. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
 
 ## 7.1. Stacja F — ustępowanie objawów a powrót do codzienności
 
@@ -136,6 +136,21 @@ Han i wsp. [9] przeanalizowali prospektywną kohortę 296 hospitalizowanych osó
 
 **Ćwiczenie:** w syntetycznych 20 kartach dziewięć zawiera opis funkcjonowania, osiem opis jakości życia, pięć oba pola. Kompletność obu: 25%, co najmniej jednego: 60%. Nie opisuje to skuteczności leczenia. Opracuj zwięzłe przekazanie z datą, źródłem, zakresem i ograniczeniem; nie ustalaj terminu powrotu do pracy ani terapii. H5P pozostaje powiązany.
 
+## 7.4. Stacja I — trafność treści narzędzi i populacja walidacji
+
+Lloyd i wsp. [10] uwzględnili 42 publikacje wykorzystujące 17 różnych narzędzi wyników zgłaszanych przez pacjentów po pozaszpitalnym zapaleniu płuc. Pięć narzędzi było swoistych dla tej choroby, sześć ogólnych, a sześć dotyczyło funkcjonowania lub innych chorób. Wśród 11 kohort ocenianych narzędziami swoistymi tylko jedna miała średni wiek co najmniej 70 lat. Autorzy ocenili jakość dowodów dotyczących trafności treści narzędzi swoistych jako bardzo niską lub niską. Nie oznacza to, że relacje starszych osób są mniej ważne. Ograniczenie dotyczy dopasowania treści kwestionariusza do populacji i celu oceny. Przegląd może obejmować część prac z [8]; nie sumujemy danych bez ustalenia pokrywania się źródeł.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP25 | 17 narzędzi nazwano 17 osobami. | Rozdziel jednostki. |
+| ZP26 | Trafność treści utożsamiono z czułością diagnostyczną. | Rozróżnij właściwości pomiarowe. |
+| ZP27 | Średni wiek kohorty uznano za wiek każdego uczestnika. | Zachowaj poziom agregacji. |
+| ZP28 | Brak dowodu dla populacji starszej nazwano dowodem bezwartościowości jej relacji. | Nie oceniaj osób na podstawie ograniczeń metody. |
+| ZP29 | Przeglądy z nakładającymi się publikacjami zsumowano. | Sprawdź wspólne źródła. |
+| ZP30 | Wnioski badawcze nazwano instrukcją leczenia. | Pozostaw decyzję kompetentnemu zespołowi. |
+
+**Warsztat:** 5/17 ≈ 29,4% narzędzi było swoistych dla zapalenia płuc. To udział narzędzi w przeglądzie, nie częstość choroby. Wskaż konstrukty, populację, zakres i niewiadome. Nie odtwarzaj kwestionariuszy, nie przeprowadzaj badań osób ani nie ustalaj leczenia. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -153,3 +168,5 @@ Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu 
 8. Patient-reported outcome measures in the recovery of adults hospitalised with community-acquired pneumonia: a systematic review. [PMID 30635298](https://pubmed.ncbi.nlm.nih.gov/30635298/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 9. Han JH, et al. Community-acquired pneumonia in hospitalized adults: long-term morbidities and their risk factors. BMC Infect Dis. 2025;25:826. [PMID 40597744](https://pubmed.ncbi.nlm.nih.gov/40597744/). Odczyt 31.12.2026.
+
+10. Lloyd M, Callander E, Karahalios A i wsp. Patient-reported outcome measures in community-acquired pneumonia: a systematic review of application and content validity. BMJ Open Respir Res. 2019;6(1):e000398. [PMID 31258915](https://pubmed.ncbi.nlm.nih.gov/31258915/), DOI 10.1136/bmjresp-2018-000398. Odczyt 31.12.2026.
