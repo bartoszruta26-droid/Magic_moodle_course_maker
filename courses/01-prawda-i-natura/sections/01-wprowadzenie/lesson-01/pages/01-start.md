@@ -92,6 +92,21 @@ Wprowadzenie do argumentacji w podręczniku [OpenStax, Introduction to Philosoph
 
 **Ćwiczenie:** zapisz alternatywną, niewymuszającą odpowiedź wobec P13. Wskaż kryterium wyboru i źródło informacji o dostępności terminu. Nie przesądzaj cudzych motywów ani nie używaj rzeczywistych danych. Źródło EN, odczyt 31.12.2026; parafrazy i scenariusze autorskie. Nie zmieniono przejść lekcji, konfiguracji H5P ani ocen.
 
+## Pracownia przed wyborem ścieżki: korekta twierdzenia bez pochopnego osądu
+
+W [KKK 2477–2478](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) omówiono ochronę dobrej sławy oraz unikanie nieuzasadnionych osądów moralnych drugiego człowieka. W praktyce edukacyjnej oznacza to rozdzielenie faktu, błędu w uzasadnieniu i nieustalonego zamiaru. Życzliwa interpretacja nie wymaga przyjmowania fałszywej informacji ani przemilczania krzywdy. Jeżeli to konieczne, dokumentujemy fakty, zapewniamy bezpieczeństwo i korzystamy z właściwej pomocy. W zadaniach nie rozpatrujemy autentycznych spraw osobistych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| P19 | Autor podał błędną datę; nazwano go świadomym kłamcą. | Popraw datę, nie przesądzając zamiaru. |
+| P20 | Z jednego niepełnego zapisu wyprowadzono ocenę charakteru. | Rozdziel obserwację i interpretację. |
+| P21 | Uprzejme pytanie uznano za atak personalny. | Odpowiedz na treść pytania. |
+| P22 | W imię życzliwości pominięto fakty wskazujące na krzywdę. | Ochrona i właściwa pomoc mają pierwszeństwo. |
+| P23 | Niesprawdzone oskarżenie przekazano całej grupie. | Zachowaj poufność i odpowiedni zakres zgłoszenia. |
+| P24 | Korektę wcześniejszej informacji nazwano porażką. | Doceń rzetelne sprostowanie. |
+
+**Ćwiczenie:** przygotuj odpowiedź na fikcyjne ogłoszenie zawierające dwie sprzeczne daty. Wskaż rozbieżność, źródło oraz jedno neutralne pytanie do autora. Nie przypisuj mu zamiaru. Oceniana jest poprawność uzasadnienia, nie deklaracja światopoglądowa. Źródło EN, odczyt 31.12.2026; parafrazy i scenariusze autorskie. Przejścia, H5P i ocenianie pozostają bez zmian.
+
 ## Gotowy na początek?
 
 Prawda jest fundamentem, na którym budujemy nasze relacje z Bogiem i innymi ludźmi. Zrozumienie jej natury pomoże Ci lepiej odnaleźć się w świecie pełnym różnych opinii i przekonań.
