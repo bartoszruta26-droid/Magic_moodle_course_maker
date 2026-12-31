@@ -177,6 +177,21 @@ Paknikar i wsp. [14] przez trzy lata porównywali cztery metody HbA1c, w tym dwi
 
 **Ćwiczenie:** w fikcyjnych seriach z dwóch okresów odchylenia wynoszą +2 i −2 jednostki umowne. Średnia różnica jest zerowa, lecz odchylenia nie są zerowe. Nie wyznaczaj klinicznych poprawek. H5P pozostaje powiązany.
 
+## 13. Pracownia L — odstęp między wynikami i liczebność par
+
+Clark i Rao [16] przeanalizowali retrospektywnie 40 503 zapisy oznaczeń HbA1c u 28 292 różnych osób. U 493 osób wykonano oba rodzaje oznaczeń w odstępie do 30 dni. Porównanie wyników wymaga zatem rozróżnienia liczby badań, osób i par pomiarów, a także czasu ich wykonania. Autorzy zaobserwowali wysoką korelację pomiędzy metodami mimo średniego ujemnego odchylenia metody POCT. Wynik dotyczy konkretnego środowiska i urządzenia; nie wolno przenosić tej różnicy na indywidualne wyniki ani wykorzystywać jej do automatycznej korekty.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE43 | Wszystkie 40 503 wyniki uznano za odrębne osoby. | Rozdziel jednostki. |
+| TE44 | Wyniki z różnych dni opisano jako jednoczesne. | Zachowaj dokładny odstęp. |
+| TE45 | Średnie odchylenie nazwano poprawką każdego wyniku. | Nie koryguj automatycznie. |
+| TE46 | Korelacja zastąpiła informację o odchyleniu. | Zachowaj obie miary. |
+| TE47 | Dwie metody miały nieznane wersje. | Oznacz brak dokumentacji. |
+| TE48 | Fikcyjna karta ma rozstrzygać o leczeniu. | Nie; przekaż pytanie właściwemu zespołowi. |
+
+**Ćwiczenie:** modelowo z 20 rekordów 12 tworzy sześć par, osiem pozostaje bez dopasowania. Oddziel 12/20 zapisów dopasowanych od 6 par. Nie przeprowadzaj badań ani nie dobieraj progów. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -203,3 +218,5 @@ Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import M
 
 14. Paknikar S, Sarmah R, Sivaganeshan L i wsp. Long-Term Performance of Point-of-Care Hemoglobin A1c Assays. J Diabetes Sci Technol. 2016;10(6):1308–1315. [PMID 27113451](https://pubmed.ncbi.nlm.nih.gov/27113451/), DOI 10.1177/1932296816645362.
 15. Correction to: Challenges in Hb A1c Point-of-Care Testing. Clin Chem. 2025;71(8):922. [Errata wydawcy](https://academic.oup.com/clinchem/article/71/8/922/8182654), DOI 10.1093/clinchem/hvaf075. EN, odczyt 31.12.2026. Parafrazy autorskie; scenariusz syntetyczny.
+
+16. Clark JL, Rao LV. Retrospective Analysis of Point-of-Care and Laboratory-Based Hemoglobin A1c Testing. J Appl Lab Med. 2017;1(5):502–509. [PMID 33379795](https://pubmed.ncbi.nlm.nih.gov/33379795/), DOI 10.1373/jalm.2016.021493. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
