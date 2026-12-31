@@ -137,6 +137,21 @@ Artykuł 25 rozporządzenia UE 1169/2011 [10] przewiduje podawanie szczególnych
 
 **Warsztat:** przygotuj cztery fikcyjne metryki zachowujące identyfikator etykiety, warunki zamkniętego produktu, informację po otwarciu i braki. W 20 kartach 9 zawiera oba pola dotyczące warunków (45%). To wyłącznie wskaźnik kompletności dokumentacji. Nie przygotowuj zaleceń żywieniowych, nie przeliczaj potrzeb energetycznych i nie oceniaj produktów. H5P pozostaje powiązany.
 
+## 8.5. Pracownia H — czytelność informacji i ograniczenia kopii
+
+Artykuł 13 rozporządzenia UE 1169/2011 [11] określa zasady prezentowania obowiązkowych informacji na temat żywności, w tym ich widoczność i czytelność. Wymogi dotyczące wielkości znaków zależą między innymi od zakresu przepisu i wielkości powierzchni opakowania. W zadaniu szkoleniowym odróżniamy treść oryginalnej etykiety, jakość jej odwzorowania i zdolność odczytania informacji w konkretnej formie. Zdjęcie wykonane przez telefon nie daje automatycznie podstawy do oceny rzeczywistych wymiarów liter. Nie należy uzupełniać nieczytelnej informacji domysłem ani przypisywać produktowi zgodności z prawem na podstawie samego wyglądu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ25 | Zdjęcie zostało pomniejszone bez podania skali. | Nie wyznaczaj rzeczywistych wymiarów liter. |
+| DZ26 | Atrament na kopii jest niewidoczny. | Rozróżnij jakość zdjęcia i etykiety. |
+| DZ27 | Ozdobny napis zastąpił wykaz obowiązkowych informacji. | Sprawdź treść i zakres, nie tylko grafikę. |
+| DZ28 | Wymóg przedstawiono bez uwzględnienia wyjątków. | Sprawdź właściwy ustęp i zakres. |
+| DZ29 | Nieczytelny fragment uzupełniono przypuszczeniem. | Oznacz brak wiarygodnego odczytu. |
+| DZ30 | Wygląd opakowania uznano za dowód bezpieczeństwa produktu. | Rozróżnij prezentację i ocenę bezpieczeństwa. |
+
+**Warsztat:** przygotuj cztery fikcyjne etykiety w różnych wersjach tekstowych. Oznacz, które pola zachowano, które są nieczytelne i których nie udokumentowano. W 16 modelowych kartach 12 ma czytelny identyfikator, 10 czytelną datę, a 8 oba pola. Oblicz kompletność obu pól (50%). Nie oceniaj rzeczywistych produktów, nie ustalaj diety i nie prowadź degustacji.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -153,5 +168,7 @@ Artykuł 25 rozporządzenia UE 1169/2011 [10] przewiduje podawanie szczególnych
 9. EFSA. [Data ważności żywności](https://www.efsa.europa.eu/pl/safe2eat/food-date-labelling). Odczyt 31.12.2026.
 
 10. UE. [Rozporządzenie 1169/2011, art. 25, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng/pdf#page=18), EN, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję.
+
+11. UE. [Rozporządzenie 1169/2011, art. 13, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02011R1169-20250401), PL, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję. Parafraza autorska; scenariusze syntetyczne.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
