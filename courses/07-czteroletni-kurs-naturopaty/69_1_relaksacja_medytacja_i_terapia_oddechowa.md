@@ -166,6 +166,21 @@ Matko i Van Dam [12] w przeglądzie z 2026 r. zwracają uwagę na różnice w de
 
 **Warsztat:** przygotuj cztery fikcyjne metryki relacji z odmiennym czasem, znaczeniem dla codzienności i statusem dalszego wyjaśnienia. Nie porównuj odsetków bez definicji, nie uogólniaj przyczyn. Nie wywołuj dyskomfortu ani nie udzielaj indywidualnych zaleceń terapeutycznych. H5P pozostaje powiązany.
 
+## 7.8. Pracownia K — kompletność raportowania szkód
+
+W wytycznej raportowania CONSORT Harms 2022 [13] podkreślono potrzebę przejrzystego opisywania zdarzeń niepożądanych i innych szkód w randomizowanych badaniach. Aktualizacja ogólnego standardu CONSORT 2025 [14] uwzględniała rekomendacje ekspertów od raportowania szkód. Są to standardy przejrzystości publikacji, a nie osobne dowody skuteczności lub bezpieczeństwa medytacji. W warsztacie trzeba ustalić definicję zdarzenia, sposób pozyskania danych, mianownik oraz okres obserwacji. Brak odnotowanego zdarzenia w opublikowanej tabeli nie pozwala samodzielnie stwierdzić, że nie wystąpiło. Nie należy bagatelizować zgłoszenia ani ponawiać praktyki mimo odmowy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE43 | Raport nie zawiera metody zbierania informacji o trudnościach. | Oznacz ograniczenie raportowania. |
+| RE44 | Pięć zdarzeń u dwóch osób nazwano pięcioma osobami. | Rozróżnij jednostki analizy. |
+| RE45 | Dane dwóch grup opisano różnymi definicjami. | Nie porównuj bez ustalenia zakresu. |
+| RE46 | Zastosowanie listy raportowania uznano za dowód bezpieczeństwa. | Oddziel jakość opisu i wynik. |
+| RE47 | Nie wyjaśniono powodów przerwania udziału. | Zachowaj brak informacji. |
+| RE48 | Kursant ma odtworzyć trudne doświadczenie. | Pracuj wyłącznie na kartach fikcyjnych. |
+
+**Warsztat:** w modelowych kartach grupy A 6 z 20 zawiera zgłoszenie co najmniej jednego zdarzenia, a 3 nie mają informacji. Ustal odsetek kart z potwierdzonym zgłoszeniem (30%) i odsetek braków (15%). Nie uznawaj pozostałych danych za dowód bezpieczeństwa ani nie wyliczaj efektu interwencji. Nie wykonuj praktyk ani nie testuj uczestników. H5P pozostaje powiązany.
+
 ## 8. Bibliografia (Vancouver)
 
 1. NCCIH. Relaxation Techniques: What You Need To Know. [Informacje](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
@@ -187,5 +202,8 @@ Matko i Van Dam [12] w przeglądzie z 2026 r. zwracają uwagę na różnice w de
 11. Prevalence and Predictors of Self-Reported Adverse Experiences in Digital Meditation Training: 2 Randomized Controlled Trials. [PMID 42284591](https://pubmed.ncbi.nlm.nih.gov/42284591/). Odczyt 31.12.2026.
 
 12. Matko K, Van Dam NT. Beyond serenity: Adverse effects of meditation and mindfulness in clinical practice. Curr Opin Psychol. 2026;67:102197. [PMID 41176868](https://pubmed.ncbi.nlm.nih.gov/41176868/), DOI 10.1016/j.copsyc.2025.102197. Odczyt 31.12.2026.
+
+13. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. J Clin Epidemiol. 2023;158:149–165. [PMID 37100738](https://pubmed.ncbi.nlm.nih.gov/37100738/).
+14. CONSORT 2025 statement: Updated guideline for reporting randomised trials. [PMID 40228477](https://pubmed.ncbi.nlm.nih.gov/40228477/). Odczyt obu źródeł 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
