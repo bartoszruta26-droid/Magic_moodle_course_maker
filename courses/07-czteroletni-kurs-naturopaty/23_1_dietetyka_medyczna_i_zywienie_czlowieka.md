@@ -90,7 +90,7 @@ Artykuły 7 i 9 rozporządzenia UE 1169/2011 [6] rozróżniają rzetelność inf
 
 **Ćwiczenie:** w 12 modelowych rekordach osiem zawiera opis składu, dziewięć warunki przechowywania, sześć oba pola. Kompletność obu: 6/12 = 50%; przynajmniej jedno: 11/12 ≈ 91,7%. To jakość dokumentacji, nie bezpieczeństwo produktu. Przygotuj krótkie, neutralne przekazanie braków bez zalecania określonej diety.
 
-[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ18 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola etykiety](h5p/23_01_cztery_pola_opisu_etykiety.h5p) zawiera trzy interaktywne pytania z objaśnieniami oraz animowaną infografikę czterech numerowanych etapów (3,2 s bez zapętlenia). Alternatywa tekstowa: karty DZ1–DZ24 i opis czterech pól. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 8.2. Pracownia E — oznaczanie alergenów i brak informacji
 
@@ -122,6 +122,21 @@ Artykuł 24 rozporządzenia UE 1169/2011 [8] rozróżnia datę minimalnej trwał
 
 **Warsztat:** przygotuj tabelę czterech fikcyjnych etykiet, odnotuj rodzaj daty, warunki przechowywania, źródło i niewiadome. W ocenie rozdziel poprawność odczytu od oceny bezpieczeństwa produktu. Nie ustalaj dodatkowych terminów, nie proponuj diet ani prób spożycia. H5P pozostaje powiązany.
 
+## 8.4. Pracownia G — warunki po otwarciu i pełny kontekst oznakowania
+
+Artykuł 25 rozporządzenia UE 1169/2011 [10] przewiduje podawanie szczególnych warunków przechowywania lub użycia, gdy są potrzebne, oraz odpowiednich informacji po otwarciu opakowania. W dokumentacji dydaktycznej odróżniamy datę wydrukowaną na zamkniętym produkcie, czas otwarcia oraz warunki odnoszące się do tego etapu. Nie można domniemywać, że informacja o trwałości produktu zamkniętego gwarantuje identyczny status po otwarciu. Nie odtwarzamy rzeczywistych warunków przechowywania, nie ustalamy dodatkowych terminów i nie sprawdzamy bezpieczeństwa przez degustację. W razie braku istotnej informacji pozostaje ona nieustalona.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| DZ19 | Na fotografii widać datę, lecz brak instrukcji po otwarciu. | Oznacz brak potrzebnej informacji. |
+| DZ20 | Czas otwarcia zastąpiono datą zakupu. | Rozdziel odrębne zdarzenia. |
+| DZ21 | Instrukcję dla innego produktu zastosowano do bieżącej etykiety. | Sprawdź identyfikator i źródło. |
+| DZ22 | Brak odnotowanej temperatury uznano za potwierdzenie prawidłowych warunków. | Zachowaj status nieustalony. |
+| DZ23 | Informacje z wersji archiwalnej nazwano aktualnymi. | Wskaż datę i wersję. |
+| DZ24 | Proponuje się degustację w celu sprawdzenia warunków. | Nie wykonuj rzeczywistych prób. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki zachowujące identyfikator etykiety, warunki zamkniętego produktu, informację po otwarciu i braki. W 20 kartach 9 zawiera oba pola dotyczące warunków (45%). To wyłącznie wskaźnik kompletności dokumentacji. Nie przygotowuj zaleceń żywieniowych, nie przeliczaj potrzeb energetycznych i nie oceniaj produktów. H5P pozostaje powiązany.
+
 ## 9. Piśmiennictwo
 
 1. WHO. Healthy diet. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
@@ -136,5 +151,7 @@ Artykuł 24 rozporządzenia UE 1169/2011 [8] rozróżnia datę minimalnej trwał
 
 8. UE. [Rozporządzenie 1169/2011, art. 24, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/legal-content/PL/TXT/PDF/?uri=CELEX%3A02011R1169-20250401#page=18). Przed zastosowaniem sprawdzić aktualną wersję.
 9. EFSA. [Data ważności żywności](https://www.efsa.europa.eu/pl/safe2eat/food-date-labelling). Odczyt 31.12.2026.
+
+10. UE. [Rozporządzenie 1169/2011, art. 25, tekst skonsolidowany 1.04.2025](https://eur-lex.europa.eu/eli/reg/2011/1169/2025-04-01/eng/pdf#page=18), EN, odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualną wersję.
 
 Dostęp 24.12.2026 i 31.12.2026. Przed publikacją niezależna recenzja kliniczna i walidacja Moodle.
