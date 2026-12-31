@@ -64,9 +64,24 @@ flowchart TD
 
 Opis alternatywny: identyfikacja urządzenia, ustalenie zakresu, opis dokumentu, przekazanie braków właściwej osobie. Nie jest to procedura przeprowadzania badania technicznego.
 
+## 5A. Stanowisko D — dokument urządzenia a kwalifikacje osoby
+
+Artykuł 22 ustawy o dozorze technicznym [4] rozróżnia między innymi kwalifikacje potrzebne do czynności dotyczących urządzeń technicznych oraz potwierdzające je zaświadczenia. W ust. 3a określono ramy czasowej ważności kwalifikacji osób obsługujących i konserwujących urządzenia. Szczegółowy zakres obowiązku zależy od rodzaju urządzenia i właściwych przepisów wykonawczych. Ukończenie kursu ogólnego BHP, decyzja dotycząca samego urządzenia oraz kwalifikacje konkretnej osoby nie zastępują się wzajemnie. W ćwiczeniu nie wystawiamy żadnych dokumentów i nie potwierdzamy rzeczywistych uprawnień.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD7 | Decyzję dotyczącą sprzętu nazwano kwalifikacją osoby. | Rozdziel przedmiot dokumentu. |
+| UD8 | Ukończenie szkolenia ogólnego utożsamiono z zaświadczeniem kwalifikacyjnym. | Sprawdź rodzaj, zakres i źródło dokumentu. |
+| UD9 | Zaświadczenie obejmuje odmienny rodzaj urządzenia. | Nie przenoś zakresu automatycznie. |
+| UD10 | Brakuje daty ważności. | Zachowaj lukę i skieruj do weryfikacji. |
+| UD11 | Złożony wniosek o przedłużenie nazwano zakończonym postępowaniem. | Rozdziel wniosek i wynik. |
+| UD12 | Osoba bez ustalonego zakresu ma wykonać próbę szkoleniową. | Nie wykonuj rzeczywistej czynności. |
+
+**Warsztat:** fikcyjny wykaz obejmuje 12 rekordów; osiem ma pole zakresu, dziewięć datę, sześć oba pola. Kompletność obu wynosi 50%; co najmniej jednego 11/12, czyli 91,7%. Nie obliczamy odsetka osób z ważnymi kwalifikacjami, bo nie zweryfikowano dokumentów. Uczestnik sporządza neutralną listę braków i wskazuje uprawnionego odbiorcę, bez używania prawdziwych danych osobowych. To analiza dokumentacyjna, nie procedura obsługi, naprawy ani kontroli technicznej.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -75,6 +90,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 1. Ustawa o dozorze technicznym, art. 14–15. [Dz.U. 2024 poz. 1194](https://eli.gov.pl/api/acts/DU/2024/1194/text.html). Odczyt 31.12.2026; przed zastosowaniem sprawdzić aktualny stan prawny.
 2. UDT. [Urządzenia podlegające dozorowi technicznemu](https://www.udt.gov.pl/uslugi-udt/dozor-techniczny/urzadzenia-podlegajace-dozorowi-technicznemu). Odczyt 31.12.2026.
 3. UDT. [Badania techniczne urządzeń](https://www.udt.gov.pl/uslugi-udt/dozor-techniczny/badania-techniczne-urzadzen). Odczyt 31.12.2026.
+
+4. Ustawa o dozorze technicznym, art. 22 ust. 2–3a. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualny stan prawny i przepisy wykonawcze.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
