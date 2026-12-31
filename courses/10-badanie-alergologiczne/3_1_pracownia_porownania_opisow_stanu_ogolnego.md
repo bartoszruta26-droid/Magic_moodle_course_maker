@@ -128,9 +128,24 @@ W polskim badaniu [7] analizowano 382 przypadki anafilaksji odnotowane w rejestr
 
 **Warsztat:** rozpisz dwa fikcyjne opisy objawów z odmiennych źródeł. W każdej karcie odnotuj, co oceniono, czego nie oceniono oraz co wymaga dalszego wyjaśnienia. H5P pozostaje powiązany.
 
+## 5.4. Stacja H — pierwszy kontakt, skierowanie i zakres rejestru
+
+Gudichsen i wsp. [8] przeanalizowali retrospektywnie dokumentację osób skierowanych do ośrodka alergologicznego w południowej Danii w latach 2019–2021. Wśród 444 skierowanych z podejrzeniem anafilaksji 226 miało reakcje ogólnoustrojowe sklasyfikowane w stopniach 3–5 według systemu zastosowanego w badaniu. Uczestników wyłoniono na podstawie skierowania; nie jest to reprezentatywny zbiór wszystkich reakcji w regionie. Autorzy analizowali prezentację kliniczną i przebieg kierowania do opieki specjalistycznej. Opis pierwszego kontaktu należy zachować odrębnie od późniejszych ustaleń. Nie rozpoznajemy anafilaksji ani nie ustalamy jej stopnia w ćwiczeniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO43 | Wszystkich skierowanych nazwano potwierdzonymi przypadkami ciężkiej reakcji. | Rozdziel dobór i kategorię badawczą. |
+| SO44 | Późniejsze ustalenie przepisano jako fakt znany przy pierwszym kontakcie. | Zachowaj chronologię źródeł. |
+| SO45 | 226 osób uznano za liczbę wszystkich zdarzeń regionalnych. | Wskaż kryterium włączenia. |
+| SO46 | Skierowanie utożsamiono z zakończoną opieką. | Zapisz odrębne etapy. |
+| SO47 | Brak opisu jednej cechy uznano za wynik prawidłowy. | Zachowaj niewiadomą. |
+| SO48 | W rzeczywistym zagrożeniu oczekuje się na potwierdzenie późniejszej konsultacji. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 226/444 ≈ 50,9%; odsetek dotyczy skierowanej grupy, nie wszystkich zdarzeń alergicznych. Przygotuj notę z czasem pierwszego kontaktu, źródłem następnego dokumentu oraz statusem dalszej oceny. Nie odtwarzaj kryteriów ani nie wykonuj prób na osobach. H5P pozostaje powiązany.
+
 ## 6. Samoocena H5P
 
-[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
 
 ## Źródła
 
@@ -146,5 +161,7 @@ W polskim badaniu [7] analizowano 382 przypadki anafilaksji odnotowane w rejestr
 6. de Silva D, Singh C, Muraro A i wsp. Diagnosing, managing and preventing anaphylaxis: Systematic review. Allergy. 2021;76(5):1493–1506. [PMID 32880997](https://pubmed.ncbi.nlm.nih.gov/32880997/), DOI 10.1111/all.14580. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 7. Clinical Manifestations and Causes of Anaphylaxis. Analysis of 382 Cases from the Anaphylaxis Registry in West Pomerania Province in Poland. [PMID 32316622](https://pubmed.ncbi.nlm.nih.gov/32316622/). Polska, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+8. Gudichsen JH, Bækdal EA, Jessen FB i wsp. Anaphylaxis: first clinical presentation, subsequent referral practise, and suspected elicitor-an observational study. Intern Emerg Med. 2024;19(7):2047–2056. [PMID 38598086](https://pubmed.ncbi.nlm.nih.gov/38598086/). DOI 10.1007/s11739-024-03589-5. Dania, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
