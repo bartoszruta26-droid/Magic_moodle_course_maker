@@ -1091,6 +1091,8 @@ Najpierw określić problem i cel funkcjonalny, następnie wybrać bezpieczną, 
 25. National Institutes of Health. *Healthy Sleep*. Dostęp: https://health.nih.gov/health-topics-a-z/healthy-sleep
 
 26. U.S. Food and Drug Administration. Digital Health Technologies for Remote Data Acquisition in Clinical Investigations. Guidance for Industry, Investigators, and Other Stakeholders. December 2023; IV.E, IV.H.4. [Dokument FDA (EN)](https://www.fda.gov/media/155022/download). Publiczny odsyłacz do dokumentu urzędowego; nie kopiowano grafiki ani tekstu źródła. Sprawdzono 28.12.2026.
+ 
+27. Chinoy ED i wsp. Performance of seven consumer sleep-tracking devices compared with polysomnography. [PMID 33378539](https://pubmed.ncbi.nlm.nih.gov/33378539/). EN, abstrakt odczyt 31.12.2026.
 
 ---
 
@@ -1141,4 +1143,20 @@ Alternatywa tekstowa: najpierw ustal przedział, następnie kompletność, poró
 
 **Kryterium zaliczenia:** prawidłowe rozróżnienie zera i braku informacji, właściwy mianownik oraz opis ograniczeń. Nie wymagamy używania urządzeń na ludziach.
 
-**Interakcja:** [Cztery pola jakości rejestru](h5p/13_09_cztery_pola_jakosci_rejestru.h5p) — klikana infografika, etapy, animacja oraz trzy decyzje z informacją zwrotną. Pakiet do importu próbnego i sprawdzenia dostępności w Moodle. 
+**Interakcja:** [Cztery pola jakości rejestru](h5p/13_09_cztery_pola_jakosci_rejestru.h5p) — klikana infografika, etapy, animacja oraz trzy decyzje z informacją zwrotną. Pakiet do importu próbnego i sprawdzenia dostępności w Moodle.
+
+## 24.3. Pracownia porównawcza: rozpoznawanie snu i czuwania w walidacji urządzeń
+
+W badaniu Chinoy i wsp. [27] porównano siedem urządzeń konsumenckich z polisomnografią; 34 zdrowych młodych dorosłych uczestniczyło w obserwacji laboratoryjnej obejmującej trzy kolejne noce. Wyniki zależały od modelu urządzenia i warunków obserwacji. Czułość klasyfikowania odcinków snu wynosiła co najmniej 0,93, a swoistość 0,18–0,54; wyniki dotyczące stadiów snu były niejednorodne. Wysoka czułość jednej kategorii nie jest dowodem wysokiej trafności każdej kategorii ani walidacją wszystkich współczesnych modeli. Badanie odnosiło się do konkretnej populacji, urządzeń i środowiska. Nie projektujemy własnych eksperymentów ze snem ani nie interpretujemy osobistych danych.
+
+| Karta | Modelowy opis | Odpowiedź wzorcowa |
+|---|---|---|
+| D7 | Czułość 0,93 nazwano wynikiem wszystkich faz snu. | Sprawdź kategorię wyniku. |
+| D8 | Swoistość uznano za drugą nazwę czułości. | Rozdziel miary. |
+| D9 | Wynik objął wszystkie aktualne wersje urządzeń. | Zachowaj modele i wersje badanej technologii. |
+| D10 | Wyniki z młodych zdrowych dorosłych uznano za walidację po udarze. | Uwzględnij populację. |
+| D11 | Trzy noce badania nazwano trzema niezależnymi grupami osób. | Zachowaj strukturę powtarzanych pomiarów. |
+| D12 | Nieprawidłowy opis osoby odrzucono na podstawie wyniku zegarka. | Nie zastępuj oceny klinicznej urządzeniem konsumenckim. |
+
+**Warsztat rachunkowy:** w fikcyjnej tablicy odniesienia 100 odcinków oznaczono jako sen i 100 jako czuwanie. Algorytm A poprawnie wskazał 95 pierwszych i 40 drugich. Czułość dla snu wynosi 95%, swoistość 40%. Nie są to dane z publikacji, nie opisują długości snu ani stanu zdrowia uczestnika. Oceń konsekwencję odmiennych mianowników. H5P pozostaje powiązany.
+
