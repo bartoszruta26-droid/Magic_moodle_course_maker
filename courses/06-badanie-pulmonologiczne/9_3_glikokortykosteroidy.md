@@ -105,7 +105,7 @@ flowchart TD
  D --> E[Uzgodnienie z wlasciwym zespolem]
 ~~~
 
-[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK24. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
+[H5P — cztery pola opisu glikokortykosteroidów](h5p/09_03_cztery_pola_opisu_glikokortykosteroidow.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty GK1–GK30. Pakiet content-only wymaga bibliotek z manifestu, jego import, renderowanie i dostępność pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów. Niezależna recenzja kliniczna otwarta.
 
 ## 8. Pracownia E — częstość stosowania a udział w łącznej ekspozycji
 
@@ -152,6 +152,21 @@ Ahlroth Pind i wsp. [8] porównali dwie odrębne grupy dorosłych z rozpoznaną 
 
 **Warsztat:** 57,2% − 54,2% = 3 punkty procentowe. Przy różnych mianownikach nie odejmujemy liczby osób jako zmiany indywidualnej. Opracuj zwięzły opis obu grup z datą, źródłem i ograniczeniem wniosku. Nie proponuj modyfikacji leków, dawek ani odstawienia na podstawie tych danych. Ćwiczenie dotyczy dokumentacji, nie kwalifikacji do leczenia.
 
+## 11. Pracownia H — związek statystyczny a przyczynowość w badaniu bezpieczeństwa
+
+Badanie obserwacyjne von Bülow i wsp. [9] obejmowało 529 203 dorosłych z astmą w szwedzkim rejestrze NORDSTAR. Autorzy oceniali związek ekspozycji na wziewne glikokortykosteroidy z występowaniem zdarzeń zdrowotnych, uwzględniając w modelach wiek, płeć oraz ekspozycję na doustne glikokortykosteroidy. W porównaniu kategorii wysokiej ekspozycji bieżącej z brakiem ekspozycji na ICS raportowany HR dla zapalenia płuc wynosił 1,65 (95% CI 1,58–1,72). Jest to iloraz hazardów w danym modelu, nie bezwzględne prawdopodobieństwo zachorowania. Korekta o uwzględnione zmienne nie eliminuje wszystkich potencjalnych czynników zakłócających, w tym różnic między osobami leczonymi z różnych wskazań. Nie jest to wskazanie do samodzielnego odstawienia ani zmiany terapii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| GK25 | HR 1,65 nazwano 65% prawdopodobieństwem zapalenia płuc. | Oddziel miarę względną od ryzyka bezwzględnego. |
+| GK26 | Rejestr obserwacyjny nazwano próbą randomizowaną. | Wskaż rzeczywisty typ badania. |
+| GK27 | Analizę po korekcie uznano za dowód braku zakłóceń. | Zachowaj możliwość zakłóceń resztkowych. |
+| GK28 | Wynik jednej kategorii ekspozycji rozszerzono na wszystkie. | Sprawdź kategorię i grupę odniesienia. |
+| GK29 | Wynik populacyjny zamieniono w zalecenie odstawienia. | Nie modyfikuj leczenia na podstawie warsztatu. |
+| GK30 | W realnym nagłym zagrożeniu oczekuje się na obliczenia. | Natychmiast wezwać 112/999. |
+
+**Rachunek:** rozpiętość raportowanego przedziału 1,72 − 1,58 = 0,14. Nie jest to przedział bezwzględnej częstości zdarzeń. Zapisz rodzaj miary, grupę odniesienia oraz ograniczenie przyczynowości. Bez kalkulacji dawek i oceny stanu zdrowia uczestników.
+
 ## Bibliografia
 
 1. GINA. *Summary Guide for Asthma Management and Prevention*. 2026. [Przewodnik](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf).
@@ -168,3 +183,5 @@ Ahlroth Pind i wsp. [8] porównali dwie odrębne grupy dorosłych z rozpoznaną 
 7. Lehtimäki L, Arvidsson M, Erdemli B i wsp. Regional variation in intensity of inhaled asthma medication and oral corticosteroid use in Denmark, Finland, and Sweden. Eur Clin Respir J. 2022;9(1):2066815. [PMID 35529252](https://pubmed.ncbi.nlm.nih.gov/35529252/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9067971/), DOI 10.1080/20018525.2022.2066815. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Ahlroth Pind C, Ställberg B, Lisspers K i wsp. Pharmacological treatment of asthma in Sweden from 2005 to 2015. J Asthma. 2024;61(4):313–321. [PMID 37910450](https://pubmed.ncbi.nlm.nih.gov/37910450/). DOI 10.1080/02770903.2023.2272798. EN/Szwecja, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. von Bülow A, et al. Use of High-Dose Inhaled Corticosteroids and Risk of Corticosteroid-Related Adverse Events in Asthma Findings From the NORDSTAR Cohort. J Allergy Clin Immunol Pract. 2025;13(7):1609–1619.e5. [PMID 39900241](https://pubmed.ncbi.nlm.nih.gov/39900241/). Odczyt 31.12.2026.
