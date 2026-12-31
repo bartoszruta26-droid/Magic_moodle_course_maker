@@ -1473,6 +1473,21 @@ NEST-3 było randomizowanym badaniem klinicznym III fazy dotyczącym przezczaszk
 
 **Rachunek dokumentacyjny:** 316 + 314 = 630, udziały wynoszą około 50,16% i 49,84%. To rozdział uczestników, nie częstość poprawy ani miara skuteczności. Wykonujemy wyłącznie analizę publikacji i fikcyjnych danych. [H5P: cztery pola dowodu](h5p/13_08_cztery_pola_dowodu_pbm.h5p) łączy hotspoty, cztery obrazy i bezstratnie skompresowane PNG, autorski GIF oraz trzy pytania decyzyjne z wyjaśnieniami. Alternatywa: tabela. Pakiet content-only; render i Moodle otwarte.
 
+## 26b. Pracownia dowodów: punkty końcowe i pewność oszacowań
+
+Przegląd Cochrane z 2025 r. [2] uwzględnił cztery randomizowane badania z udziałem 1420 osób z ostrym udarem niedokrwiennym. Dla niekorzystnego wyniku funkcjonalnego po 90 dniach uwzględniono trzy badania (1408 osób), uzyskując RR 0,93 (95% CI 0,85–1,02) przy wysokiej pewności dowodów. Autorzy ocenili, że porównanie terapii przezczaszkowej z procedurą pozorowaną wskazuje na niewielką lub żadną różnicę w tym wyniku. Pewność dowodów dla innych punktów końcowych była odmienna. Nie jest to dowód uniwersalnej skuteczności ani podstawa do zastąpienia standardowej opieki. Wcześniejsza próba NEST-3 należy do tego obszaru dowodów; nie dodajemy jej uczestników do liczebności przeglądu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PB7 | Wszystkie 1420 osób przypisano każdej analizie. | Zachowaj mianownik danego punktu końcowego. |
+| PB8 | RR 0,93 nazwano odsetkiem osób odzyskujących sprawność. | Rozróżnij iloraz ryzyka i proporcję. |
+| PB9 | Przedział obejmujący 1 nazwano dowodem idealnej równoważności. | Uwzględnij niepewność i zakres wniosku. |
+| PB10 | Wysoką pewność jednego punktu końcowego rozszerzono na wszystkie szkody. | Rozróżnij oceny pewności dla wyników. |
+| PB11 | Przegląd i jego badanie pierwotne dodano jako niezależne próby. | Sprawdź pokrywanie uczestników. |
+| PB12 | W sytuacji faktycznego udaru rozważa się odroczenie pomocy dla metody eksperymentalnej. | Natychmiast wezwać właściwą pomoc. |
+
+**Ćwiczenie:** przygotuj cztery pola opisu: punkt końcowy, okres, liczebność i granica wnioskowania. Nie odtwarzaj parametrów zabiegowych ani nie wykonuj stymulacji na uczestnikach. Dotychczasowy H5P pozostaje powiązany.
+
 ## 27. Bibliografia
 
 Bibliografię opracowano w stylu Vancouver. Źródła obejmują przeglądy systematyczne, wytyczne, dokumenty instytucji państwowych i organizacji specjalistycznych. Stan wiedzy i dostępność zaleceń należy weryfikować przy każdej aktualizacji kursu.
@@ -1505,6 +1520,7 @@ Bibliografię opracowano w stylu Vancouver. Źródła obejmują przeglądy syste
 
 ---
 
+- Cochrane. [Transcranial laser therapy for acute ischaemic stroke, PMID 40704566](https://pubmed.ncbi.nlm.nih.gov/40704566/). Ponowny odczyt 31.12.2026; wyniki i pewność dowodów według punktów końcowych.
 - Hacke W i wsp. [Transcranial laser therapy in acute stroke treatment: results of NEST-3](https://doi.org/10.1161/STROKEAHA.114.005795). Stroke. 2014;45. PMID: 25293665. EN, odczyt 28.12.2026.
 - [Near-Infrared II Photobiomodulation Preconditioning Ameliorates Stroke Injury via Phosphorylation of eNOS](https://doi.org/10.1161/STROKEAHA.123.045358). Stroke. 2024. Publikacja przedkliniczna, EN; odsyłacz do źródła, bez reprodukcji procedury.
 
