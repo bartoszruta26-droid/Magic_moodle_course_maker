@@ -139,9 +139,26 @@ W angielskim czasowniki modalne pozwalają wyrazić zarówno stosunek do faktu, 
 
 **Ćwiczenie B – dialog dokumentacyjny.** A: *May I leave this field blank in the practice sheet?* B: *The instructions do not say. Let's ask the tutor.* Następnie zamień pytanie na *Must I complete all the fields?* i zaproponuj odpowiedź uzależnioną od odczytania wyłącznie fikcyjnej instrukcji. Oceniaj dwa aspekty: poprawność gramatyczną i zachowanie statusu ustalenia. W rzeczywistej pracy wymagania wynikają z właściwych procedur i przepisów, a nie z tego ćwiczenia.
 
+## 6D. Pracownia językowa: pytania zależne i zgłaszanie wątpliwości
+
+W angielskiej mowie zależnej pytania rozstrzygnięcia można wprowadzić przy pomocy *if* lub *whether*, a pytania szczegółowe zachowują odpowiedni zaimek pytajny [8]. W zdaniu podrzędnym stosujemy szyk oznajmujący, np. *I asked where the label was*, nie *where was the label*. W dokumentacji opis pytania nie jest potwierdzeniem zdarzenia. Warto odróżniać *asked whether* (zapytał, czy) od *confirmed that* (potwierdził, że). Nie przypisujemy odpowiedzi, jeżeli jej nie zapisano.
+
+| Karta | Pytanie bezpośrednie | Modelowe zdanie zależne |
+|---|---|---|
+| R1 | Where is the order number? | She asked where the order number was. |
+| R2 | Did the pack arrive? | He asked whether the pack had arrived. |
+| R3 | How many pads are listed? | She asked how many pads were listed. |
+| R4 | Who checked the entry? | He asked who had checked the entry. |
+| R5 | Is the date correct? | She asked if the date was correct. |
+| R6 | Which document is this? | He asked which document it was. |
+
+**Ćwiczenie A – popraw szyk i sens.** Zmień zdania *I asked where was the label* oraz *I asked did the pack arrive* na *I asked where the label was* i *I asked whether the pack had arrived*. Żadna wersja nie dowodzi, że podkład dotarł. W przypadku R4 nie dopisuj wykonawcy. Jeśli pytanie dotyczy informacji nadal aktualnej, zmiana czasu zależy od kontekstu.
+
+**Ćwiczenie B – trzy etapy komunikacji.** W fikcyjnej karcie zapisano: A zadał pytanie o liczbę opakowań, B odpowiedział „I need to check”, C nie udzielił odpowiedzi. Sporządź trzy neutralne zdania, np. *A asked how many packs were listed. B said the entry needed checking. No answer from C was recorded.* Porównaj z odpowiedziami kolegi bez oceniania rzeczywistych dokumentów lub sprzętu. Oceniaj szyk, źródło i zachowanie niewiadomego statusu.
+
 ## 7. H5P i samoocena
 
-[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6 i M1–M6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6, M1–M6 i R1–R6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
 
@@ -157,6 +174,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 6. Cambridge English Grammar Today. [Passive voice](https://dictionary.cambridge.org/pl/grammar/british-grammar/passive-voice) i [Passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 7. Cambridge English Grammar Today. [Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses), [Must](https://dictionary.cambridge.org/grammar/british-grammar/must), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
+
+8. Cambridge English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech), [If or whether?](https://dictionary.cambridge.org/grammar/british-grammar/if-or-whether), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
