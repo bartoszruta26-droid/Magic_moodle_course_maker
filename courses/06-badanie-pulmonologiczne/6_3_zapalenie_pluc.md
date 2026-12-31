@@ -89,7 +89,7 @@ Bruns i wsp. [6] obserwowali 119 hospitalizowanych osób z pozaszpitalnym zapale
 
 **Warsztat:** w 25 fikcyjnych raportach 18 wskazuje datę, 17 źródło, 13 obie informacje; kompletność obu pól: 52%, tylko data: pięć, tylko źródło: cztery, żadne: trzy. Nie są to dane z badania [6]. Opracuj krótką notę z trzema perspektywami i ograniczeniami porównania. Nie badaj osób, nie interpretuj indywidualnych wyników klinicznych, nie zmieniaj leczenia.
 
-[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP18. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
+[H5P — cztery pola opisu przebiegu](h5p/06_03_cztery_pola_przebiegu_zapalenia_pluc.h5p): trzy pytania z objaśnieniami i autorska czteroklatkowa infografika GIF (3,2 s, bez pętli). Alternatywa tekstowa: data, źródło, wynik i ograniczenie; karty ZP1–ZP24. Pakiet content-only, wymaga bibliotek z manifestu. Import i dostępność w Moodle pozostają do sprawdzenia. Grafika SVG własna.
 
 ## 7.1. Stacja F — ustępowanie objawów a powrót do codzienności
 
@@ -121,6 +121,21 @@ Przegląd systematyczny [8] dotyczący powrotu do zdrowia dorosłych hospitalizo
 
 **Warsztat:** przygotuj fikcyjną notatkę rozróżniającą datę wypisu, źródło relacji, stopień ograniczenia funkcjonalnego według opisu i status dalszego kontaktu. Nie odtwarzaj skal ani nie ustalaj terminu powrotu do pracy. H5P pozostaje powiązany.
 
+## 7.3. Stacja H — osobne domeny funkcjonowania w obserwacji odległej
+
+Han i wsp. [9] przeanalizowali prospektywną kohortę 296 hospitalizowanych osób w wieku co najmniej 50 lat z pozaszpitalnym zapaleniem płuc. Oceniano odległe wyniki dotyczące podstawowych i złożonych czynności życia codziennego, funkcji poznawczych, zatrudnienia oraz jakości życia w sześciomiesięcznej obserwacji telefonicznej. Są to odrębne domeny, których nie należy sumować jako odrębnych osób ani utożsamiać ze stanem radiologicznym płuc. Uczestników wyłoniono z określonej populacji szpitalnej; ich wyniki nie wyznaczają przebiegu rekonwalescencji każdej osoby. W ćwiczeniu nie wykonujemy ocen poznawczych lub funkcjonalnych na ludziach.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| ZP19 | Wyniki wszystkich domen zsumowano jako liczbę osób. | Uwzględnij możliwość pokrywania się. |
+| ZP20 | Grupę hospitalizowaną w wieku 50+ uznano za reprezentację wszystkich grup wieku. | Zachowaj dobór badania. |
+| ZP21 | Sześciomiesięczną relację zapisano jako stan podczas wypisu. | Rozdziel momenty oceny. |
+| ZP22 | Zmianę funkcji poznawczej utożsamiono z wynikiem obrazowania płuc. | Oddziel miary. |
+| ZP23 | Brak odpowiedzi telefonicznej nazwano brakiem ograniczeń. | Zachowaj niewiadomą. |
+| ZP24 | Rzeczywiste nagłe pogorszenie ma czekać na planowy wywiad. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Ćwiczenie:** w syntetycznych 20 kartach dziewięć zawiera opis funkcjonowania, osiem opis jakości życia, pięć oba pola. Kompletność obu: 25%, co najmniej jednego: 60%. Nie opisuje to skuteczności leczenia. Opracuj zwięzłe przekazanie z datą, źródłem, zakresem i ograniczeniem; nie ustalaj terminu powrotu do pracy ani terapii. H5P pozostaje powiązany.
+
 ## Bibliografia
 
 1. CDC. About Pneumonia. Aktualizacja 2026. [Źródło](https://www.cdc.gov/pneumonia/about/).
@@ -136,3 +151,5 @@ Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu 
 7. Marrie TJ, Beecroft MD, Herman-Gnjidic Z. Resolution of symptoms in patients with community-acquired pneumonia treated on an ambulatory basis. J Infect. 2004;49(4):302–309. [PMID 15474628](https://pubmed.ncbi.nlm.nih.gov/15474628/), DOI 10.1016/j.jinf.2003.11.013. Kanada, EN; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 8. Patient-reported outcome measures in the recovery of adults hospitalised with community-acquired pneumonia: a systematic review. [PMID 30635298](https://pubmed.ncbi.nlm.nih.gov/30635298/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+9. Han JH, et al. Community-acquired pneumonia in hospitalized adults: long-term morbidities and their risk factors. BMC Infect Dis. 2025;25:826. [PMID 40597744](https://pubmed.ncbi.nlm.nih.gov/40597744/). Odczyt 31.12.2026.
