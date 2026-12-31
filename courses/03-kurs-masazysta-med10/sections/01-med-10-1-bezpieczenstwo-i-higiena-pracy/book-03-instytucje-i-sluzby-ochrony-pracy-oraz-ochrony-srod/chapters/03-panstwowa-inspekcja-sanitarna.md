@@ -104,6 +104,21 @@ Artykuł 29a ustawy o PIS [9] dotyczy ochrony prawnie chronionych tajemnic kontr
 
 **Symulacja:** uporządkuj fikcyjne dokumenty według daty otrzymania, rodzaju, adresata oraz statusu. Wyjaśnij różnicę między notatką, zawiadomieniem i potwierdzonym działaniem. Nie wysyłaj dokumentów ani nie obliczaj wiążących terminów rzeczywistej sprawy. H5P pozostaje powiązany.
 
+## 4.4. Pracownia F — rozpoznawanie źródła i rodzaju dokumentu
+
+W materiale informacyjnym GIS z 25.10.2024 [5] rozróżniono dokumenty potwierdzające tożsamość i upoważnienie do kontroli, zawiadomienie o zamiarze jej wszczęcia oraz protokół sporządzany po przeprowadzeniu czynności. Zawiadomienie nie występuje w każdej sytuacji; przewidziane prawem wyjątki obejmują m.in. okoliczności bezpośredniego zagrożenia. Informacje GIS stanowią pomoc w zrozumieniu procesu, nie zastępują aktualnych przepisów ani oceny indywidualnej sprawy. W ćwiczeniu nie tworzymy wzorów urzędowych, nie odgrywamy kontroli na osobach i nie podszywamy się pod inspektora. Rozpoznajemy jedynie charakter anonimowych kart opisowych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS31 | Informację o planowanym terminie uznano za protokół. | Odróżnij etap planowania i zapis wyników. |
+| PS32 | Niezweryfikowane zgłoszenie przyjęto za dowód umocowania osoby. | Wątpliwości wyjaśnij poprzez oficjalny kontakt właściwej instytucji. |
+| PS33 | Nie otrzymano zawiadomienia, więc założono brak możliwości kontroli. | Uwzględnij wyjątki prawne. |
+| PS34 | Projekt notatki pracownika nazwano zaleceniem urzędowym. | Zachowaj źródło dokumentu. |
+| PS35 | Potwierdzenie otrzymania protokołu zastąpiło potwierdzenie wykonania działań. | Rozdziel statusy. |
+| PS36 | W realnym bezpośrednim zagrożeniu oczekuje się na formalności. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** uporządkuj trzy fikcyjne opisy dokumentów według czasu, rodzaju, źródła i zakresu; przygotuj pytanie do osoby właściwej. Nie używaj prawdziwych danych ani dokumentów urzędowych. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
 [H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
@@ -124,6 +139,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 8. Ustawa o PIS, art. 27 ust. 1–2 oraz 31a. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 9. Ustawa o PIS, art. 29a, 30 i 31. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
+
+10. GIS. [Kontrola Państwowej Inspekcji Sanitarnej? Sprawdź zasady!](https://www.gov.pl/web/gis/kontrola-panstwowej-inspekcji-sanitarnej-sprawdz-zasady), 25.10.2024, PL; aktualny odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
