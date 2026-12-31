@@ -87,6 +87,21 @@ W [KKK 2493–2497](https://www.vatican.va/content/catechism/en/part_three/secti
 
 **Warsztat:** opracuj sprostowanie fikcyjnego komunikatu, w którym podano nieprawidłową datę. Wskaż pierwotny zakres odbiorców, treść korekty i status potwierdzenia jej odbioru. Nie wysyłaj wiadomości ani nie ujawniaj rzeczywistych danych. Konfiguracja ocen i H5P pozostaje bez zmian. Źródło EN, odczyt 30.12.2026.
 
+## Pracownia końcowa V. Od ustalenia faktu do odpowiedzialnego działania
+
+Jan Paweł II w [Fides et ratio, nr 25](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) omawia pragnienie prawdy, znaczenie poznania naukowego oraz praktyczne poszukiwanie dobra, które należy czynić. Podkreśla także szacunek dla osobistej drogi człowieka i moralną odpowiedzialność poszukiwania prawdy. W ćwiczeniu nie utożsamiamy przypuszczenia z faktem, a samej wiedzy z uzasadnieniem każdego działania. Rozpoznanie prawdziwości informacji i wybór proporcjonalnej odpowiedzi to dwa powiązane, ale odrębne zadania.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z25 | Wiedza o błędzie uzasadnia dowolny sposób jego ujawnienia. | Uwzględnij cel, zakres oraz dobro odbiorców. |
+| Z26 | Przekonanie zastępuje źródło sprawdzalne. | Odróżnij przekonanie od potwierdzonego faktu. |
+| Z27 | Potwierdzono część informacji, lecz ogłoszono całość. | Ogranicz twierdzenie do zakresu dowodu. |
+| Z28 | Dociekanie prawdy uznano za powód wymuszenia deklaracji. | Szanuj autonomię uczestnika. |
+| Z29 | Błąd został wykazany, ale brak jasnego kroku naprawy. | Opracuj proporcjonalny sposób korekty. |
+| Z30 | Niepewność wykorzystano jako uzasadnienie bezczynności wobec realnego zagrożenia. | Zachowaj właściwą drogę ochrony. |
+
+**Warsztat:** opracuj modelową notę o błędnie ogłoszonej godzinie spotkania. Rozdziel zweryfikowany fakt, nadal otwarte pytanie, dobro adresatów i możliwy sposób sprostowania. Nie wymuszamy osobistej deklaracji ani nie wysyłamy wiadomości. H5P i konfiguracja ocen pozostają bez zmian. Źródło odczytano 31.12.2026.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
