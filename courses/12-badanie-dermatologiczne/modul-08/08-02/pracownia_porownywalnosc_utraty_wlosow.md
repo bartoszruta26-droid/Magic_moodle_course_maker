@@ -88,6 +88,21 @@ Nie i Hou [4] opracowali półilościową skalę łysienia androgenowego z wykor
 
 **Ćwiczenie:** dwaj fikcyjni recenzenci przypisali 16 z 20 abstrakcyjnych kart do identycznych kategorii opisowych. Prosta zgodność to 80%; nie wyznaczono kappa, ponieważ nie ma danych o rozkładach kategorii. Zapisz obszar, datę, wersję schematu oraz status. Nie oceniaj osób, nie diagnozuj ani nie wykonuj fotografii klinicznej. H5P pozostaje powiązany.
 
+## 3.3. Stacja E — historia wersji i warunki powstania obrazu
+
+Ashique i Kaliyadan [5] zwrócili uwagę na znaczenie porównywalnych warunków fotografii w dokumentacji dotyczącej włosów, m.in. oświetlenia, pozycji, ustawień aparatu i tła. Jest to opracowanie metodyczne z 2011 r., a nie badanie skuteczności terapii. W ćwiczeniu nie wykonujemy zdjęć osób. Analizujemy abstrakcyjne schematy graficzne i ich metadane. Zmiana kontrastu lub tła może zmienić wygląd dokumentu niezależnie od zmian biologicznych. Zachowanie oryginalnej wersji oraz informacji o ewentualnej obróbce ułatwia wyjaśnianie różnic, lecz nie gwarantuje prawidłowej interpretacji medycznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW25 | Porównano obraz źródłowy i jego przetworzoną kopię. | Zachowaj historię wersji. |
+| UW26 | Zmieniony kontrast nazwano zmianą liczby włosów. | Oddziel cechę obrazu i biologiczny wniosek. |
+| UW27 | Brak informacji o tle pominięto. | Zapisz ograniczenie porównania. |
+| UW28 | Stary artykuł metodyczny uznano za aktualny protokół każdej placówki. | Sprawdź datę i kompetentne źródło. |
+| UW29 | Obraz bez identyfikatora wersji uznano za źródłowy. | Oznacz nieustalone pochodzenie. |
+| UW30 | Zdjęcie rzeczywistej osoby ma zostać użyte bez sprawdzenia prawa. | Zastąp autorskim schematem. |
+
+**Ćwiczenie:** w modelowych 20 plikach 14 zawiera metrykę wersji, 12 opis tła, 10 obie informacje. Udział kompletności obu pól to 50%. Nie jest to miara klinicznej dokładności. Uporządkuj fikcyjne metadane i nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
 [Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
@@ -104,3 +119,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 3. Verzì AE, Lacarrubba F, Micali G. Use of Low-Cost Videomicroscopy versus Standard Videodermatoscopy in Trichoscopy: A Controlled, Blinded Noninferiority Trial. Skin Appendage Disord. 2016;1(4):172–174. [PMID 27386460](https://pubmed.ncbi.nlm.nih.gov/27386460/), DOI 10.1159/000442993. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 4. Nie J, Hou W. A semiquantitative grading scale for frontal and vertex of androgenetic alopecia. Int J Dermatol. 2019;58(5):582–588. [PMID 30592306](https://pubmed.ncbi.nlm.nih.gov/30592306/), DOI 10.1111/ijd.14324. EN/Chiny, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+5. Ashique KT, Kaliyadan F. Clinical photography for trichology practice: tips and tricks. Int J Trichology. 2011;3(1):7–13. [PMID 21769229](https://pubmed.ncbi.nlm.nih.gov/21769229/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3129132/), DOI 10.4103/0974-7753.82118. EN/Indie, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
