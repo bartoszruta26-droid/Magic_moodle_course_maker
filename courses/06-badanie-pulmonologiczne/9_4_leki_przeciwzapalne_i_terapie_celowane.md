@@ -70,6 +70,25 @@ Przykład: raport Y wykazuje FVC 78% wartości należnej w styczniu i 72% w lipc
 5. Przy immunomodulacji chory zgłasza gorączkę i narastającą duszność. Potrzebna jest pilna ocena zakażenia lub innej przyczyny pogorszenia, nie automatyczne zwiększanie immunosupresji.
 6. W karcie biologiku brak daty podania i numeru serii. Odtwórz je z autoryzowanej dokumentacji w fikcyjnym ćwiczeniu; nie wymyślaj danych. Identyfikowalność produktu jest elementem bezpieczeństwa [5].
 
+## 6A. Pracownia E: częstość zdarzeń a odsetek osób
+
+W randomizowanej próbie NAVIGATOR [8], obejmującej 1061 uczestników z ciężką niekontrolowaną astmą, główny punkt końcowy dotyczył rocznej częstości zaostrzeń. Autorzy raportowali iloraz częstości 0,44 z 95% przedziałem ufności 0,37–0,53. Częstość zdarzeń odnosi się do czasu obserwacji i może obejmować powtarzające się zdarzenia u tej samej osoby. Nie należy interpretować ilorazu jako odsetka osób, które odniosą korzyść, ani traktować go jako indywidualnej prognozy. Badanie było finansowane przez producentów; ocena obejmuje przedmiot i metodę publikacji. Nie kwalifikujemy do terapii i nie ustalamy dawkowania.
+
+![Cztery pola analizy terapii](media/09_04_cztery_pola_opisu_terapii.svg)
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TC1 | Iloraz częstości nazwano odsetkiem pacjentów. | Rozdziel miary. |
+| TC2 | Kilka zdarzeń jednej osoby uznano za kilka osób. | Zachowaj jednostkę analizy. |
+| TC3 | Wynik grupy przepisano jako gwarancję indywidualną. | Wskaż ograniczenia. |
+| TC4 | Dwa okresy o różnej długości porównano tylko liczbą zdarzeń. | Sprawdź mianownik czasowy. |
+| TC5 | Miary skuteczności utożsamiono z bezpieczeństwem. | Analizuj odrębne punkty końcowe. |
+| TC6 | Natychmiastową pomoc zastąpiono analizą wyniku badań. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** dla dwóch fikcyjnych rejestrów zdarzeń neutralnych oblicz częstości: A = 12 zdarzeń na 24 jednostki czasu, B = 9 na 18. Obie wynoszą 0,5 na jednostkę czasu, mimo różnych liczników. Nie są to dane medyczne ani prognozy. Zapisz cztery pola metryki i omów, jak można wyjaśnić znaczenie miary bez składania obietnic pacjentowi.
+
+[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabela TC1–TC6. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
+
 ## 7. Ocena
 
 Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka, ocena możliwych działań niepożądanych oraz przekaz do zespołu. Próg 8/10, niebezpieczna decyzja wymaga powtórzenia stacji. Nie sprawdzamy rzeczywistego podawania leków. Raport obejmuje także datę kolejnego przeglądu wyznaczoną przez lekarza.
@@ -83,5 +102,7 @@ Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka,
 5. EMA. Tezspire (tezepelumab). [Informacja o produkcie](https://www.ema.europa.eu/en/documents/product-information/tezspire-epar-product-information_en.pdf).
 6. ACR/CHEST. Guideline for Treatment of ILD in People with Systemic Autoimmune Rheumatic Diseases. 2023, publ. 2024. [Wytyczne](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.25348).
 7. ATS/ERS/JRS/ALAT. IPF (an Update) and Progressive Pulmonary Fibrosis in Adults. 2022. [Wytyczne](https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/).
+
+8. **Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.** [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
