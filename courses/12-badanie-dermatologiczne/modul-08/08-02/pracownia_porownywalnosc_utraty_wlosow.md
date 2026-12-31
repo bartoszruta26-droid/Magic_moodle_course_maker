@@ -103,9 +103,24 @@ Ashique i Kaliyadan [5] zwrócili uwagę na znaczenie porównywalnych warunków 
 
 **Ćwiczenie:** w modelowych 20 plikach 14 zawiera metrykę wersji, 12 opis tła, 10 obie informacje. Udział kompletności obu pól to 50%. Nie jest to miara klinicznej dokładności. Uporządkuj fikcyjne metadane i nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
 
+## 3.4. Stacja F — populacja odniesienia i powtarzalność oceny atlasu
+
+Ma i wsp. [6] opracowali atlas utraty włosów na podstawie obrazów 400 zdrowych chińskich mężczyzn o różnym nasileniu opisywanego problemu. W pracach uczestniczyło pięciu dermatologów; autorzy raportowali korelację Pearsona powyżej 0,8 między ocenami oraz ICC powyżej 0,9 dla powtórnych ocen tego samego specjalisty. Ponieważ są to różne miary, nie można ich bezpośrednio przekształcić w odsetek poprawnych diagnoz. Wyniki dotyczą badanego atlasu i populacji, nie wszystkich kategorii utraty włosów. Nie odtwarzamy atlasu ani jego fotografii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW31 | Pięciu oceniających uznano za pięciu badanych uczestników. | Rozdziel role i liczebności. |
+| UW32 | ICC wyrażono jako procent potwierdzonych diagnoz. | Zachowaj definicję miary powtarzalności. |
+| UW33 | Korelację utożsamiono z identycznością wszystkich ocen. | Rozróżnij związek i zgodność. |
+| UW34 | Atlas dla określonej grupy zastosowano bez dowodów do każdej populacji. | Zapisz zakres badania. |
+| UW35 | Wynik obrazu nazwano rozpoznaniem przyczyny. | Ogranicz do opisu i oceny specjalisty. |
+| UW36 | Materiał źródłowy skopiowano bez sprawdzenia licencji. | Wybierz autorską ilustrację albo odsyłacz. |
+
+**Ćwiczenie:** w fikcyjnej tablicy ocen dwóch recenzentów oba ciągi rosną, ale drugi ma każdą wartość większą o jeden. Związek liniowy może być doskonały mimo rozbieżności ocen. Użyj wyłącznie symbolicznych punktów, nie skali klinicznej. Zapisz ograniczenia, wersję i źródło dokumentu. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie ograniczenia, zachowanie jednostki, neutralne przekazanie i ochronę prywatności. Uczeń poprawia błędną interpretację w tym samym fikcyjnym raporcie. Nie dołącza prawdziwych danych medycznych. Rozdział uzupełniający rozwijamy do 2500–3500 słów, minimum połowę przeznaczając na praktykę. Niezależna recenzja dermatologiczna pozostaje otwarta.
 
@@ -121,3 +136,5 @@ EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorski
 4. Nie J, Hou W. A semiquantitative grading scale for frontal and vertex of androgenetic alopecia. Int J Dermatol. 2019;58(5):582–588. [PMID 30592306](https://pubmed.ncbi.nlm.nih.gov/30592306/), DOI 10.1111/ijd.14324. EN/Chiny, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 5. Ashique KT, Kaliyadan F. Clinical photography for trichology practice: tips and tricks. Int J Trichology. 2011;3(1):7–13. [PMID 21769229](https://pubmed.ncbi.nlm.nih.gov/21769229/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3129132/), DOI 10.4103/0974-7753.82118. EN/Indie, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+6. Ma R, Ni C, Lin J i wsp. Establishment and validation of a hair fall atlas for Chinese men based on trichoscopy. Int J Cosmet Sci. 2026;48(3):657–666. [PMID 41447192](https://pubmed.ncbi.nlm.nih.gov/41447192/), DOI 10.1111/ics.70043. Chiny, EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
