@@ -104,7 +104,22 @@ Artykuły 16–18 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz obja�
 
 **Warsztat:** przygotuj cztery fikcyjne metryki: udzielona informacja, zakres proponowanej czynności, odnotowana decyzja i niewiadoma. Dla każdej wskaż, kto może wyjaśnić problem. Nie twórz rzeczywistych formularzy zgody ani nie zbieraj danych medycznych. Rozdziel edukację, uprawnienie i odpowiedzialność prawną.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM12. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.3. Pracownia F — prawo dostępu do dokumentacji i zakres upoważnienia
+
+Artykuły 23–26 ustawy o prawach pacjenta oraz objaśnienia RPP [8] wskazują prawo pacjenta do dokumentacji dotyczącej jego zdrowia i świadczeń oraz obowiązki podmiotu udzielającego świadczeń. Dostęp przysługuje również, w granicach właściwych przepisów, przedstawicielowi ustawowemu i osobie upoważnionej przez pacjenta. Dostęp do informacji w określonym celu nie oznacza nieograniczonego prawa do dalszego publikowania danych lub przekazywania ich dowolnym osobom. Różne formy udostępniania i szczególne okoliczności prawne trzeba rozpatrywać zgodnie z aktualnym prawem. W kursie nie rozstrzygamy indywidualnych uprawnień, a sprawy rzeczywiste kierujemy do odpowiedzialnego podmiotu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM13 | Prawo pacjenta do dostępu utożsamiono z publicznością akt. | Rozróżnij dostęp uprawniony i publikację. |
+| PM14 | Osoba zgłasza upoważnienie, lecz zakres jest niejasny. | Skieruj sprawę do właściwego podmiotu w celu weryfikacji. |
+| PM15 | Potwierdzenie wniosku nazwano potwierdzeniem wydania dokumentacji. | Zapisz rzeczywisty status. |
+| PM16 | Nieznany odbiorca sam deklaruje uprawnienie. | Nie przekazuj danych bez ustalenia podstawy. |
+| PM17 | Notatka szkoleniowa została nazwana prawdziwą dokumentacją medyczną. | Zachowaj prawdziwy charakter materiału. |
+| PM18 | Formularz kursowy ma rozstrzygać spór o dostęp. | Wskaż właściwą rolę i potrzebę oceny prawnej. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki zgłoszeń, bez nazwisk, diagnoz i danych identyfikacyjnych. Ustal odbiorcę, zakres, źródło potwierdzenia tożsamości lub upoważnienia oraz status obsługi. Nie twórz rzeczywistych dokumentów upoważniających ani nie udostępniaj danych. Oceniana jest poprawność rozróżnienia etapów, a nie rzeczywista kwalifikacja prawna.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM18. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -117,5 +132,7 @@ Artykuły 16–18 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz obja�
 6. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji – fundament świadomego leczenia](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia). PL, odczyt 31.12.2026. Parafraza autorska; grafika poniżej jest autorska, nie reprodukuje materiału RPP.
 
 7. Ustawa o prawach pacjenta, art. 16–18, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html); RPP, [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych). Odczyt 31.12.2026. Przed zastosowaniem sprawdzić późniejsze zmiany i właściwe przepisy szczególne. Parafraza autorska.
+
+8. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 23–26, [tekst ujednolicony](https://eli.gov.pl/api/acts/DU/2009/417/text/U/D20090417Lj.pdf); RPP, [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej). PL, odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualne przepisy.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
