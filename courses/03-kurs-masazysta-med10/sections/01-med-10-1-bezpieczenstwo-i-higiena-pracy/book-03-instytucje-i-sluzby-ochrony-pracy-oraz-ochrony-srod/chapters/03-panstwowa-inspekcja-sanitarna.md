@@ -74,6 +74,21 @@ Artykuły 10 i 12 ustawy o PIS [1,6] rozróżniają poziom centralny, wojewódzk
 
 **Symulacja:** opracuj kartę trzech fikcyjnych spraw z odrębnymi polami: lokalizacja, przedmiot, typ dokumentu, źródło podstawy prawnej, status właściwości. W dwóch wpisach brakuje przedmiotu, w jednym informacji o obszarze; nie zgaduj adresata. Napisz pytanie wyjaśniające bez danych klientów. Nie wysyłaj dokumentów ani nie występuj w imieniu organu. Po zakończeniu wskazać, które informacje są pewne, a które wymagają recenzji prawnej.
 
+## 4.2. Pracownia D — ustalenie, decyzja i status wykonania
+
+W art. 27 ustawy o PIS [8] wskazano różnicę między nakazem usunięcia stwierdzonych uchybień w określonym terminie a decyzjami w sytuacji naruszenia prowadzącego do bezpośredniego zagrożenia życia lub zdrowia. Te ostatnie decyzje podlegają natychmiastowemu wykonaniu. Przepis dotyczy kompetencji właściwego organu; masażysta nie może uznać wewnętrznej notatki za decyzję administracyjną ani wyznaczać terminów urzędowych. Artykuł 31a określa również sytuacje szczególne, gdy organ wyższego stopnia przejmuje czynności w pierwszej instancji. Jest to uzupełnienie wcześniejszej nauki o właściwości, nie uniwersalny algorytm obsługi każdej sprawy.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PS19 | Obserwacja pracownika została nazwana urzędowym nakazem. | Popraw typ i źródło dokumentu. |
+| PS20 | Data planu naprawy zastąpiła datę wykonania. | Zachowaj osobne statusy. |
+| PS21 | Termin odczytano z innej decyzji. | Nie przenoś terminów między sprawami. |
+| PS22 | Założono, że organ wyższego stopnia nigdy nie działa w pierwszej instancji. | Uwzględnij wyjątki ustawowe. |
+| PS23 | Zapis o usunięciu nieprawidłowości uznano za potwierdzenie całkowitego bezpieczeństwa. | Ustal zakres weryfikacji. |
+| PS24 | W realnym bezpośrednim zagrożeniu oczekuje się na termin naprawy. | Nie opóźniaj właściwej pomocy. |
+
+**Symulacja:** opracuj modelowy rejestr trzech uchybień z odrębnymi polami: obserwacja, źródło ustalenia, właściwa osoba, termin wynikający z potwierdzonego dokumentu i status wykonania. W jednym przypadku termin jest nieznany, w drugim wykonanie niepotwierdzone, a w trzecim zapis zamknięty tylko administracyjnie. Nie odtwarzaj decyzji urzędowych, nie wysyłaj dokumentów. Uzgodnij pytania do osoby uprawnionej i zapisz ograniczenia. H5P pozostaje powiązany.
+
 ## 5. H5P i samoocena
 
 [H5P — cztery pola nadzoru sanitarnego](01_03_02_cztery_pola_nadzoru_sanitarnego.h5p) zawiera klikalną mapę, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia oraz trzy pytania jednokrotnego wyboru z objaśnieniami. Alternatywą jest tabela czterech pól i karty PS1–PS6. Pakiet content-only wymaga bibliotek z manifestu; import, renderowanie i dostępność pozostają do sprawdzenia.
@@ -90,6 +105,8 @@ Po dwa punkty za rozpoznanie źródła, zakresu, daty, statusu i granic kompeten
 
 6. Ustawa o PIS, art. 10 i 12. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), z uwzględnieniem potrzeby weryfikacji późniejszych zmian.
 7. WSSE Poznań. [Zadania i kompetencje](https://www.gov.pl/web/wsse-poznan/zadania-i-kompetencje). PL, odczyt 31.12.2026.
+
+8. Ustawa o PIS, art. 27 ust. 1–2 oraz 31a. [Tekst jednolity Dz.U. 2024 poz. 416](https://eli.gov.pl/api/acts/DU/2024/416/text.html), odczyt 31.12.2026; przed zastosowaniem sprawdzić zmiany. Parafraza autorska; scenariusz syntetyczny.
 
 PL, odczyt 31.12.2026. Parafrazy, przykłady, grafiki i diagram autorskie. Usunięto nieadekwatny ogólny szablon techniki masażu. Recenzja BHP i prawna otwarte.
 
