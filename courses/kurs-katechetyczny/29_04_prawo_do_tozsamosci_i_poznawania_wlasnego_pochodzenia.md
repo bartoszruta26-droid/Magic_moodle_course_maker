@@ -96,6 +96,21 @@ Artykuł 5 Konwencji o prawach dziecka [5] uwzględnia odpowiedzialność, prawa
 
 **Warsztat:** opracuj dwa bezpieczne warianty ćwiczenia o tożsamości dla fikcyjnych grup w różnym wieku. Zaznacz, gdzie potrzebne są dodatkowe objaśnienia, wybór formy odpowiedzi i wsparcie opiekuna. Nie używaj rzeczywistych dokumentów ani nie wymagaj deklaracji wiary. H5P pozostaje powiązany.
 
+## 6.4. Pracownia dobra dziecka i ochrony jego tożsamości
+
+Artykuł 3 Konwencji o prawach dziecka [7] nakazuje uwzględniać najlepsze interesy dziecka jako podstawową przesłankę działań, które go dotyczą. Uwzględnia również potrzebę opieki i ochrony, z poszanowaniem odpowiedzialności właściwych opiekunów. W połączeniu z art. 8 o tożsamości oznacza to, że zagadnienia osobiste należy omawiać z szacunkiem dla sytuacji i praw konkretnego dziecka. Nie jest to podstawa do samodzielnego rozstrzygania przez katechetę sporów rodzinnych lub prawa dostępu do akt. W planowaniu dydaktyki można wybrać rozwiązanie, które nie wymaga ujawnienia prywatnej historii żadnego ucznia.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| TO25 | Zainteresowania grupy postawiono ponad prywatnością dziecka. | Zastosuj neutralny przykład. |
+| TO26 | Dobro dziecka utożsamiono z wygodą organizatora. | Rozważ potrzeby i bezpieczeństwo dziecka. |
+| TO27 | Prowadzący sam interpretuje dokument rodzinny. | Nie przypisuj sobie kompetencji prawnych. |
+| TO28 | Uczeń może wybrać fikcyjną postać zamiast własnej historii. | Uznaj równoważność form. |
+| TO29 | Opieka została przedstawiona jako prawo do nieograniczonej kontroli. | Rozdziel odpowiedzialność od naruszania prywatności. |
+| TO30 | Zgłoszenie krzywdy ma czekać na zakończenie zajęć. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj dwa warianty zajęć o tożsamości i porównaj je według dostępności, ochrony informacji oraz możliwości zadawania pytań. Oceniaj pracę, nie osobiste pochodzenie ani przekonania ucznia. H5P pozostaje powiązany.
+
 ## 7. H5P i kryteria oceny
 
 [H5P: cztery pola opisu tożsamości](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p) — cztery klikalne pola, wybór etapów infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z objaśnieniami. Alternatywa tekstowa: TO1–TO6. Pakiet content-only wymaga bibliotek z manifestu, import i dostępność Moodle otwarte. Ocenie podlega rozróżnienie źródła i kompetencji, szacunek, poprawność uzasadnień oraz prywatność. Nie oceniamy wiary ani sytuacji rodzinnej. Docelowo 2500–3500 słów.
@@ -113,3 +128,5 @@ Artykuł 5 Konwencji o prawach dziecka [5] uwzględnia odpowiedzialność, prawa
 6. Komitet Praw Dziecka ONZ. [Statement on article 5, 11.10.2023](https://www.ohchr.org/sites/default/files/documents/hrbodies/crc/statements/CRC-Article-5-statement.pdf#page=3), EN. Parafrazy autorskie; recenzja prawna i pedagogiczna otwarta.
 
 Odczyt 30.12.2026. Parafrazy i karty autorskie; recenzja teologiczna, pedagogiczna, prawna i Moodle otwarte.
+
+7. ONZ. Convention on the Rights of the Child, art. 3 i 8. [Tekst EN](https://www.ohchr.org/sites/default/files/crc.pdf#page=2), odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja prawna i pedagogiczna otwarta.
