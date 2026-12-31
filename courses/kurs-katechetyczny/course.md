@@ -1775,8 +1775,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/29_04_cztery_pola_opisu_tozsamosci.h5p)
 
 #### 29.5. Znaczenie imienia
-- Plik: `29_05_znaczenie_imienia.md`
-- Status: do opracowania
+- Plik: [29_05_znaczenie_imienia.md](29_05_znaczenie_imienia.md)
+- Status: szkic praktyczny, recenzja i dalsza rozbudowa
+- [H5P do pilotażu](h5p/29_05_cztery_pola_opisu_imienia.h5p)
 
 #### 29.6. Imię chrzcielne i tradycja patronów
 - Plik: `29_06_imie_chrzcielne_i_tradycja_patronow.md`
