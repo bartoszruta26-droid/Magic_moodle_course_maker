@@ -147,6 +147,21 @@ Ursem i wsp. [12] porównali trzy metody oznaczania TSH, wykorzystując 60 celow
 
 **Ćwiczenie:** dwie abstrakcyjne serie A=(9,10,11) i B=(12,13,14) mają taki sam rozstęp 2, ale różne średnie 10 i 13. Różnica średnich nie jest miarą rozrzutu. Liczby nie są wynikami hormonalnymi. Sporządź metrykę metody i odniesienia, odnotuj niewiadome oraz granice wniosku. H5P pozostaje powiązany.
 
+## 11. Pracownia J — certyfikat a wynik niezależnego porównania
+
+W niezależnej ocenie 19 urządzeń POCT do oznaczania HbA1c [13] pięć spełniło kryteria IFCC i NGSP z co najmniej jedną wtórną procedurą odniesienia, pięć spełniło jedynie kryteria IFCC, a dziewięć nie spełniło żadnego z tych dwóch zestawów kryteriów w badaniu. Większość urządzeń miała wówczas certyfikat IFCC i/lub NGSP. Wniosek dotyczy określonej oceny analitycznej, a nie automatycznego zakazu stosowania wszystkich urządzeń danej klasy. Dokumentacja producenta, certyfikacja, niezależne wyniki i lokalna kontrola jakości to odrębne informacje. Nie dobieramy analizatora do konkretnego pacjenta i nie ustalamy progów decyzji medycznej.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| TE31 | 19 urządzeń nazwano liczbą pacjentów. | Rozdziel jednostki projektu. |
+| TE32 | Certyfikat uznano za identyczność każdego wyniku. | Sprawdź zakres i aktualność danych. |
+| TE33 | Pięć spełniających oba kryteria dodano dwukrotnie. | Zastosuj rozłączne kategorie. |
+| TE34 | Wyniki badania przeniesiono na każdy model i wersję odczynnika. | Zachowaj granice dowodów. |
+| TE35 | Nieznaną metodę zastąpiono nazwą znanego analizatora. | Zapisz niewiadomą. |
+| TE36 | Wynik ćwiczenia ma ustalić dawkę leku. | Nie; przekaż pytanie do właściwego zespołu. |
+
+**Ćwiczenie:** oblicz odsetki 5/19, 5/19 i 9/19, odpowiednio około 26,3%, 26,3% i 47,4%. Suma zaokrąglonych do całkowitych odsetków może wynosić 99%, mimo pełnego zestawu. Uzupełnij fikcyjną metrykę: model, wersja, zakres rzeczywistej oceny i status dowodu. Nie przeprowadzaj pomiarów. H5P pozostaje powiązany.
+
 ## Literatura
 
 1. Parlament Europejski i Rada. Rozporządzenie (UE) 2017/746, art. 56 i zał. XIII. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/746).
@@ -168,3 +183,5 @@ Dostęp 24.12.2026 oraz 30.12.2026. Recenzja kliniczna, laboratoryjna i import M
 11. ATA. [Standardization and Harmonization](https://www.thyroid.org/professionals/laboratory-services-library/standardization-and-harmonization/). EN, odczyt 30.12.2026. Parafrazy autorskie; scenariusz syntetyczny, recenzja kliniczna i laboratoryjna otwarta.
 
 12. Ursem SR, Boelen A, Hillebrand JJ i wsp. How low can we (reliably) go? A method comparison of thyroid-stimulating hormone assays with a focus on low concentrations. Eur Thyroid J. 2023;12(5):e230123. [PMID 37552779](https://pubmed.ncbi.nlm.nih.gov/37552779/), DOI 10.1530/ETJ-23-0123. EN/Holandia; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+13. Challenges in Hb A1c Point-of-Care Testing: Only 5 of 19 Hb A1c Point-of-Care Devices Meet IFCC and NGSP Certification Criteria on Independent Evaluation. [PMID 40415568](https://pubmed.ncbi.nlm.nih.gov/40415568/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja laboratoryjna otwarta.
