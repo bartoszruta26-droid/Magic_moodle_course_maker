@@ -174,6 +174,21 @@ Hiszpańskie badanie PROF-EPOC [9] objęło 286 osób z POChP, rekrutowanych w 2
 
 **Warsztat:** porównaj fikcyjne praktyki A i B: A ma 8 uczestników i 4 kompletne zapisy, B ma 12 uczestników i 9 kompletnych zapisów. Udział kompletności wynosi odpowiednio 50% i 75%; łącznie 13/20 = 65%. Średnia dwóch odsetków bez ważenia to 62,5%. Wyjaśnij różnicę między tymi miarami i zapisz brakujące informacje. Nie wyciągaj wniosków o skuteczności leczenia. H5P pozostaje powiązany.
 
+## 6.6. Pracownia indywidualnych barier dostępu i porównania grup
+
+Mahler i wsp. [10] w wieloośrodkowym prospektywnym badaniu kohortowym 503 stabilnych ambulatoryjnych pacjentów z POChP stwierdzili, że według kryteriów badaczy 71% uczestników miało akceptowalną technikę posługiwania się inhalatorem. Z obserwowaną techniką niezależnie wiązały się funkcje poznawcze, zręczność manualna oraz zdolność wdechowa. Analiza dotyczyła konkretnych urządzeń i określonej populacji. Związki statystyczne nie dowodzą, że osoba z daną trudnością musi niewłaściwie posługiwać się sprzętem, ani nie stanowią instrukcji jego doboru. W praktyce edukacyjnej rozróżniamy dostępność informacji, rzeczywiście zweryfikowaną umiejętność i wynik pomiaru klinicznego. Nie badamy uczestników, nie wykonujemy inhalacji ani nie zmieniamy leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| LI37 | 71% przyjęto za odsetek wszystkich osób z POChP. | Ogranicz wniosek do badanej kohorty. |
+| LI38 | Trudność manualną uznano za rozpoznanie choroby poznawczej. | Zachowaj odrębne informacje. |
+| LI39 | Osobie zgłaszającej trudność przypisano zaniedbanie. | Rozpoznaj potrzebę dostępnej edukacji bez przypisywania winy. |
+| LI40 | Badanie obserwacyjne nazwano próbą losową. | Popraw opis projektu. |
+| LI41 | Wynik techniki został nazwany skutecznością leczenia długoterminowego. | Rozdziel miary i okresy. |
+| LI42 | Przy realnej ciężkiej duszności oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** przygotuj fikcyjną notatkę o dostępności szkolenia: preferowany format, odnotowana trudność, potwierdzony zakres wyjaśnienia i pytanie do uprawnionego zespołu. Wskaż, dlaczego 71% jest zaokrąglonym odsetkiem i nie należy na jego podstawie podawać dokładnej liczebności bez tabeli źródłowej. H5P pozostaje powiązany.
+
 ## 7. Bibliografia (Vancouver)
 
 1. Global Initiative for Asthma. Global strategy for asthma management and prevention. 2026. https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf
@@ -193,3 +208,5 @@ Hiszpańskie badanie PROF-EPOC [9] objęło 286 osób z POChP, rekrutowanych w 2
 Źródła sprawdzono 24 i 30.12.2026. Materiał do recenzji klinicznej i testu importu Moodle. Żadne rzeczywiste leki nie zostały podane.
 
 9. Vázquez-González N, Leiva-Fernández J, Cotta-Luque VM i wsp. Effectiveness of an educational intervention about inhalation technique in healthcare professionals in primary care: a cluster randomized trial. Front Pharmacol. 2023;14:1266095. [Artykuł CC BY](https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1266095/full), [PMID 37915412](https://pubmed.ncbi.nlm.nih.gov/37915412/). DOI 10.3389/fphar.2023.1266095. EN/Hiszpania, odczyt 30.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+10. Mahler DA, Martinez S, Siler TM i wsp. Inhaler Technique in Chronic Obstructive Pulmonary Disease: Patient Impairments and Bronchodilation. Ann Am Thorac Soc. 2026. [PMID 42203682](https://pubmed.ncbi.nlm.nih.gov/42203682/), DOI 10.1093/annalsats/aaoag140. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
