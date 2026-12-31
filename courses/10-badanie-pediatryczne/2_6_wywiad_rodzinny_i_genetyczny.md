@@ -52,12 +52,29 @@ Opis alternatywny: zapis źródła, rodzaju relacji, zdarzenia, czasu i statusu 
 
 **Stanowisko C – rachunek kompletności.** W 16 modelowych kartach dziesięć zawiera oznaczone źródło, dziewięć czas, a sześć oba pola. Co najmniej jedno: 13/16 = 81,25%; oba: 6/16 = 37,5%; żadne: 3/16 = 18,75%. Nie są to dane medyczne ani miary występowania choroby. Wyjaśnij różnicę między jakością zapisu a prawdziwością i przydatnością kliniczną informacji.
 
-[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela RG1–RG6 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
+[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele RG1–RG12 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
+
+## 2.6.4. Stanowisko D — wynik genetyczny a zakres jego znaczenia
+
+W materiale MedlinePlus Genetics [4] rozróżniono wyniki dodatnie, ujemne i niejednoznaczne, w tym warianty o nieustalonym znaczeniu (VUS). Wynik dotyczący konkretnego zakresu badania nie odpowiada automatycznie na wszystkie pytania zdrowotne. Niewykrycie określonej zmiany nie wyklucza wszystkich chorób genetycznych, a informacja o VUS nie jest samodzielnym potwierdzeniem choroby. W pediatrii należy unikać także obietnic dotyczących przyszłego rozwoju dziecka na podstawie pojedynczej informacji. Właściwe objaśnienie wyniku należy do odpowiedniego zespołu klinicznego i genetycznego.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG7 | W fikcyjnej karcie zapisano wynik ujemny bez nazwy metody. | Zachowaj status i nieustalony zakres. |
+| RG8 | Wynik VUS nazwano potwierdzoną przyczyną. | Nie zastępuj niepewności rozpoznaniem. |
+| RG9 | Wzmianka o badaniu krewnego została przypisana dziecku. | Rozdziel źródła i osoby. |
+| RG10 | Brak kopii raportu opisano jako wynik ujemny. | Oznacz brak dokumentacji. |
+| RG11 | Zapowiedź ponownej oceny uznano za ukończoną reinterpretację. | Zachowaj chronologię i etap. |
+| RG12 | Wniosek modelowy wykorzystano do oceny rzeczywistego dziecka. | Nie podejmuj takiej oceny. |
+
+**Warsztat:** opracuj cztery krótkie noty o fikcyjnych dokumentach dotyczących abstrakcyjnych symboli X, Y, Z i W. Oznacz źródło, zakres, status i pytanie otwarte do właściwego odbiorcy. W dwóch kartach dokumenty są dostępne, w jednej istnieje tylko wzmianka, w jednej brak informacji. To 50% kart z dokumentem, nie 50% rozpoznań. Nie przetwarzamy danych genetycznych osób, nie dobieramy testów ani leczenia.
 
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
 2. CDC. [Family Health History and Your Child](https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html), EN, odczyt 31.12.2026. Amerykański kontekst opieki nie stanowi polskiej procedury.
 3. MedlinePlus Genetics. [How are genetic conditions diagnosed?](https://medlineplus.gov/genetics/understanding/consult/diagnosis/), EN, odczyt 31.12.2026.
+
+4. MedlinePlus Genetics. [What do the results of genetic tests mean?](https://medlineplus.gov/genetics/understanding/testing/interpretingresults/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja genetyczna otwarta.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
