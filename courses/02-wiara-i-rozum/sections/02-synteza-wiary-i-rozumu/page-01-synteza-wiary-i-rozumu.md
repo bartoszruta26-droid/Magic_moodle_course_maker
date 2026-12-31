@@ -257,6 +257,21 @@ Jan Paweł II w *Fides et ratio* 86–87 rozważa ryzyko wynikające z łączeni
 
 **Warsztat:** wybierz dwa fikcyjne opisy tego samego pojęcia i zaznacz trzy pola: definicja, przesłanki, granica wnioskowania. Jeżeli nie da się połączyć argumentów bez dodatkowego założenia, opisz je jasno. Porównaj [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) oraz [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 86–87, odczyt 30.12.2026. H5P pozostaje powiązany.
 
+## Pracownia L — możliwość techniczna i odrębne uzasadnienie etyczne
+
+W *Fides et ratio* 88–89 Jan Paweł II krytykuje redukcję rozumowania do twierdzeń nauk pozytywnych i do doraźnej skuteczności decyzji bez uwzględnienia oceny etycznej. Nie oznacza to odrzucenia nauki ani każdej analizy skutków działania. W praktyce trzeba rozróżnić twierdzenie o możliwości technicznej, opis prawdopodobnych następstw oraz ocenę moralną. Przejście od pierwszego do trzeciego wymaga jawnego uzasadnienia normatywnego. Stanowisko encykliki jest źródłem do rekonstrukcji argumentu; uczestnik może rozważyć kontrargument i wskazać przesłankę wymagającą dalszej obrony.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| K7 | Rozwiązanie może być wykonane, więc uznano je za moralnie dopuszczalne. | Wskaż brak przesłanki normatywnej. |
+| K8 | Skuteczność sposobu działania ma zastępować każdą ocenę skutków ubocznych. | Rozważ zakres celu i wpływ na innych. |
+| K9 | Większość zgadza się z opisem, więc opis nazwano prawdziwym. | Oddziel zgodę i dowód faktu. |
+| K10 | Krytykę scjentyzmu przedstawiono jako odrzucenie badań przyrodniczych. | Odtwórz właściwy zakres stanowiska. |
+| K11 | Własną ocenę przypisano encyklice. | Oznacz odrębnie parafrazę i wniosek. |
+| K12 | Uczestnika oceniono za niepodzielenie osobistego przekonania. | Oceniaj strukturę argumentacji. |
+
+**Warsztat:** rozważ fikcyjny projekt automatyzacji organizacji zajęć. Zapisz fakt techniczny, możliwe następstwo, zasadę dotyczącą prywatności i wynikający z niej wniosek. Określ, czego jeszcze nie wiadomo. Nie wykonuj rzeczywistych operacji. Porównaj [Fides et ratio, PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) oraz [LA](https://www.vatican.va/content/john-paul-ii/la/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 88–89. Odczyt 31.12.2026. H5P i konfiguracja ocen pozostają bez zmian.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
