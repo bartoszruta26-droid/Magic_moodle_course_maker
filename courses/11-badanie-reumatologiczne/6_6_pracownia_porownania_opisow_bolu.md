@@ -165,9 +165,24 @@ Dwie polskie publikacje walidacyjne [10,11] dotyczą pełnej wersji NPQ-PL i skr
 
 **Warsztat:** różnica AUC wynosi 0,03, a różnica ICC 0,004. Samo odjęcie nie pozwala stwierdzić istotności statystycznej ani równoważności obu wersji. Wymień populację, miarę, wersję i potrzebne dane porównawcze. Nie odtwarzaj chronionych pozycji ani nie testuj osób. H5P pozostaje powiązany.
 
+## 3.8. Stacja J — narzędzie przesiewowe a ocena wyniku w czasie
+
+Searle, Bennett i Tennant [12] przeprowadzili analizę Rascha danych LANSS z wcześniejszego badania 2480 osób z bólem przewlekłym. Badali przydatność tej skali jako miary wyniku, czyli zastosowanie inne niż pierwotna funkcja przesiewowa. Akceptowalne dopasowanie modelu uzyskano tylko w dwóch badanych kategoriach: neuropatii cukrzycowej i przewlekłym bólu pooperacyjnym. W tych grupach rzetelność odpowiadała zastosowaniu na poziomie grupowym, a nie indywidualnym. Wynik nie uzasadnia przeniesienia skali na wszystkie kategorie dolegliwości ani zastępowania jej inną miarą bez sprawdzenia celu i właściwości pomiarowych.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| RB55 | Przesiew i ocena odpowiedzi na interwencję zostały utożsamione. | Rozdziel cele pomiaru. |
+| RB56 | Dopasowanie w dwóch kategoriach przypisano wszystkim. | Ogranicz wniosek do zakresu analizy. |
+| RB57 | Wynik grupowy uznano za wystarczający do decyzji indywidualnej. | Rozróżnij poziomy rzetelności. |
+| RB58 | Dane z wcześniejszego badania nazwano nową niezależną kohortą. | Zachowaj pochodzenie. |
+| RB59 | Zmianę sumy punktów nazwano liniową zmianą mierzonej cechy. | Sprawdź model i skalę pomiaru. |
+| RB60 | W ćwiczeniu proponuje się zastosowanie oryginalnego formularza u uczestników. | Pozostań przy fikcyjnej metryce. |
+
+**Warsztat:** opracuj modelową tabelę metryk dwóch narzędzi: pierwotny cel, analizowana populacja, poziom wnioskowania oraz źródło dowodów. Wskaż, której informacji brakuje do uzasadnienia nowego zastosowania. Nie odtwarzaj pozycji kwestionariusza, nie ustalaj progów ani nie oceniaj stanu zdrowia. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB54. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB60. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -191,5 +206,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 
 10. Translation and cross-cultural adaptation of Polish version of Neuropathic Pain Questionnaire (NPQ-PL) and its comparisons with different questionnaires. [PMID 38175147](https://pubmed.ncbi.nlm.nih.gov/38175147/). Odczyt 31.12.2026.
 11. Szewczyk AK, Jamroz-Wiśniewska A, Rejdak K. Validation analysis of Polish version of Neuropathic Pain Questionnaire - Short Form (NPQ-SF-PL) and assessment of quality of life in patients with chronic neuropathic pain. Neurol Neurochir Pol. 2025;59(1):33–40. [PMID 39530324](https://pubmed.ncbi.nlm.nih.gov/39530324/). Odczyt 31.12.2026.
+
+12. Searle RD, Bennett MI, Tennant A. Can neuropathic screening tools be used as outcome measures? Pain Med. 2011;12(2):276–281. [PMID 21223498](https://pubmed.ncbi.nlm.nih.gov/21223498/), DOI 10.1111/j.1526-4637.2010.01037.x. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
