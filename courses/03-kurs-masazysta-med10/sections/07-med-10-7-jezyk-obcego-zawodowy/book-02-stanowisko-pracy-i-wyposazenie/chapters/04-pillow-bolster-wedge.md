@@ -118,9 +118,33 @@ W języku angielskim **this** i **that** stosujemy z liczbą pojedynczą, a **th
 
 **Dialog:** „Do you mean this wedge or that one?” — „I mean Wedge C in the catalogue.” — „Thank you. The instructions are not available.” Zmień liczbę przedmiotów i dostosuj zaimki, zachowując uprzejmą formę oraz informację o braku danych. Korzystaj wyłącznie z kart modelowych; nie manipuluj wyposażeniem używanym przez pacjentów.
 
+## 4.3. Pracownia E — porównanie cech i granice deklaracji
+
+Stopień wyższy przymiotnika wyraża porównanie określonej cechy, a najwyższy odnosi cechę do zbioru przedmiotów [9]. Krótkie przymiotniki często przyjmują końcówki **-er** i **-est**, a dłuższe konstrukcje **more** lub **most**. W porównaniu podajemy, czego ono dotyczy, i źródło informacji. Słowo **firmer** (twardszy) opisuje względną właściwość, nie dowodzi przydatności klinicznej. W kursie porównujemy wyłącznie fikcyjne opisy produktów, nie wybieramy podpór do rzeczywistego zabiegu.
+
+| Autorski przykład EN | PL |
+|---|---|
+| Pillow A is smaller than Pillow B in the catalogue. | Poduszka A jest mniejsza od poduszki B według katalogu. |
+| Bolster B is described as firmer. | Wałek B opisano jako twardszy. |
+| This label is more detailed than the older one. | Ta etykieta jest bardziej szczegółowa od starszej. |
+| Which item has the longest cover? | Który przedmiot ma najdłuższy pokrowiec? |
+| The two descriptions are equally clear. | Oba opisy są równie jasne. |
+| The dimensions are different, but suitability is unknown. | Wymiary różnią się, lecz przydatność pozostaje nieustalona. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB19 | The pillow is more small than the wedge. | The pillow is smaller than the wedge. |
+| PB20 | The cover is longer that the other one. | The cover is longer than the other one. |
+| PB21 | This is the more detailed description of all three. | This is the most detailed description of all three. |
+| PB22 | The labels are same clear. | The labels are equally clear. |
+| PB23 | Firmer means safer in all situations. | Firmness alone does not confirm safety. |
+| PB24 | Nie wskazano źródła porównania. | According to which product description? |
+
+**Dialog:** „Is Wedge C longer than Wedge D according to the catalogue?” — „The catalogue gives different dimensions, but it does not confirm suitability.” Zmień porównywaną cechę na czytelność etykiety, zachowując wskazanie dokumentu i brak nieuprawnionych zapewnień. Nie porównuj realnego sprzętu pod obciążeniem lub z udziałem pacjentów.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB18. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB24. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -136,6 +160,8 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 
 7. Cambridge English Grammar Today. [This, that, these, those](https://dictionary.cambridge.org/grammar/british-grammar/this-that-these-those).
 8. Cambridge English Grammar Today. [At, on and in (place)](https://dictionary.cambridge.org/grammar/british-grammar/at-in-on-place).
+
+9. Cambridge English Grammar Today. [Comparison: adjectives](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-i).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
