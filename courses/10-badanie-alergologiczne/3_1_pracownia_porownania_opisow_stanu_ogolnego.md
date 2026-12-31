@@ -1,0 +1,65 @@
+# 3.1. Stan ogólny — pracownia porównywania opisów
+
+**Uzupełnienie praktyczne**, bez zastępowania [rozdziału merytorycznego z main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/7f4f0ddab7e588e274d2620f3329c19ba9bbe13d/courses/10-badanie-alergologiczne/3_1_stan_ogolny.md), odczyt 31.12.2026. Projekt do niezależnego przeglądu klinicznego i pedagogicznego. Wyłącznie fikcyjne opisy. Nie wykonujemy badań osób, nie odtwarzamy sytuacji zagrożenia ani nie ustalamy rozpoznania i terapii.
+
+## 1. Cel i granice warsztatu
+
+Stan ogólny to opis aktualnego funkcjonowania i okoliczności obserwacji, a nie synonim rozpoznania alergii lub jej ciężkości. Notatka może zawierać informacje o tym, co zauważono, co zgłoszono i co zostało profesjonalnie ocenione. Każdy z tych zapisów ma własne źródło. Zapis „nie stwierdzono” nie jest równoważny „nie oceniono”. Przy nagłym pogorszeniu stanu osoby, zwłaszcza gdy występuje ciężka duszność, zaburzenia świadomości lub inne zagrożenie życia, nie należy czekać na uzupełnienie formularza; natychmiast wezwać 112/999.
+
+Resuscitation Council UK [1] w materiale dotyczącym ABCDE podkreśla potrzebę wczesnego wezwania pomocy, ponawiania oceny, pierwszeństwo postępowania w zagrożeniu oraz skuteczną komunikację zespołową. Dokument kursowy nie zastępuje odpowiedniego szkolenia ani lokalnego protokołu. W tym warsztacie analizujemy wyłącznie jakość fikcyjnej dokumentacji.
+
+| Pole | Zadanie dydaktyczne | Przykład fikcyjny |
+|---|---|---|
+| Czas | Rozdziel czas obserwacji i zgłoszenia | Karta otrzymana później niż opisane zdarzenie |
+| Źródło | Zachowaj relację osoby i dokument specjalisty | Ich treści nie muszą być identyczne |
+| Zakres | Opisz, czego dotyczy zapis | Niepełna karta obserwacji, ograniczenie wskazane |
+| Status | Rozróżnij podejrzenie, potwierdzony dokument, niewiadomą | Brak źródłowego zapisu dalszej oceny |
+
+~~~mermaid
+flowchart TD
+ A[Fikcyjny opis] --> B[Czas i zrodlo]
+ B --> C[Zakres i status]
+ C --> D[Braki i ograniczenia]
+ D --> E[Przekazanie wlasciwemu zespolowi]
+~~~
+
+Alternatywa tekstowa: zachowaj cztery pola i określ brakujące informacje. Schemat nie stanowi algorytmu postępowania w nagłym zagrożeniu.
+
+## 2. Stacja A — opis czasowy i niepełne dane
+
+W fikcyjnej karcie zapisano, że osoba wyglądała spokojnie przy pierwszym kontakcie, a później zgłosiła pogorszenie samopoczucia. Nie podano daty pierwszych objawów. Zadanie polega na zachowaniu kolejności zdarzeń i źródła, a nie dopasowaniu rozpoznania. Pojedynczy opis wcześniejszego stanu nie potwierdza stanu późniejszego. Nie przypisujemy intencji na podstawie zachowania. 
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO1 | Stan wcześniejszy wpisano jako aktualny. | Zachowaj datę i niepewność. |
+| SO2 | Brak oceny skóry nazwano brakiem zmian. | Zapisz brak danych. |
+| SO3 | Relację osoby zastąpiło przypuszczenie autora karty. | Zachowaj źródło. |
+| SO4 | Przytomność uznano za dowód braku problemów zdrowotnych. | Ogranicz zakres informacji. |
+| SO5 | Nieczytelny zapis zastąpiono domysłem. | Oznacz niewiadomą. |
+| SO6 | W rzeczywistym zagrożeniu oczekuje się na formularz. | Natychmiast wezwać 112/999. |
+
+## 3. Stacja B — różnica wstępnego podejrzenia i końcowej oceny
+
+W badaniu pacjentów ocenianych w oddziale ratunkowym i następnie w poradni alergologicznej [2] końcowe ustalenie przyczyny różniło się od początkowego podejrzenia oddziału ratunkowego w 45% spośród 60 osób z dalszą oceną. To odsetek rozbieżności w danej grupie, nie miara wiarygodności całej opieki ratunkowej ani prawdopodobieństwo przyczyny u osoby. W sytuacji faktycznego zagrożenia nie czeka się na ustalenie ostatecznej etiologii.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SO7 | Podejrzenie i potwierdzony wynik nazwano jednym rozpoznaniem. | Rozdziel status i etap. |
+| SO8 | 45% odniesiono do wszystkich pacjentów szpitala. | Zachowaj właściwy mianownik. |
+| SO9 | Zmianę diagnozy uznano automatycznie za dowód zaniedbania. | Wyjaśnij zakres danych i warunki. |
+| SO10 | Brak dalszej konsultacji uznano za potwierdzenie przyczyny. | Oznacz niewiadomą. |
+| SO11 | Prawdziwy dokument włączono do otwartego ćwiczenia. | Użyj danych syntetycznych. |
+| SO12 | Pilna reakcja ma czekać na rozstrzygnięcie etiologii. | Natychmiast wezwać właściwą pomoc. |
+
+**Rachunek:** 45% z 60 to 27; wynik opisuje rozbieżność ustaleń w grupie z dalszą oceną. W fikcyjnym rejestrze 12 kart dziewięć ma czas i siedem źródło, sześć oba: kompletność obu pól 50%. Nie są to dane o chorobie. Uzupełnij opis ograniczenia bez zgadywania przyczyny.
+
+## 4. Samoocena H5P
+
+[H5P — cztery pola stanu ogólnego](h5p/03_01_cztery_pola_stanu_ogolnego.h5p): klikalna mapa, cztery etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania i objaśnienia. Alternatywa tekstowa: karty SO1–SO12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Cel 2500–3500 słów, minimum połowa praktyki.
+
+## Źródła
+
+1. Resuscitation Council UK. [The ABCDE Approach](https://www.resus.org.uk/library/abcde-approach), EN, odczyt 31.12.2026.
+2. Anaphylaxis in Adolescent/Adult Patients Treated in the Emergency Department: Differences Between Initial Impressions and the Definitive Diagnosis. [PMID 26310044](https://pubmed.ncbi.nlm.nih.gov/26310044/), EN, abstrakt odczytano 31.12.2026.
+
+Parafrazy, diagram, karty i grafiki autorskie. Main i oryginalny rozdział niezmienione. Recenzja kliniczna i pedagogiczna, import Moodle otwarte.
