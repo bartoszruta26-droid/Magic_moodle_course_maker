@@ -193,11 +193,36 @@ B: That information is not in the record. — Tej informacji nie ma w rejestrze.
 
 **Warsztat:** wybierz trzy zdania i przekształć je ze strony czynnej na bierną, zachowując czas, zakres i wykonawcę, jeśli był podany. Przygotuj także jeden zapis o planowanej, ale jeszcze niepotwierdzonej czynności. Nie opisuj rzeczywistych produktów i nie formułuj zapewnień o bezpieczeństwie. Partner sprawdza, czy zmiana składni nie zmieniła znaczenia. H5P pozostaje powiązany.
 
+### Stacja H — past simple i present perfect: czas weryfikacji
+
+Cambridge English Grammar Today [10] rozróżnia czas przeszły prosty stosowany do wydarzeń umieszczonych w zakończonym okresie oraz present perfect, który wiąże wydarzenie lub stan z teraźniejszością. W dokumentacji warto odróżnić informację o konkretnej dacie od aktualnego statusu. Przykład: We checked the list yesterday mówi o wczorajszej czynności, a We have checked the list odnosi ją do obecnej sytuacji. Żadne z tych zdań samo w sobie nie potwierdza, że zawartość listy jest kompletna, a produkty bezpieczne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| OP43 | We checked the records yesterday. | Sprawdziliśmy rejestry wczoraj. |
+| OP44 | We have checked the records. | Sprawdziliśmy rejestry; czynność ma znaczenie teraz. |
+| OP45 | The team has not received the new list yet. | Zespół nie otrzymał jeszcze nowego wykazu. |
+| OP46 | We have checked the labels last Monday. | We checked the labels last Monday — zakończony czas. |
+| OP47 | Did you record the batch number at 9 a.m.? | Czy zapisałeś numer partii o dziewiątej? |
+| OP48 | We have counted the jars, but their contents remain unverified. | Policzono słoiki, ale zawartość pozostaje niezweryfikowana. |
+
+**Dialog modelowy (EN/PL):**
+
+A: Have you received the updated list of containers? — Czy otrzymałeś aktualny wykaz pojemników?
+
+B: Yes, I received it yesterday, but I haven't checked all the entries yet. — Tak, otrzymałem go wczoraj, ale jeszcze nie sprawdziłem wszystkich wpisów.
+
+A: Which entries remain unverified? — Które wpisy pozostają niezweryfikowane?
+
+B: Two entries, both relating to jars of cream. — Dwa wpisy, oba dotyczą słoików kremu.
+
+**Warsztat:** przygotuj cztery fikcyjne zapisy: zdarzenie z datą, czynność zakończoną bez określonej daty, czynność jeszcze niewykonaną i aktualny brak potwierdzenia. Partner wskazuje, czy użyty czas zachowuje sens raportu. Nie zastępuj nieznanych informacji twierdzeniem w czasie dokonanym. Nie wykonuj rzeczywistych kontroli i nie oceniaj przydatności preparatów. H5P pozostaje powiązany.
+
 ## 4. Zadanie końcowe
 
 W fikcyjnym rejestrze 12 opakowań dziewięć ma potwierdzoną czytelność etykiety, sześć potwierdzony numer partii, pięć oba pola. Oblicz udział kompletnych rekordów: 5/12 × 100% ≈ 41,7%. To miara kompletności zapisu, nie bezpieczeństwa produktów. Przygotuj dwujęzyczny raport czterech pól: nazwa, opakowanie, informacje źródłowe, status. Wpisz pytanie wyjaśniające brak. Nie wykorzystuj realnych danych klientów.
 
-[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — Oil, lotion, cream, powder](07_02_02_cztery_pola_opisu_produktu.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela słownictwa i karty OP1–OP48. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, status i neutralne wyjaśnienie. Nie podawaj zaleceń stosowania, dawek ani technik zabiegowych. Zaliczenie tego ćwiczenia nie nadaje kwalifikacji państwowej. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki językowej.
 
@@ -217,6 +242,8 @@ Po dwa punkty za poprawne słownictwo, gramatykę, rozróżnienie źródła, sta
 
 8. Cambridge Dictionary. [Passive voice](https://dictionary.cambridge.org/grammar/british-grammar/passive-voice), EN, odczyt 31.12.2026.
 9. Cambridge Dictionary. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms), EN, odczyt 31.12.2026. Parafrazy, dialog i przykłady autorskie.
+
+10. Cambridge Dictionary. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN, odczyt 31.12.2026. Parafraza autorska; dialog i przykłady syntetyczne.
 
 Parafrazy, przykłady, karty, diagram i grafiki autorskie. Zastąpiono nieadekwatny ogólny szablon masażu treścią językową. Recenzja językowa, BHP i prawna otwarte.
 
