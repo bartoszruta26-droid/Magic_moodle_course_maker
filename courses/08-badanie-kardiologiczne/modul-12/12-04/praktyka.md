@@ -101,11 +101,26 @@ W Fitbit Heart Study [5] powiadomienia otrzymało 4728 z 455 699 uczestników. W
 
 **Zadanie:** uzupełnij tabelę mianowników: 4728/455699 ≈ 1,04%; 340/1057 ≈ 32,2%; 221/225 ≈ 98,2%. Dopisz do każdej liczby jedno zdanie określające jej populację. Nie interpretuj własnych zapisów, nie testuj urządzeń i nie wybieraj metody diagnostycznej. Wyniki badań nie zastępują oceny klinicznej.
 
+## Stanowisko G. Jednostka oceny i czas noszenia urządzenia
+
+Wasserlauf i wsp. [6] badali 30 osób z wcześniej rozpoznanym migotaniem przedsionków, zestawiając powiadomienia zegarka z zapisami urządzeń wszczepialnych. Odrębnie analizowano osoby i epizody. Spośród 70 odnotowanych epizodów 35 wystąpiło w czasie udokumentowanego noszenia zegarka; alert wykrył 21 z tej ostatniej grupy. Analiza epizodów była ograniczona również przez z góry określony maksymalny ich udział na osobę. Nie można zatem wnioskować o niezależnej obserwacji wszystkich 70 epizodów ani przenosić wyniku na populację bez wcześniej rozpoznanej arytmii. Odróżniamy brak możliwości obserwacji od wyniku ujemnego.
+
+| Karta | Materiał do oceny | Odpowiedź |
+|---|---|---|
+| DS31 | 70 epizodów nazwano 70 uczestnikami. | Rozdziel jednostki. |
+| DS32 | Epizod poza czasem noszenia opisano jako wynik ujemny zegarka. | Oznacz brak obserwacji. |
+| DS33 | Odsetek wykrytych epizodów nazwano odsetkiem wykrytych osób. | Określ właściwy mianownik. |
+| DS34 | Pominięto ograniczenie liczby epizodów na osobę. | Zachowaj warunki analizy. |
+| DS35 | Wynik małej grupy z rozpoznaną chorobą rozszerzono na całą populację. | Wskaż granicę przenoszenia. |
+| DS36 | Alert wykorzystano do samodzielnej zmiany leczenia. | Pozostaw decyzję właściwemu zespołowi. |
+
+**Warsztat:** 35/70 = 50% epizodów w przytoczonym zestawieniu wystąpiło podczas noszenia urządzenia, 21/35 = 60% tych epizodów zostało wykrytych alertem. Są to oddzielne pytania badawcze. Nie wykonuj pomiarów, nie interpretuj rzeczywistych zapisów i nie dobieraj leczenia.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS30. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS36. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -118,3 +133,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 4. Perez MV, Mahaffey KW, Hedlin H i wsp. Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. N Engl J Med. 2019;381:1909–1917. [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/), DOI 10.1056/NEJMoa1901183. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 5. Lubitz SA i wsp. Detection of Atrial Fibrillation in a Large Population Using Wearable Devices: The Fitbit Heart Study. Circulation. 2022;146:1415–1424. [PMID 36148649](https://pubmed.ncbi.nlm.nih.gov/36148649/). EN, odczyt 31.12.2026. Parafraza autorska; ćwiczenia dokumentacyjne, nie instrukcja kliniczna.
+
+6. Wasserlauf J i wsp. Accuracy of the Apple watch for detection of AF: A multicenter experience. J Cardiovasc Electrophysiol. 2023;34:1103–1107. [PMID 36942773](https://pubmed.ncbi.nlm.nih.gov/36942773/), DOI 10.1111/jce.15892. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
