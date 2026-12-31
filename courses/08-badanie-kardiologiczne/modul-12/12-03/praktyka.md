@@ -56,10 +56,27 @@ W modelowych 30 parach raportów 21 posiada oznaczenie metody, 19 etapu, a 15 ob
    
 Pracę w parach ocenia się za poprawność oznaczenia źródła, chronologii, jakości i granic wnioskowania oraz bezpieczne przekazanie niepewności. Po jednym punkcie za każde z pięciu kryteriów; druga próba polega na poprawieniu własnego zapisu. Nie jest to kwalifikacja zawodowa ani wynik medyczny.
 
-[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+[H5P — cztery pola raportu](cztery_pola_opisu.h5p): trzy interaktywne pytania z objaśnieniami oraz autorska animacja czterech numerowanych pól, 3,2 s bez pętli. Alternatywa tekstowa: tabela pól i karty OC1–OC18. Pakiet content-only wymaga bibliotek z manifestu; próba importu i renderowania w Moodle otwarta.
+
+## Stacja D — populacja odniesienia i precyzja wyników
+
+W prospektywnym badaniu PACIFIC 2 [2] uczestniczyło 189 osób po zawale mięśnia sercowego lub przezskórnej interwencji wieńcowej, u których wystąpiły nowe objawy. Porównano SPECT, PET i MRI z wykorzystaniem FFR jako odniesienia. Dla PET podano oszacowanie trafności 75% (95% CI 68–81%), dla SPECT 65% (58–72%), dla MRI 64% (57–72%). W publikacji nie stwierdzono istotnych różnic w trafności pomiędzy metodami. Nie oznacza to dowodu równoważności. Wcześniejsze badanie [1] i PACIFIC 2 mają odmienny kontekst kliniczny; nie sumujemy ich wyników bez analizy populacji, metod i punktów końcowych.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OC13 | 189 uczestników nazwano liczbą niezależnych pomiarów każdej tętnicy. | Rozdziel jednostki analizy. |
+| OC14 | Wyniki poprzedniego badania przeniesiono na osoby po interwencji. | Sprawdź kryteria populacyjne. |
+| OC15 | Brak istotnej różnicy uznano za potwierdzenie równoważności. | Rozróżnij hipotezy i precyzję. |
+| OC16 | 75% trafności nazwano miarą skuteczności terapii. | Przywróć rzeczywisty punkt końcowy. |
+| OC17 | Zdecydowano o metodzie na podstawie jednego odsetka. | Decyzję pozostaw uprawnionemu zespołowi. |
+| OC18 | Rzeczywiste nagłe zagrożenie ma czekać na porównanie artykułów. | Nie opóźniaj właściwej pomocy. |
+
+**Ćwiczenie:** różnica punktowa PET i SPECT wynosi 10 punktów procentowych. Samo odjęcie oszacowań nie wyznacza przedziału ufności różnicy ani nie uwzględnia sparowanego projektu. Opisz metodę, populację, miarę, precyzję i ograniczenie. Nie wykorzystuj danych do kwalifikacji pacjenta do badania.
 
 ## Źródła
 
 1. Danad I, Raijmakers PG, Driessen RS i wsp. Comparison of coronary CT angiography, SPECT, PET, and hybrid imaging for diagnosis of ischemic heart disease determined by fractional flow reserve. JAMA Cardiol. 2017;2(10):1100–1107. [PMID 28813561](https://pubmed.ncbi.nlm.nih.gov/28813561/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5710451/), DOI 10.1001/jamacardio.2017.2471. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze i animacja własne, bez reprodukcji obrazowania.
+
+2. Driessen RS, van Diemen PA, Raijmakers PG i wsp. Functional stress imaging to predict abnormal coronary fractional flow reserve: the PACIFIC 2 study. Eur Heart J. 2022;43(33):3118–3128. [PMID 35708168](https://pubmed.ncbi.nlm.nih.gov/35708168/), DOI 10.1093/eurheartj/ehac286. EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Niezależna recenzja kardiologiczna i pedagogiczna, uzgodnienie wersji oraz import Moodle otwarte.
