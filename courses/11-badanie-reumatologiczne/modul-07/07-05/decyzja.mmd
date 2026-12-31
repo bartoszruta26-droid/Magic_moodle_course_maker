@@ -1,0 +1,14 @@
+flowchart TD
+    N0["Krwawienie z zasłabnięciem lub niestabilność?"]
+    N1["Wezwij 112 lub 999"]
+    N2["Skąpomocz lub wzrost kreatyniny?"]
+    N3["Oceń oddech i udziel pomocy"]
+    N4["Pilna ocena lekarska"]
+    N5["Wywiad i plan kontroli"]
+    N6["Przekaż wyniki i leki"]
+    N0 -->|Tak| N1
+    N0 -->|Nie| N2
+    N1 --> N3
+    N2 -->|Tak| N4
+    N2 -->|Nie| N5
+    N4 --> N6
