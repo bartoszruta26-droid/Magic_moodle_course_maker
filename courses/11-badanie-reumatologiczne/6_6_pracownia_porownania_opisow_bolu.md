@@ -60,9 +60,24 @@ W duńskim badaniu [2] przeanalizowano cyfrowe rysunki dolegliwości 15 345 pacj
 
 **Ćwiczenie:** porównaj dwa fikcyjne opisy: X podaje dłuższy okres dolegliwości, Y większe ograniczenie codziennej czynności. Bez dodatkowych danych nie ustalaj wspólnego rankingu ani rozpoznania. Przygotuj neutralne przekazanie z czterech pól: relacja, czas, funkcja, niewiadome.
 
+## 3.1. Stacja C — grupowanie objawów a potwierdzenie mechanizmu
+
+Bittencourt i wsp. [3] w badaniu przekrojowym 308 osób z bólem mięśniowo-szkieletowym analizowali charakterystyki dolegliwości w trzech grupach wyłonionych przy użyciu kwestionariusza painDETECT. 173 osoby znalazły się w kategorii opisywanej jako ból nocyceptywny, 69 w niejednoznacznej, a 66 w kategorii objawów podobnych do neuropatycznych. Grupy różniły się wybranymi cechami bólu i funkcji; wyniki modulacji bólu nie wykazały istotnych różnic w tym zestawieniu. Klasyfikacja przesiewowa nie jest jednoznacznym potwierdzeniem biologicznego mechanizmu ani podstawą do doboru leczenia. Nie kopiujemy kwestionariusza i nie ustalamy progów.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| RB13 | 66 osób nazwano potwierdzonymi przypadkami neuropatii. | Zachowaj status kategorii badawczej. |
+| RB14 | Kategorię niejednoznaczną usunięto z mianownika. | Uzasadnij każde wyłączenie. |
+| RB15 | Różnicę w natężeniu nazwano dowodem przyczynowym. | Zachowaj ograniczenie projektu przekrojowego. |
+| RB16 | Brak wykazanej różnicy w jednej mierze uznano za identyczność wszystkich wyników. | Rozdziel miary. |
+| RB17 | Kwestionariusz ma zastąpić wysłuchanie osoby. | Zapisz odrębne źródła. |
+| RB18 | Wynik ćwiczenia nazwano wskazaniem do terapii. | Decyzję pozostaw uprawnionemu zespołowi. |
+
+**Ćwiczenie:** 173 + 69 + 66 = 308. Udział kategorii niejednoznacznej wynosi 69/308 ≈ 22,4%. To struktura badanej grupy, nie częstość choroby w populacji. W modelowym raporcie oznacz narzędzie, datę, zakres oraz brakujące potwierdzenie. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
-[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB12. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
+[Interaktywny H5P — cztery pola opisu bólu](h5p/06_06_cztery_pola_opisu_bolu.h5p) zawiera trzy pytania z objaśnieniami oraz autorską animowaną infografikę czterech etapów (3,2 sekundy, bez zapętlenia). Alternatywa tekstowa: tabela pól i karty RB1–RB18. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie pozostają otwarte.
 
 Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpiecznego przekazania. Uczestnik poprawia błędny opis zamiast dopisywać diagnozę. Docelowy zakres pracowni: 2500–3500 słów; co najmniej połowa praktyki. Niezależna recenzja reumatologiczna i dydaktyczna przed publikacją.
 
@@ -70,5 +85,7 @@ Po dwa punkty za rozpoznanie jednostki, zakresu, daty, ograniczenia i bezpieczne
 
 1. The Convergent Validity of Pain Drawings and Anatomic Checklists in Individuals With Chronic Pain. [PMID 40145148](https://pubmed.ncbi.nlm.nih.gov/40145148/). EN, abstrakt odczytano 31.12.2026.
 2. Exploring the association between patient-drawn pain diagrams and psychological and physical health variables: a large-scale study of patients with low back pain. [PMID 39113466](https://pubmed.ncbi.nlm.nih.gov/39113466/). Dania, EN; abstrakt odczytano 31.12.2026.
+
+3. Bittencourt JV, Bezerra MC, Pina MR i wsp. Use of the painDETECT to discriminate musculoskeletal pain phenotypes. Arch Physiother. 2022;12(1):7. [PMID 35172904](https://pubmed.ncbi.nlm.nih.gov/35172904/), DOI 10.1186/s40945-022-00129-2. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Parafrazy, siatki, karty, grafiki i animacja autorskie; bez reprodukcji skal i materiałów pacjentów.
