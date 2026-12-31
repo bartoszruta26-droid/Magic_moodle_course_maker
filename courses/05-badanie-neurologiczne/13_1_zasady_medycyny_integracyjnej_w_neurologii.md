@@ -1354,3 +1354,20 @@ W modelowym raporcie osiem zdarzeń wystąpiło u pięciu spośród 20 osób: 25
 [32]: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19
 
 Źródła EN, odczyt 28.12.2026; bez reprodukcji dokumentów.
+
+## 28. Pracownia: raportowanie skutków zgłaszanych przez osoby i zdarzeń niepożądanych
+
+Duan i wsp. [33] ocenili 476 badań randomizowanych dotyczących akupunktury z lat 2014–2024. W 296 wykorzystano wyniki zgłaszane przez uczestników; 272 raportowały punkty końcowe bezpieczeństwa. Autorzy odnotowali braki w przedstawianiu informacji o zbieraniu i przebiegu zdarzeń niepożądanych. Brak raportów o poważnych zdarzeniach w tej analizie nie dowodzi niemożliwości ich wystąpienia. Wnioski dotyczą jakości opublikowanych raportów, nie skuteczności akupunktury w danej chorobie neurologicznej. W warsztacie nie przeprowadzamy zabiegów, nie dobieramy ich ani nie zastępujemy nimi leczenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| IN7 | 296 badań nazwano liczbą pacjentów. | Rozróżnij jednostkę projektu. |
+| IN8 | Brak opisu poważnych zdarzeń uznano za gwarancję bezpieczeństwa. | Sprawdź sposób zbierania danych, zakres i czas. |
+| IN9 | Wynik zgłaszany przez uczestnika utożsamiono z obiektywną zmianą przebiegu choroby. | Rozdziel punkty końcowe. |
+| IN10 | 272 i 296 dodano jako rozłączne badania. | Uwzględnij możliwość pokrywania zbiorów. |
+| IN11 | Braki w raportowaniu jednej metody przypisano każdej interwencji. | Zachowaj zakres projektu. |
+| IN12 | W realnym zagrożeniu oczekuje się na interpretację publikacji. | Natychmiast wezwać 112/999. |
+
+**Rachunek:** 272/476 ≈ 57,1% to udział badań raportujących punkty końcowe bezpieczeństwa, nie odsetek osób bez szkody. W fikcyjnym raporcie rozdziel dane o efektach, szkody, brak informacji i ograniczenia. [H5P](h5p/13_01_cztery_pola_bezpieczenstwa.h5p) zachowany. Niezależna recenzja neurologiczna otwarta.
+
+33. Duan Y, Zhao P, Liu S i wsp. Patient-reported outcomes and acupuncture-related adverse events are overlooked in acupuncture randomised controlled trials: a cross-sectional meta-epidemiological study. BMJ Evid Based Med. 2026;31(2):83–92. [PMID 40268340](https://pubmed.ncbi.nlm.nih.gov/40268340/), DOI 10.1136/bmjebm-2024-113497. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
