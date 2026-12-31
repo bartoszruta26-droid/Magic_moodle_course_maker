@@ -166,9 +166,33 @@ Angielskie czasowniki modalne pozwalają wyrażać między innymi możliwość, 
 
 **Dialog:** „The description might be outdated.” — „Could we check its date?” — „Yes. The item's suitability is not confirmed.” Przetłumacz dialog i ułóż jego wariant z obowiązkiem sprawdzenia aktualnej instrukcji. Bez rzeczywistej kontroli wyposażenia, wyboru podpory lub układania jej pod ciałem. H5P pozostaje powiązany.
 
+## 4.5. Pracownia G — strona bierna w dokumentacji wyposażenia
+
+W języku angielskim strona bierna pozwala wysunąć przedmiot czynności na pierwszy plan. Typowa konstrukcja składa się z odpowiedniej formy *be* i imiesłowu biernego; wykonawcę można wskazać przez *by* [12,13]. W dokumentacji warto zachować źródło wiadomości, jeżeli ma znaczenie dla jej wiarygodności. Zdanie *The label was replaced* nie mówi samo przez się, kto wymienił etykietę ani czy urządzenie jest teraz zdatne do użycia.
+
+| Autorski przykład EN | PL | Zakres informacji |
+|---|---|---|
+| The pillow was listed in the inventory. | Poduszkę wpisano do inwentarza. | Wpis, nie ocena przydatności. |
+| The cover has been replaced. | Pokrowiec został wymieniony. | Deklaracja wykonanej czynności. |
+| The label is being checked. | Etykieta jest obecnie sprawdzana. | Czynność trwa, brak wyniku. |
+| The document must be reviewed. | Dokument musi zostać przejrzany. | Obowiązek, nie dokonanie. |
+| The entry was corrected by the author. | Wpis poprawił autor. | Wskazany wykonawca korekty. |
+| The model has not been confirmed. | Model nie został potwierdzony. | Jawna granica wiedzy. |
+
+| Karta | Materiał do poprawy | Odpowiedź wzorcowa |
+|---|---|---|
+| PB31 | The wedge was list yesterday. | The wedge was listed yesterday. |
+| PB32 | The covers has been replaced. | The covers have been replaced. |
+| PB33 | The label is checking now. | The label is being checked now. |
+| PB34 | The document must reviewed. | The document must be reviewed. |
+| PB35 | „Is being checked” oznacza „sprawdzony”. | Nie: sprawdzanie nadal trwa. |
+| PB36 | „Was listed” przetłumaczono jako „bezpieczny”. | Wpisano do wykazu; przydatności nie potwierdzono. |
+
+**Dialog:** „Has the wedge been identified?” — „The label is being checked, but the model has not been confirmed.” — „Who recorded the original entry?” Przetłumacz i przekształć ostatnie pytanie na stronę bierną: „By whom was the original entry recorded?”. Następnie uzasadnij, dlaczego w zwykłej rozmowie naturalniejsze jest pytanie w stronie czynnej. Ćwiczenie dotyczy wyłącznie fikcyjnej dokumentacji, nie rzeczywistej kontroli wyposażenia.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB30. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
+[H5P — cztery pola opisu podpory](07_02_03_cztery_pola_opisu_podpory.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: słownik i karty PB1–PB36. Pakiet content-only, zależności określone w manifeście; test dostępności, import i renderowanie Moodle pozostają otwarte. 
 
 Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów. Dalszy cel 2500–3500 słów, co najmniej połowa ćwiczeń. Nie należy traktować tego kursu jako państwowego potwierdzenia kwalifikacji.
 
@@ -189,6 +213,9 @@ Po dwa punkty za poprawną nazwę, kontekst, zachowanie odmowy i brak domysłów
 
 10. Cambridge English Grammar Today. [Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses).
 11. Cambridge English Grammar Today. [Modality: forms](https://dictionary.cambridge.org/grammar/british-grammar/modality-forms).
+
+12. Cambridge English Grammar Today. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms).
+13. Cambridge English Grammar Today. [Passive voice](https://dictionary.cambridge.org/grammar/british-grammar/passive-voice).
 
 EN, odczyt 31.12.2026. Parafrazy, tłumaczenia, przykłady, karty i dialogi autorskie. Nieadekwatny ogólny szablon masażu zastąpiono specjalistycznym materiałem językowym. 
 
