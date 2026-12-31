@@ -58,6 +58,21 @@ W projekcie poprawy jakości dokumentacji [2] przed wprowadzeniem materiału szk
 
 **Rachunek:** 16/50 = 32%, 33/50 = 66%, różnica 17 zapisów w równolicznych próbach. Zmiana względna względem 32% wynosi 106,25%. Nie utożsamiaj jej ze zmianą stanu zdrowia. W fikcyjnej karcie dopisz kryterium kompletności i sposób liczenia.
 
+## 3.1. Stacja C — zakres widoczności i możliwości urządzenia
+
+Verzì i wsp. [3] w kontrolowanym, zaślepionym badaniu porównali obrazy uzyskane dwoma niskokosztowymi wideomikroskopami oraz standardowym urządzeniem medycznym u 25 osób z różnymi postaciami utraty włosów. Niektóre cechy łodyg były rozpoznawalne w obu urządzeniach, jednak część cech skóry i okolicy mieszków nie była dobrze odwzorowana z powodu różnic odwzorowania barw, jasności lub rozdzielczości. Nie świadczy to o równoważności wszystkich urządzeń ani nie pozwala zastąpić oceny dermatologicznej obrazem z urządzenia konsumenckiego. Brak widoczności cechy i potwierdzony brak cechy to odrębne ustalenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW13 | Trzy urządzenia nazwano trzema niezależnymi grupami pacjentów. | Zachowaj powiązanie porównań z osobami. |
+| UW14 | Dobra widoczność łodygi została uznana za pełną ocenę mieszków. | Ogranicz zakres wniosku. |
+| UW15 | Nieczytelny kolor opisano jako prawidłowy wygląd. | Zapisz ograniczenie obrazu. |
+| UW16 | Wynik konkretnej pary urządzeń przypisano każdemu modelowi. | Zachowaj zakres dowodów. |
+| UW17 | Niepotwierdzoną informację wpisano jako rozpoznanie. | Oddziel opis i ocenę specjalisty. |
+| UW18 | Osobie odmówiono konsultacji, gdy obraz był nieczytelny. | Nie zastępuj właściwej pomocy dokumentacją. |
+
+**Ćwiczenie:** dwa syntetyczne obrazy mają po cztery pola; w modelu A wszystkie są oznaczone, w B dwa są nieczytelne. Udział pól oznaczonych wynosi 100% i 50%, lecz nie jest miarą klinicznej dokładności. Zapisz źródło, zakres i ograniczenie. Nie stosuj urządzeń na osobach i nie diagnozuj. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
 [Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
@@ -70,3 +85,5 @@ Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie 
 2. Standardization of Clinical Photos for Tracking Management of Hair Loss in Dermatology Clinics. [PMID 40772607](https://pubmed.ncbi.nlm.nih.gov/40772607/).
 
 EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorskie; bez reprodukcji fotografii lub formularzy.
+
+3. Verzì AE, Lacarrubba F, Micali G. Use of Low-Cost Videomicroscopy versus Standard Videodermatoscopy in Trichoscopy: A Controlled, Blinded Noninferiority Trial. Skin Appendage Disord. 2016;1(4):172–174. [PMID 27386460](https://pubmed.ncbi.nlm.nih.gov/27386460/), DOI 10.1159/000442993. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
