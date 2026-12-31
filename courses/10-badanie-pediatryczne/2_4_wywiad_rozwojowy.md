@@ -1,0 +1,74 @@
+# 2.4. Wywiad rozwojowy — chronologia, źródła i funkcjonowanie
+
+> Kurs badania pediatrycznego. Materiał do recenzji pediatrycznej; wyłącznie fikcyjne przypadki. Zadania nie są procedurą przesiewową, nie służą ocenie ani diagnozowaniu dzieci i nie zastępują konsultacji właściwego zespołu.
+
+## 2.4.1. Podstawy teoretyczne i odrębności wieku rozwojowego
+
+Wywiad rozwojowy porządkuje informacje o przebiegu rozwoju, sposobach komunikacji, codziennych aktywnościach oraz zmianach zauważanych przez dziecko i jego opiekunów. Nie ogranicza się do kalendarza poszczególnych umiejętności. Dwa podobne opisy mogą dotyczyć innych warunków życia; zachowanie w nieznanym otoczeniu może różnić się od relacji z domu. Ujęcie podłużne pozwala zachować wcześniejsze informacje zamiast zastępować je pojedynczą obserwacją.
+
+American Academy of Pediatrics [1,2] rozróżnia ciągłą obserwację rozwojową, badania przesiewowe z wykorzystaniem zwalidowanych narzędzi oraz ocenę diagnostyczną. W obserwacji znaczenie ma wysłuchanie obaw, wywiad, kontekst obserwacji, dostępne zasoby i trudności, dokumentacja oraz komunikacja między właściwymi specjalistami. Nie należy traktować tego opisu jako instrukcji klinicznej dla osób bez stosownych uprawnień. Dla uczącego się najważniejsze jest rzetelne odróżnienie zgłoszonej informacji od potwierdzonego wyniku oceny.
+
+CDC [3] wyjaśnia, że listy kamieni milowych służą wspieraniu obserwacji i rozmowy, a nie samodzielnemu postawieniu rozpoznania. Opracowanie list [4] korzystało z kryterium osiągania określonych umiejętności przez większość dzieci w danym wieku; nie jest to miara prawdopodobieństwa konkretnej choroby. W materiałach dydaktycznych nie wyznaczamy progów, nie odtwarzamy list ocen ani nie oceniamy rzeczywistych dzieci.
+
+| Pole | Co należy rozróżnić | Przykład fikcyjny |
+|---|---|---|
+| Czas | Moment zauważenia, początek relacjonowanej zmiany, czas zapisu | Opiekun zauważył trudność w nowym otoczeniu, początek nieznany |
+| Źródło | Wypowiedź dziecka, relacja opiekuna, dokument specjalisty | Informacje z domu i placówki zachowane osobno |
+| Kontekst | Miejsce, dostępne wsparcie, okoliczności | Opis dotyczy jednej aktywności, nie całego funkcjonowania |
+| Status | Relacja, potwierdzony dokument, pytanie otwarte | Wcześniejsza konsultacja zgłaszana, dokument niedostępny |
+
+```mermaid
+flowchart TD
+ A[Wypowiedz dziecka lub opiekuna] --> B[Czas i zrodlo]
+ B --> C[Kontekst funkcjonowania]
+ C --> D[Status informacji]
+ D --> E[Przekazanie do wlasciwego zespolu]
+```
+
+Alternatywa tekstowa: zachowaj osobno czas, źródło, kontekst i status informacji, a nieustaloną sprawę przekaż odpowiedniemu zespołowi. Schemat nie stanowi algorytmu diagnostycznego.
+
+## 2.4.2. Praktyka dokumentowania i zasady bezpieczeństwa
+
+### Stacja A — przekształcenie relacji w neutralny opis
+
+Prowadzący przekazuje trzy fikcyjne karty, reprezentujące relację dziecka, opiekuna i dokument placówki. Opisy mogą dotyczyć podobnej aktywności, lecz innych warunków. Nie ustalamy, która osoba ma rację na podstawie jej roli. Student sporządza metrykę źródłową oraz pytanie o warunki obserwacji. Przykład: „Opiekun opisuje zmianę w grupowej zabawie; nie podano daty początku ani tego, czy występuje także w domu. Potrzebne jest wyjaśnienie kontekstu przez właściwy zespół”. Nie tworzymy etykiet typu „leniwy”, „niegrzeczny”, „niewspółpracujący”.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR1 | Dzień zauważenia wpisano jako początek trudności. | Rozdziel daty i niewiadomą. |
+| WR2 | Relację rodzica nazwano wynikiem przesiewowym. | Zachowaj źródło. |
+| WR3 | Wypowiedź dziecka została pominięta z powodu różnicy zdań z dorosłym. | Zachowaj jej treść w dostosowanej formie. |
+| WR4 | Brak danych z domu uznano za brak trudności. | Zapisz status nieznany. |
+| WR5 | Obserwacja w jednej sytuacji zastąpiła opis całego funkcjonowania. | Ogranicz wniosek do kontekstu. |
+| WR6 | Uczestnika proszono o prawdziwe dane dziecka. | Zastąp scenariuszem syntetycznym. |
+
+### Stacja B — trzy rodzaje informacji
+
+Model A jest relacją opiekuna o zauważonych zmianach. Model B to wypełniona lista edukacyjna, a model C to raport specjalisty bez przytoczonych wyników. Zadanie polega na opisaniu ich odmiennych funkcji. Lista edukacyjna może wesprzeć rozmowę, ale nie jest zwalidowanym instrumentem przesiewowym. Nawet potwierdzenie przeprowadzenia takiej oceny nie jest automatycznie rozpoznaniem. W przypadku realnych obaw nie odkłada się konsultacji tylko dlatego, że karta jest niekompletna. CDC [5] zachęca do wczesnego zgłaszania obaw właściwemu lekarzowi; opis amerykańskiego systemu nie stanowi polskiej procedury kierowania.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| WR7 | Zapis „brak obaw” uznano za wykluczenie trudności. | Nie utożsamiaj relacji z oceną. |
+| WR8 | Listę kamieni milowych nazwano testem diagnostycznym. | Popraw charakter narzędzia. |
+| WR9 | Brak dokumentu zastąpiono domysłem o wyniku. | Oznacz niewiadomą. |
+| WR10 | Dwa warianty językowe potraktowano jak identyczne bez dowodów. | Ustal wersję i zakres walidacji. |
+| WR11 | Rodzinę oceniono za zgłoszenie obaw. | Zapewnij neutralne, dostępne wyjaśnienie. |
+| WR12 | W rzeczywistym nagłym zagrożeniu oczekuje się na ankietę. | Natychmiast wezwać 112/999. |
+
+## 2.4.3. Przypadek i samoocena
+
+**Ćwiczenie:** w 16 fikcyjnych kartach 12 zawiera czas, 10 źródło i osiem oba. Obie informacje: 50%; co najmniej jedna: 87,5%. Dwie karty nie zawierają żadnej. Jest to miara kompletności dokumentacji, nie odsetek dzieci z zaburzeniami rozwoju. W kolejnej karcie opisz pytanie o kontekst, preferowaną formę rozmowy i właściwego adresata pytania. Nie przeprowadzaj zadań rozwojowych na osobach.
+
+[H5P — cztery pola wywiadu rozwojowego](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania decyzyjne z objaśnieniami. Alternatywa tekstowa: karty WR1–WR12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Po dwa punkty za rozdzielenie czterech pól i zachowanie granic roli. Nie ocenia się osób ani rodziny; oceniamy wyłącznie fikcyjną dokumentację. Docelowo 2500–3500 słów, minimum połowa praktyki. Recenzja pediatryczna otwarta.
+
+## Źródła
+
+1. AAP. [Developmental Surveillance and Screening Patient Care](https://www.aap.org/en/patient-care/developmental-surveillance-and-screening-patient-care/).
+2. AAP. Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening. Pediatrics. 2020;145(1):e20193449. [Artykuł](https://publications.aap.org/pediatrics/article/145/1/e20193449/36971).
+3. CDC. [Key Points about CDC's Developmental Milestone Checklists](https://www.cdc.gov/act-early/milestones/key-points.html).
+4. Evidence-Informed Milestones for Developmental Surveillance Tools. Pediatrics. 2022;149(3):e2021052138. [Artykuł](https://publications.aap.org/pediatrics/article/149/3/e2021052138/184748/Evidence-Informed-Milestones-for-Developmental).
+5. CDC. [Concerned About Your Child's Development?](https://www.cdc.gov/act-early/families/concerned.html).
+
+EN, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji instrumentów przesiewowych.

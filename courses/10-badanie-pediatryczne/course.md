@@ -64,6 +64,7 @@
    - 2.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.3.3. Przypadek kliniczny, dokumentacja i samoocena
 2.4. Wywiad rozwojowy
+   - [Materiał praktyczny](2_4_wywiad_rozwojowy.md) · [H5P](h5p/02_04_cztery_pola_wywiadu_rozwojowego.h5p)
    - 2.4.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 2.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.4.3. Przypadek kliniczny, dokumentacja i samoocena
