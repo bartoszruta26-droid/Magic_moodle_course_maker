@@ -92,6 +92,21 @@ Kan. 24 §1 wyklucza nabycie mocy prawa przez zwyczaj sprzeczny z prawem Bożym.
 
 [Otwórz pakiet H5P: zwyczaj i norma](h5p/06_12_cztery_pola_opisu_zwyczaju.h5p). Trzy pytania sprawdzają rozpoznanie przesłanek, rozróżnienie intencji od regularności i granicę prawa Bożego. Animacja przeprowadza uczestnika przez cztery pola. Alternatywą bez animacji są karty D1–D6 powyżej. Po rozwiązaniu wybierz jedną kartę, uzasadnij odpowiedź numerem kanonu i nazwij brakujące dane. Nie rozstrzygaj w ramach ćwiczenia statusu rzeczywistych wspólnot ani indywidualnych uprawnień.
 
+## 6.1. Laboratorium E: wykładnia autentyczna i rozstrzygnięcie sprawy jednostkowej
+
+Kan. 16 CIC [7] rozróżnia interpretację autentyczną dokonywaną przez ustawodawcę lub podmiot posiadający powierzoną kompetencję, od interpretacji dokonywanej w wyroku sądowym lub akcie administracyjnym odnoszącym się do konkretnej sprawy. Interpretacja autentyczna ogłoszona w formie prawa ma moc właściwą prawu i podlega promulgacji; zasięg czasowy wymaga rozróżnienia wyjaśnienia słów już pewnych od interpretacji rozszerzającej, ograniczającej lub wyjaśniającej wątpliwość. Nie każdy tekst wyjaśniający normę jest takim aktem. Rozstrzygnięcie jednostkowe ma właściwy zakres podmiotowy i przedmiotowy, a nie automatycznie moc prawa powszechnego. W ramach kursu nie wydajemy orzeczeń ani nie dokonujemy wykładni autentycznej.
+
+| Karta | Materiał fikcyjny | Wzorcowy wynik |
+|---|---|---|
+| E1 | Prywatne objaśnienie nazwano normą powszechną. | Sprawdź kompetencję i formę. |
+| E2 | Rozstrzygnięcie dotyczące jednej osoby rozszerzono na wszystkich. | Zachowaj zakres aktu. |
+| E3 | Wzmiankę o projekcie wykładni nazwano promulgacją. | Rozdziel projekt i ogłoszenie. |
+| E4 | Przyjęto, że każda interpretacja działa wstecz. | Wskaż potrzebę sprawdzenia rodzaju wykładni. |
+| E5 | Autor przypisał sobie uprawnienie bez źródła. | Zapisz brak potwierdzenia kompetencji. |
+| E6 | Komentarz wykorzystano do wymuszenia milczenia o krzywdzie. | Nie zastępuj ochrony osoby pozorną normą. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki, rozróżniając autora, rodzaj dokumentu, zakres i datę. Wskaż w każdej, czego należy dowieść, zanim uzna się tekst za wiążący. Nie przesądzaj statusu rzeczywistych urzędów, osób ani wspólnot. H5P pozostaje powiązany.
+
 ## 7. Bibliografia
 
 1. Katechizm Kościoła Katolickiego, 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html).
@@ -101,5 +116,7 @@ Kan. 24 §1 wyklucza nabycie mocy prawa przez zwyczaj sprzeczny z prawem Bożym.
 5. Katechizm Kościoła Katolickiego, 2238–2243. [Władza i odpowiedzialność obywatelska](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html).
 
 6. Codex Iuris Canonici. Liber I, can. 23–28. [Zwyczaj](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html), zweryfikowano 31.12.2026.
+
+7. Codex Iuris Canonici. Liber I, can. 16. [Ecclesiastical Laws](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 Źródła 1–5 sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
