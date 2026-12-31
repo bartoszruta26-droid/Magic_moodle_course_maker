@@ -49,7 +49,7 @@ Kryteria: rzetelność teologiczna, neutralny język, wolność, ciągłość op
 
 ## 5. Materiał interaktywny
 
-[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
+[Pakiet H5P](h5p/61_11_cztery_pola_nadziei_i_opieki.h5p): klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela pól i karty NW1–NW54. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarta.
 
 ## 6. Pracownia C — modlitwa, troska i towarzyszenie w niepewności
 
@@ -156,6 +156,21 @@ KKK 1506–1507 [10] opisuje udział uczniów Chrystusa w Jego posłudze współ
 
 **Warsztat:** przygotuj dwa fikcyjne komunikaty: jeden dla osoby proszącej o rozmowę o nadziei, drugi dla osoby proszącej tylko o praktyczne wsparcie. W każdym wskaż dobrowolność, możliwość odmowy, granicę odpowiedzialności oraz właściwy kontakt. Nie wykonuj rzeczywistych obrzędów, nie wydawaj rokowań. H5P pozostaje powiązany.
 
+## 13. Pracownia J — odpowiedzialność za dostępność posługi
+
+Kan. 1001 CIC [11] nakłada na duszpasterzy i osoby bliskie choremu troskę o zapewnienie pociechy sakramentalnej we właściwym czasie. W katechezie warto odróżnić tę troskę od obietnicy określonego skutku zdrowotnego i od samodzielnego decydowania o przyjęciu sakramentu przez inną osobę. Kan. 1003 wskazuje, że szafarzem namaszczenia jest kapłan, a kan. 1006 uwzględnia wcześniejszą przynajmniej domyślną prośbę chorego. Wątpliwości dotyczące indywidualnych okoliczności należy pozostawić kompetentnemu duszpasterzowi. Nie oznacza to prawa do wywierania presji, niepotrzebnego ujawniania informacji medycznych ani opóźniania pomocy zdrowotnej.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW49 | Rodzina nie wie, do kogo zwrócić się z pytaniem o posługę. | Wyjaśnij właściwą rolę duszpasterza. |
+| NW50 | Katecheta sam ogłasza, że jego obecność zastępuje kapłana. | Rozdziel posługę sakramentalną i wsparcie świeckich. |
+| NW51 | Bliski oczekuje gwarancji ustąpienia choroby w razie szybkiego kontaktu. | Rozdziel dostępność posługi i rokowanie. |
+| NW52 | Fikcyjna osoba wcześniej wyraziła życzenie rozmowy, ale okoliczności są teraz niejasne. | Zachowaj dokładną treść życzenia; nie rozstrzygaj samodzielnie sytuacji. |
+| NW53 | Zbierane są dane zdrowotne wykraczające poza potrzebę komunikacji. | Chroń prywatność; nie przekazuj zbędnych danych. |
+| NW54 | W realnym zagrożeniu zdrowia ustalanie kontaktu duchowego opóźnia pomoc. | Niezwłocznie wezwij właściwą pomoc. |
+
+**Warsztat:** opracuj model organizacji informacji o dostępności dobrowolnego wsparcia duszpasterskiego: komu zadać pytanie, jaki zakres informacji jest potrzebny, jak odnotować życzenie osoby i jak uniknąć zastępowania opieki zdrowotnej. Nie nawiązuj rzeczywistych kontaktów, nie przeprowadzaj obrzędów, nie oceniaj stanu chorego. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -177,3 +192,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 9. KKK. [Christ the physician, nr 1503–1505](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja teologiczna i pastoralna otwarta.
 
 10. KKK. [Namaszczenie chorych w ekonomii zbawienia, nr 1506–1507](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, recenzja teologiczna i pastoralna otwarta.
+
+11. CIC. [Kan. 1001, 1003 i 1006](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kanonistyczna i pastoralna otwarta.
