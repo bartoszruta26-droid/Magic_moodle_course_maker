@@ -155,6 +155,21 @@ CIC kan. 17–19 [10] wskazują różne reguły wykładni prawa kościelnego. Pu
 
 **Warsztat:** zestaw trzy fikcyjne zdania z hipotetycznego regulaminu, nazwij zakres, źródło i pytanie otwarte. Nie twórz rzeczywistych aktów. H5P pozostaje powiązany.
 
+## 6E. Pracownia późniejszej normy, uchylenia i harmonizacji
+
+Kan. 20–22 CIC [11] dotyczą m.in. relacji późniejszej normy do wcześniejszej. Nowy przepis może uchylić wcześniejszy w całości lub części, jeżeli wynika to wyraźnie z jego treści, sprzeczności albo pełnego uregulowania materii. Prawo powszechne nie uchyla prawa partykularnego lub specjalnego bez wyraźnego postanowienia. W razie wątpliwości nie zakłada się uchylenia, lecz poszukuje zgodnego odczytania norm. Kan. 22 dotyczy odpowiedniego odesłania do prawa państwowego, nie automatycznego podporządkowania wszystkich porządków jednej normie. Każdy z tych przypadków wymaga sprawdzenia zakresu i właściwej kompetencji.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| SN25 | Nowszą datę utożsamiono z automatycznym uchyleniem. | Sprawdź treść, zakres i relację przepisów. |
+| SN26 | Nowe prawo powszechne uznano bezwarunkowo za uchylające szczególne. | Sprawdź wyraźne postanowienie kan. 20. |
+| SN27 | Przy wątpliwości przyjęto uchylenie starszego aktu. | Zastosuj zasadę kan. 21 w analizie dydaktycznej. |
+| SN28 | Odesłanie kanoniczne do prawa cywilnego rozciągnięto na każdą ustawę. | Zachowaj warunki i zakres kan. 22. |
+| SN29 | Wersję roboczą uznano za promulgowaną normę. | Rozdziel projekt, publikację i status. |
+| SN30 | Pytanie o zastosowanie normy uznano za brak wiary. | Szanuj sumienie i umożliwiaj wyjaśnienie. |
+
+**Warsztat:** rozpisz dwa fikcyjne przepisy, ich daty i zakresy; zapisz możliwą zgodność, nierozstrzygnięte pytanie oraz źródło wymagające weryfikacji. Nie wydawaj rzeczywistych orzeczeń. H5P pozostaje powiązany.
+
 ## 7. Źródła
 
 1. Konstytucja Rzeczypospolitej Polskiej z 2 kwietnia 1997 r., art. 25, 53. [Tekst urzędowy](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf).
@@ -173,3 +188,5 @@ CIC kan. 17–19 [10] wskazują różne reguły wykładni prawa kościelnego. Pu
 9. CIC. [Kan. 131, 133, 135, 137–142](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann129-144_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
 
 10. CIC. [Kan. 17–19, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
+
+11. CIC. [Kan. 20–22, Ecclesiastical laws](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny, niezależna recenzja kanonistyczna otwarta.
