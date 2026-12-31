@@ -1411,3 +1411,21 @@ Uczestnik sporządza po jednym zdaniu z każdego pola i odnotowuje jedno ogranic
 [32]: https://www.fda.gov/media/103396/download#page=5
 
 Źródła FDA, EN; sprawdzenie 28.12.2026, odsyłacze bez kopiowania grafik.
+
+
+## 28. Pracownia odróżniania pewności oceny od zmiany rozpoznania
+
+W badaniu raportów klinicznych z ośrodka referencyjnego [33] dwóch neurologów niezależnie oceniało 122 raporty dotyczące choroby Alzheimera i zwyrodnienia czołowo-skroniowego. Oceny zbierano na trzech etapach z różnym zakresem informacji o biomarkerach. Zgodność oceniających wynosiła 81–91% w kolejnych momentach. Autorzy opisali wzrost pewności diagnostycznej, lecz niewielki wpływ na same rozpoznania. Nie jest to dowód poprawy wyników zdrowotnych, skuteczności terapii ani uniwersalnej przydatności każdego biomarkera. Nie oceniamy na tej podstawie rzeczywistych osób.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| B7 | 122 raporty nazwano 122 niezależnymi ośrodkami. | Rozdziel jednostki. |
+| B8 | Zgodność oceniających nazwano trafnością wobec niezależnego wzorca. | Rozróżnij właściwości pomiarowe. |
+| B9 | Wzrost pewności utożsamiono z nowym rozpoznaniem. | Zachowaj odrębne punkty końcowe. |
+| B10 | Zmianę opinii nazwano dowodem poprawy zdrowia. | Rozdziel ocenę i wynik kliniczny. |
+| B11 | Brak danych na trzecim etapie zastąpiono domysłem. | Zachowaj status nieustalony. |
+| B12 | Realne zagrożenie ma czekać na marker. | Natychmiast wezwać pomoc 112/999. |
+
+**Ćwiczenie:** w fikcyjnych 20 raportach osiem zawiera zmianę deklarowanej pewności, trzy zmianę etykiety, dwa obie cechy. Udziały to 40%, 15% i 10%. Są to wyłącznie wskaźniki danych syntetycznych. Zapisz zakres, czas, źródło i ograniczenie wniosku. H5P pozostaje powiązany; niezależna recenzja neurologiczna i test Moodle otwarte.
+
+33. Plasma biomarkers increase diagnostic confidence in patients with Alzheimer's disease or frontotemporal lobar degeneration. [PMID 38734612](https://pubmed.ncbi.nlm.nih.gov/38734612/), EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
