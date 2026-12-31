@@ -1238,3 +1238,20 @@ W 20 fikcyjnych opisach 14 wskazuje modalność, 12 stronę, 10 oba pola. Oba: 5
 
 16. [Where do patients with MRI-confirmed single-level radiculopathy experience pain, and what is the clinical interpretability of these pain patterns?](https://pubmed.ncbi.nlm.nih.gov/31608144/) 2019, badanie przekrojowe, EN.
 17. [Observed patterns of cervical radiculopathy: how often do they differ from a standard, “Netter diagram” distribution?](https://pubmed.ncbi.nlm.nih.gov/30121324/) badanie obserwacyjne, EN. Odczyt obu źródeł 28.12.2026; bez reprodukcji ilustracji.
+
+## 28. Pracownia porównawcza — zgodność rysunków z opisem MRI i zgodność oceniających
+
+Barbero i wsp. [18] wykorzystali 98 rysunków bólu pochodzących z oceny wyjściowej uczestników badania klinicznego dotyczącego radikulopatii szyjnej. Czterech klinicystów niezależnie oceniało rysunki, a ich ustalenia zestawiono z poziomem określonym w MRI. Średnia zgodność procentowa z MRI wyniosła 35,7%; mapy wykazywały znaczne nakładanie lokalizacji. Współczynniki kappa zgodności między klinicystami mieściły się w zakresie 0,212–0,446. Są to określone wyniki porównania, nie czułość każdego badania neurologicznego, prawdopodobieństwo diagnozy u osoby ani dowód niezawodności MRI. Badanie nie upoważnia do ignorowania relacji osoby, nawet gdy nie przypomina ona podręcznikowego rozkładu czucia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| D51-7 | Cztery oceny jednego rysunku opisano jako cztery osoby. | Zachowaj rysunek i oceniającego jako różne jednostki. |
+| D51-8 | 35,7% nazwano czułością badania neurologicznego. | To zgodność w opisanym porównaniu. |
+| D51-9 | Zgodność oceniających utożsamiono ze zgodnością z MRI. | Zachowaj odrębne punkty odniesienia. |
+| D51-10 | Rysunek bólu zastąpił informację o innej modalności czuciowej. | Zachowaj zakres i źródło. |
+| D51-11 | Rozbieżność nazwana została dowodem niewiarygodności osoby. | Nie przypisuj intencji; opisz ograniczenie. |
+| D51-12 | W realnym nagłym zagrożeniu oczekuje się na interpretację rysunku. | Natychmiast wezwać 112/999. |
+
+**Rachunek:** trzy fikcyjne zespoły opisują po cztery identyczne abstrakcyjne rekordy: 12 ocen, cztery rekordy źródłowe. Wskaźnik zgodności wymaga zdefiniowania par oraz kryterium zgodności. Nie obliczaj klinicznych progów; nie przeprowadzaj badań osób. [H5P](h5p/05_01_cztery_pola_rozkladu_czucia.h5p) zachowany; recenzja neurologiczna otwarta.
+
+18. Barbero M, Evans D, Symonds N i wsp. Determining the level of cervical radiculopathy: Agreement between visual inspection of pain drawings and magnetic resonance imaging. Pain Pract. 2023;23(1):32–40. [PMID 35765137](https://pubmed.ncbi.nlm.nih.gov/35765137/), DOI 10.1111/papr.13147. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
