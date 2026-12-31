@@ -99,9 +99,24 @@ Badanie duńskie [6] obejmowało 15 345 osób z przewlekłym bólem dolnego odci
 
 **Ćwiczenie:** przygotuj neutralną wersję fikcyjnego zdania „duży obszar, więc powód psychiczny”. Przykład: „Zaznaczono większy obszar niż w poprzednim zapisie; warunki porównania i znaczenie wymagają wyjaśnienia”. Wskaż, czego nie wiadomo, bez przypisywania intencji ani diagnozy.
 
-## 7. Samoocena H5P
+## 7. Pracownia F — zgodność recenzentów a zgodność z oceną kliniczną
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+Bernhoff i wsp. [7] analizowali dane 216 osób z przewlekłymi dolegliwościami po urazie typu whiplash. Zgodność oceny rysunków bólu z oceną kliniczną wynosiła kappa 0,11 (95% CI od −0,03 do 0,20), natomiast zgodność pomiędzy oceniającymi w podzbiorze 50 rysunków wyniosła kappa 0,64. Wyniki dotyczą dwóch różnych porównań. Zgodność między osobami stosującymi schemat opisu nie przesądza, czy ich ustalenie pokrywa się z oceną kliniczną. Nie należy przenosić wartości na inne narzędzia, populacje i przyczyny dolegliwości. Nie rozpoznajemy zajęcia korzeni nerwowych na podstawie rysunku ani nie przeprowadzamy rzeczywistych badań.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO31 | 50 rysunków nazwano całą próbą analizy. | Rozdziel podzbiór i grupę 216 osób. |
+| BO32 | Kappa 0,64 nazwano 64% trafności diagnoz. | Rozróżnij miary. |
+| BO33 | Zgodność recenzentów utożsamiono z oceną kliniczną. | Zachowaj różne porównania. |
+| BO34 | Wynik badania jednej populacji przeniesiono na wszystkie dolegliwości. | Wskaż granice uogólnienia. |
+| BO35 | Na podstawie mapy odrzucono relację osoby. | Zachowaj opis oraz niewiadomą. |
+| BO36 | W realnym zagrożeniu oczekuje się na interpretację mapy. | Natychmiast wezwać 112/999. |
+
+**Ćwiczenie:** w dwóch abstrakcyjnych zestawieniach po 20 rekordów porównanie A wykazało zgodność w 15, a B w dziewięciu. Wyniki 75% i 45% nie pozwalają obliczyć kappa bez rozkładów kategorii. Zapisz rodzaj porównania, źródło i ograniczenie. H5P pozostaje powiązany.
+
+## 8. Samoocena H5P
+
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -116,5 +131,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 5. Southerst D, Stupar M, Côté P, Mior S, Stern P. The reliability of measuring pain distribution and location using body pain diagrams in patients with acute whiplash-associated disorders. J Manipulative Physiol Ther. 2013;36(7):395–402. [PMID 23891480](https://pubmed.ncbi.nlm.nih.gov/23891480/), DOI 10.1016/j.jmpt.2013.05.023. EN, abstrakt odczytano 31.12.2026.
 
 6. Exploring the association between patient-drawn pain diagrams and psychological and physical health variables: A large-scale study of patients with low back pain. Eur J Pain. [PMID 39113466](https://pubmed.ncbi.nlm.nih.gov/39113466/), DOI 10.1002/ejp.4711. EN/Dania, abstrakt odczytano 31.12.2026.
+
+7. Bernhoff G, Landén Ludvigsson M, Peterson G i wsp. The pain drawing as an instrument for identifying cervical spine nerve involvement in chronic whiplash-associated disorders. J Pain Res. 2016;9:397–404. [PMID 27358576](https://pubmed.ncbi.nlm.nih.gov/27358576/), DOI 10.2147/JPR.S104747. EN, abstrakt odczytano 31.12.2026.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
