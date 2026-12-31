@@ -74,7 +74,22 @@ Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów 
 
 **Warsztat:** przygotuj cztery fikcyjne pola zapisu: cel, dobrowolny wybór, odnotowany status, właściwa pomoc. Odróżnij zgłoszony dyskomfort od wpływu na funkcjonowanie i od braku danych. Nie przeprowadzaj ćwiczeń oddechowych ani medytacyjnych podczas tej stacji, nie dobieraj leczenia.
 
-[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+[H5P — relaksacja, cel, wybór, status i pomoc](h5p/69_01_cztery_pola_opisu_relaksacji.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty RE1–RE12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte. Docelowo 2500–3500 słów.
+
+## 7.2. Pracownia E — raportowanie szkód w przeglądach badań
+
+Farias i wsp. [7] uwzględnili 83 publikacje obejmujące 6703 uczestników praktyk medytacyjnych. W 55 pracach znaleziono opisy przynajmniej jednej kategorii doświadczeń niepożądanych. To liczba badań, nie liczba osób ani odsetek szkód. Oszacowania częstości zależały od rodzaju badania i sposobu zbierania informacji. Nie przenosimy ich na dowolną praktykę ani nie uznajemy związku czasowego za automatyczny dowód przyczyny. Jednocześnie nie bagatelizujemy zgłaszanego dyskomfortu. Uczestnik ma prawo zrezygnować, a niepokojące doświadczenia wymagają odpowiedniego wsparcia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| RE7 | 55 artykułów nazwano 55 poszkodowanymi osobami. | Rozdziel jednostki. |
+| RE8 | Brak opisu szkód utożsamiono z ich brakiem. | Sprawdź sposób zbierania informacji. |
+| RE9 | Różnice projektów pominięto podczas uśredniania. | Uwzględnij heterogeniczność. |
+| RE10 | Związku czasowego użyto jako dowodu przyczyny. | Ogranicz wniosek do dostępnych danych. |
+| RE11 | Odmowę udziału uznano za niepowodzenie uczestnika. | Zachowaj dobrowolność bez nacisku. |
+| RE12 | W nagłym realnym zagrożeniu oczekuje się na zakończenie zajęć. | Natychmiast wezwać 112/999. |
+
+**Warsztat:** 55/83 ≈ 66,3% to udział prac zawierających wskazany rodzaj raportowania. W fikcyjnym formularzu zaprojektuj odrębne pola na status zgłoszenia, źródło, ograniczenie i dostępność pomocy. Nie przeprowadzaj praktyk medytacyjnych, ćwiczeń oddechowych ani prób wywoływania dyskomfortu. H5P pozostaje powiązany.
 
 ## 8. Bibliografia (Vancouver)
 
@@ -85,5 +100,7 @@ Britton i wsp. [6] analizowali doświadczenia 96 uczestników trzech wariantów 
 5. NCCIH. Anxiety and Complementary Health Approaches. [Zestawienie dowodów](https://www.nccih.nih.gov/health/anxiety-and-complementary-health-approaches).
 
 6. Britton WB, Lindahl JR, Cooper DJ i wsp. Defining and measuring meditation-related adverse effects in mindfulness-based programs. Clin Psychol Sci. 2021;9(6):1185–1204. [PMID 35174010](https://pubmed.ncbi.nlm.nih.gov/35174010/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8845498/), DOI 10.1177/2167702621996340. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+7. Farias M, Maraldi E, Wallenkampf KC, Lucchetti G. Adverse events in meditation practices and meditation-based therapies: a systematic review. Acta Psychiatr Scand. 2020;142(5):374–393. [PMID 32820538](https://pubmed.ncbi.nlm.nih.gov/32820538/), DOI 10.1111/acps.13225. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 Materiał programu czteroletniego do niezależnej recenzji i próby importu Moodle.
