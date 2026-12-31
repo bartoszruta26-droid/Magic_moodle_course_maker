@@ -1,0 +1,69 @@
+# 4.3. Charakterystyka bólu — pracownia porównywania opisów
+
+**Uzupełnienie praktyczne**, bez zastępowania [rozdziału merytorycznego z main](https://github.com/bartoszruta26-droid/Magic_moodle_course_maker/blob/7a54d5c10001b14b28b1ed00a942f81a4071e926/courses/09-badanie-ortopedyczne/4_3_charakterystyka_bolu.md), aktualny odczyt 31.12.2026. Materiał do niezależnej recenzji klinicznej. Nie jest instrukcją badania, diagnozowania ani leczenia.
+
+## 1. Cel i zasady warsztatu
+
+Na podstawie fikcyjnych notatek uczestnik potrafi oddzielić zgłaszane doświadczenie od ustalonego mechanizmu, rodzaj opisu od narzędzia pomiarowego oraz zmianę sposobu zapisu od zmiany stanu osoby. Celem jest zrozumiała, dokładna dokumentacja z poszanowaniem autonomii. Definicja i uwagi IASP [1] wskazują, że ból jest osobistym doświadczeniem, a brak możliwości opisania go słowami nie dowodzi jego nieobecności. Nie przypisujemy osoby do rozpoznania na podstawie pojedynczego przymiotnika, natężenia czy kształtu zaznaczenia. W realnej sytuacji dolegliwości wymagające właściwej oceny nie powinny czekać na ćwiczenie. W razie nagłego zagrożenia życia lub zdrowia należy natychmiast wezwać pomoc 112/999.
+
+| Pole | Dydaktyczny opis | Przykład fikcyjny |
+|---|---|---|
+| Czas | Data obserwacji, okres odniesienia, data zapisu | Otrzymano kartę w poniedziałek, obserwacja z wcześniejszego dnia |
+| Źródło | Wypowiedź osoby, notatka, zapis specjalisty | Dwa źródła zachowane oddzielnie |
+| Obszar | Schemat, widok, zakres zaznaczenia | Mapa częściowa, brak informacji o drugim widoku |
+| Status | Relacja, potwierdzony dokument, niewiadoma | Obszar nieczytelny, brak potwierdzenia |
+
+```mermaid
+flowchart TD
+ A[Fikcyjna relacja o bolu] --> B[Czas i zrodlo]
+ B --> C[Obszar i wersja schematu]
+ C --> D{Czy zapisy porownywalne?}
+ D -->|Tak w danym zakresie| E[Opis z ograniczeniami]
+ D -->|Nie lub niewiadoma| F[Pytanie do wyjasnienia]
+ E --> G[Wlasciwy zespol]
+ F --> G
+```
+
+Alternatywa tekstowa: zachowaj cztery pola i nie wyciągaj wniosków z nieporównywalnych zapisów.
+
+## 2. Stacja A — dwa różne formaty map
+
+W badaniu cyfrowych rysunków bólu [2] porównano papier i tablet oraz schemat dwuwymiarowy z trójwymiarowym. Zaobserwowano dobrą zgodność w określonych porównaniach, lecz wielkość oznaczonych obszarów nie była identyczna między formatami. Rysunki na papierze były przeciętnie nieco mniejsze niż na tablecie. Autorzy wskazali, że przewaga dokładności schematu 3D wymaga dalszego sprawdzenia. Porównanie formatów nie mierzy skuteczności leczenia ani ciężkości uszkodzenia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO1 | Inny format mapy uznano za progresję choroby. | Zapisz różnicę formatu i granicę wniosku. |
+| BO2 | Duży zaznaczony obszar utożsamiono z rozległością uszkodzenia. | Oddziel zgłoszenie od mechanizmu. |
+| BO3 | Brak mapy uznano za brak bólu. | Oznacz brak dokumentacji. |
+| BO4 | Wysoka zgodność uznana za pełną zamienność. | Zachowaj warunki i ograniczenia. |
+| BO5 | Wymuszono użycie tabletu pomimo trudności. | Zapewnij równoważny sposób wyrażenia informacji. |
+| BO6 | W realnym zagrożeniu oczekuje się na mapę. | Natychmiast wezwać 112/999. |
+
+## 3. Stacja B — porównanie dwóch perspektyw
+
+W badaniu 23 osób z zespołem bólowym okolicy krętarza większego [3] porównano niezależnie wykonane cyfrowe rysunki pacjentów i klinicysty. Wielkość i kształt obszaru nie różniły się znacząco w raportowanej analizie, natomiast zgodność konkretnych miejsc była niewielka. To pokazuje, że miary powierzchni i pokrywania się lokalizacji opisują odmienne cechy. Nie można z różnicy rysunków przesądzać o wiarygodności osoby ani rozpoznaniu.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| BO7 | Dwie mapy o tym samym polu uznano za identyczne. | Sprawdź również lokalizację. |
+| BO8 | Zapis specjalisty nadpisał relację osoby. | Zachowaj oba źródła. |
+| BO9 | Miejsce oznaczenia potraktowano jak rozpoznanie. | Oddziel opis i ocenę. |
+| BO10 | Brak skali schematu pominięto. | Zapisz ograniczenie porównania. |
+| BO11 | Osobie przypisano intencję na podstawie rozbieżności. | Zachowaj neutralność i pytanie do wyjaśnienia. |
+| BO12 | Uczestnika proszono o prawdziwe dane zdrowotne. | Zastosuj wyłącznie materiał syntetyczny. |
+
+**Rachunek praktyczny:** dwa fikcyjne zbiory pól A={1,2,3,4} i B={3,4,5,6} mają tę samą liczebność, lecz tylko dwa pola wspólne. Ich suma zbiorów zawiera sześć pól; udział wspólnych pól w sumie to 2/6 = 33,3%. Nie jest to wynik kliniczny. Zapisz znaczenie miary i warunki, w których porównanie ma sens.
+
+## 4. Samoocena H5P
+
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+
+Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+
+## Źródła
+
+1. IASP. [IASP Announces Revised Definition of Pain](https://www.iasp-pain.org/publications/iasp-news/iasp-announces-revised-definition-of-pain/), EN, odczyt 31.12.2026.
+2. Digital Pain Drawings: Assessing Touch-Screen Technology and 3D Body Schemas. [PMID 25756558](https://pubmed.ncbi.nlm.nih.gov/25756558/), EN, abstrakt odczytano 31.12.2026.
+3. Comparing what the clinician draws on a digital pain map to that of persons who have greater trochanteric pain syndrome. [PMID 35119798](https://pubmed.ncbi.nlm.nih.gov/35119798/), EN, abstrakt odczytano 31.12.2026.
+
+Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
