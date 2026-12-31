@@ -73,6 +73,21 @@ Verzì i wsp. [3] w kontrolowanym, zaślepionym badaniu porównali obrazy uzyska
 
 **Ćwiczenie:** dwa syntetyczne obrazy mają po cztery pola; w modelu A wszystkie są oznaczone, w B dwa są nieczytelne. Udział pól oznaczonych wynosi 100% i 50%, lecz nie jest miarą klinicznej dokładności. Zapisz źródło, zakres i ograniczenie. Nie stosuj urządzeń na osobach i nie diagnozuj. H5P pozostaje powiązany.
 
+## 3.2. Stacja D — zgodność oceniających a ważność opisu
+
+Nie i Hou [4] opracowali półilościową skalę łysienia androgenowego z wykorzystaniem standaryzowanych fotografii z 1602 przypadków. Dla trzech zestawów fotografii odniesienia współczynniki kappa Fleissa w analizie zgodności między oceniającymi wynosiły 0,81–0,89. Zgodność ocen dotyczy określonej skali i materiału, nie wykluczenia wszystkich możliwych przyczyn utraty włosów. Nie wolno przenosić wyniku na każde zdjęcie, dowolną populację ani inną skalę. W ćwiczeniu nie reprodukujemy fotografii ani treści narzędzia.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UW19 | Kappa 0,81 nazwano 81% trafnych diagnoz. | Oddziel miarę zgodności od trafności rozpoznania. |
+| UW20 | Zgodność trzech zestawów przypisano każdej fotografii. | Zachowaj poziom agregacji. |
+| UW21 | Porównano wyniki różnych skal bez znajomości zakresu. | Zapisz wersje i ograniczenie. |
+| UW22 | Zgodność dwóch osób uznano za dowód etiologii. | Pozostaw interpretację kliniczną właściwemu specjaliście. |
+| UW23 | Nieostry obraz przypisano do jednej kategorii z konieczności. | Uwzględnij status nieocenialny. |
+| UW24 | Wykorzystano prawdziwą fotografię bez ustalonego prawa. | Zastąp autorskim schematem. |
+
+**Ćwiczenie:** dwaj fikcyjni recenzenci przypisali 16 z 20 abstrakcyjnych kart do identycznych kategorii opisowych. Prosta zgodność to 80%; nie wyznaczono kappa, ponieważ nie ma danych o rozkładach kategorii. Zapisz obszar, datę, wersję schematu oraz status. Nie oceniaj osób, nie diagnozuj ani nie wykonuj fotografii klinicznej. H5P pozostaje powiązany.
+
 ## 4. H5P i samoocena
 
 [Otwórz H5P — obszar, czas, kadr i status](porownywalnosc_utraty_wlosow.h5p). Klikalne pola, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele UW1–UW12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
@@ -87,3 +102,5 @@ Prowadzący przyznaje po dwa punkty za poprawną identyfikację pola, wskazanie 
 EN, odczyt abstraktów 31.12.2026. Parafrazy, karty, diagram i animacja autorskie; bez reprodukcji fotografii lub formularzy.
 
 3. Verzì AE, Lacarrubba F, Micali G. Use of Low-Cost Videomicroscopy versus Standard Videodermatoscopy in Trichoscopy: A Controlled, Blinded Noninferiority Trial. Skin Appendage Disord. 2016;1(4):172–174. [PMID 27386460](https://pubmed.ncbi.nlm.nih.gov/27386460/), DOI 10.1159/000442993. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+4. Nie J, Hou W. A semiquantitative grading scale for frontal and vertex of androgenetic alopecia. Int J Dermatol. 2019;58(5):582–588. [PMID 30592306](https://pubmed.ncbi.nlm.nih.gov/30592306/), DOI 10.1111/ijd.14324. EN/Chiny, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
