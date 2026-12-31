@@ -94,9 +94,24 @@ Artykuł 18 ustawy o dozorze technicznym [5] przewiduje decyzje właściwego org
 
 **Warsztat:** rozpisz trzy fikcyjne etapy: zgłoszenie problemu, zapis planowanej naprawy, potwierdzenie właściwego rozstrzygnięcia. W jednej karcie brakuje trzeciego pola. Oznacz status, nie zastępując brakującego dokumentu stwierdzeniem o bezpieczeństwie. Nie sporządzaj dokumentów naśladujących decyzje urzędowe, nie testuj sprzętu i nie kontaktuj się z rzeczywistym UDT.
 
+## 5C. Stanowisko F — niebezpieczne uszkodzenie i zgłoszenie
+
+Art. 19 ust. 1 ustawy o dozorze technicznym [6] nakłada na eksploatującego urządzenie techniczne obowiązek bezzwłocznego zawiadomienia właściwego organu jednostki dozoru w razie niebezpiecznego uszkodzenia lub nieszczęśliwego wypadku związanego z eksploatacją. Ustęp 2 dotyczy przekazywania informacji przez organy administracji publicznej wykonujące czynności związane ze zdarzeniem. Role te nie są zamienne. Wewnętrzna notatka, zgłoszenie do przełożonego, powiadomienie właściwego organu i późniejsze rozstrzygnięcie stanowią odrębne zdarzenia. W warsztacie nie tworzymy urzędowych dokumentów, nie klasyfikujemy rzeczywistych urządzeń ani nie dokonujemy zgłoszeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD19 | Wpis wewnętrzny uznano za potwierdzone zawiadomienie organu. | Rozdziel adresata i status. |
+| UD20 | Rolę eksploatującego przypisano osobie bez ustalenia odpowiedzialności. | Zweryfikuj rolę i zakres. |
+| UD21 | Godzinę sporządzenia notatki nazwano godziną zdarzenia. | Zachowaj odrębne daty. |
+| UD22 | Zgłoszenie nazwano zakończonym postępowaniem. | Rozróżnij etapy. |
+| UD23 | Brak identyfikatora zastąpiono dowolnym numerem. | Oznacz brak. |
+| UD24 | Pomoc w realnym zagrożeniu ma czekać na dokument. | Uzyskaj natychmiast właściwą pomoc. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze z czasem, źródłem, odbiorcą i statusem zgłoszenia. Zaznacz różnicę między zapisami wewnętrznymi a informacją przekazaną właściwemu organowi. Nie uznawaj kompletnej karty za dowód wykonania obowiązku i nie testuj sprzętu. Przed zastosowaniem wymagań należy sprawdzić aktualną wersję przepisów i właściwe procedury placówki.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD18. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD24. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -109,6 +124,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 4. Ustawa o dozorze technicznym, art. 22 ust. 2–3a. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf), odczyt 31.12.2026. Przed zastosowaniem sprawdzić aktualny stan prawny i przepisy wykonawcze.
 
 5. Ustawa o dozorze technicznym, art. 18. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję prawa.
+
+6. Ustawa o dozorze technicznym, art. 19 ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależny przegląd prawny i BHP otwarty.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
