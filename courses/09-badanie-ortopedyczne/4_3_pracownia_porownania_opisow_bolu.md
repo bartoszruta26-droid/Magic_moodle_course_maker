@@ -54,9 +54,24 @@ W badaniu 23 osób z zespołem bólowym okolicy krętarza większego [3] porówn
 
 **Rachunek praktyczny:** dwa fikcyjne zbiory pól A={1,2,3,4} i B={3,4,5,6} mają tę samą liczebność, lecz tylko dwa pola wspólne. Ich suma zbiorów zawiera sześć pól; udział wspólnych pól w sumie to 2/6 = 33,3%. Nie jest to wynik kliniczny. Zapisz znaczenie miary i warunki, w których porównanie ma sens.
 
-## 4. Samoocena H5P
+## 4. Pracownia C — wersja elektroniczna a dostępność opisu
 
-[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO12. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+Hassett i współautorzy [4] badali papierową oraz elektroniczną wersję Michigan Body Map. W pierwszej części uczestniczyło 68 osób z bólem przewlekłym; w drugiej 40 osób oceniało dodatkową funkcję opisu nasilenia w strefach. W porównaniu z wypowiedzią ustną rozbieżności były rzadkie w obu formatach. Ocena preferencji nie jest jednak dowodem, że każdy projekt interfejsu cyfrowego zapewni ten sam wynik. Opracujcie w parach fikcyjny protokół odbioru dokumentacji, nie badając siebie nawzajem.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| BO13 | Projektant przypisuje brak kliknięcia do braku dolegliwości. | Rozróżnij niewypełnienie pola od jawnej odpowiedzi. |
+| BO14 | Notatka podaje 68 osób dla drugiej części badania. | Popraw liczebność na 40 i zachowaj kontekst podgrupy. |
+| BO15 | Osoba odmawia użycia ekranowej mapy. | Zachowaj możliwość alternatywnej relacji bez nacisku. |
+| BO16 | Dwa obszary mają identyczne nazwy, ale różne granice na ekranie. | Zachowaj numer wersji schematu i zaznacz nieporównywalność. |
+| BO17 | Zmianę preferencji interfejsu nazwano poprawą zdrowia. | Oddziel użyteczność narzędzia od wyniku zdrowotnego. |
+| BO18 | Uczestnik otrzymuje ekran bez alternatywy tekstowej. | Zaplanuj opis dostępny także bez grafiki. |
+
+**Ćwiczenie kontrolne:** z fikcyjnych 20 rekordów cztery zawierają brak odpowiedzi, a trzy mają nieznaną wersję mapy. Nie dodawaj tych liczebności jako siedmiu odrębnych osób, jeśli nie wiadomo, czy grupy się pokrywają. Jeśli dwa rekordy należą do obu kategorii, łączna liczba rekordów z co najmniej jedną z tych cech wynosi 5. Wynik dotyczy jakości danych, nie zdrowia osób. Zapisz, które pola wymagają wyjaśnienia. 
+
+## 5. Samoocena H5P
+
+[H5P — cztery pola opisu bólu](h5p/04_03_cztery_pola_opisu_bolu.h5p): klikalna mapa, cztery wybierane etapy infografiki, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: karty BO1–BO18. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakresu interpretacji. Nie wykonuje się rzeczywistych badań ani nie wyznacza progów, diagnozy czy leczenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
@@ -65,5 +80,7 @@ Po dwa punkty za poprawne rozdzielenie źródeł, dat, obszaru, statusu i zakres
 1. IASP. [IASP Announces Revised Definition of Pain](https://www.iasp-pain.org/publications/iasp-news/iasp-announces-revised-definition-of-pain/), EN, odczyt 31.12.2026.
 2. Digital Pain Drawings: Assessing Touch-Screen Technology and 3D Body Schemas. [PMID 25756558](https://pubmed.ncbi.nlm.nih.gov/25756558/), EN, abstrakt odczytano 31.12.2026.
 3. Comparing what the clinician draws on a digital pain map to that of persons who have greater trochanteric pain syndrome. [PMID 35119798](https://pubmed.ncbi.nlm.nih.gov/35119798/), EN, abstrakt odczytano 31.12.2026.
+
+4. Hassett AL et al. Initial validation of the electronic form of the Michigan Body Map. [PMID 31857372](https://pubmed.ncbi.nlm.nih.gov/31857372/), EN, abstrakt odczytano 31.12.2026.
 
 Parafrazy, przykłady, diagram i grafiki autorskie; bez reprodukcji map klinicznych. Main i rozdział oryginalny niezmienione. Recenzja kliniczna i test Moodle otwarte.
