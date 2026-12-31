@@ -168,6 +168,21 @@ Wu i wsp. [10] porównali formularz papierowy z interaktywną platformą interne
 
 **Ćwiczenie:** w modelowych dwóch grupach po 20 kart wiek pojawienia się choroby zapisano w 11 i 16. Różnica kompletności wynosi 25 punktów procentowych. Nie określa prawdziwości tych wpisów. Uporządkuj rekord według źródła, daty, treści i stanu weryfikacji. Nie interpretuj indywidualnego ryzyka. H5P pozostaje powiązany.
 
+## Stacja M. Porównanie funkcjonalności narzędzi a zakres walidacji
+
+Welch i wsp. [11] porównali 17 elektronicznych narzędzi przeznaczonych do samodzielnego zapisywania historii rodzinnej. Analiza uwzględniała m.in. organizację informacji, sposób ich prezentacji, zakres danych oraz integrację z procesem opieki. Żadne dwa narzędzia nie miały w tej analizie całkowicie identycznych cech. Dostępność określonej funkcji nie oznacza potwierdzenia jej trafności klinicznej, a brak funkcji eksportu nie dowodzi niewiarygodności każdej zgłoszonej informacji. Użytkownik powinien mieć możliwość odróżnienia danych wpisanych własnoręcznie od danych potwierdzonych w dokumentacji. W ćwiczeniu nie instalujemy aplikacji ani nie przekazujemy rzeczywistych danych rodzinnych.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| FH61 | 17 narzędzi uznano za 17 badanych rodzin. | Rozdziel jednostki. |
+| FH62 | Obecność wykresu nazwano dowodem trafności klinicznej. | Oceń właściwość niezależnie. |
+| FH63 | Automatyczny eksport zastąpił weryfikację danych. | Rozdziel status przekazu i potwierdzenia. |
+| FH64 | Brak pola na informację uznano za brak choroby. | Oznacz ograniczenie systemu. |
+| FH65 | Zmieniono wersję formularza bez metryki. | Zachowaj źródło, datę i wersję. |
+| FH66 | Osobiste dane bliskich mają służyć ćwiczeniu. | Zastosuj dane fikcyjne. |
+
+**Ćwiczenie:** w dwóch modelowych formularzach A ma cztery pola źródłowe, B sześć, wspólne trzy. Rozdziel zakres dokumentacji i jakość danych; większa liczba pól nie oznacza większej dokładności rozpoznania. Przygotuj notę brakujących informacji, bez oceniania indywidualnego ryzyka. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. CDC i MedlinePlus Genetics, odsyłacze w [rozdziale teoretycznym](rozdzial.md). Parafrazy, diagram i scenariusze autorskie.
@@ -189,3 +204,5 @@ Wu i wsp. [10] porównali formularz papierowy z interaktywną platformą interne
 9. Comparing electronic health record portals to obtain patient-entered family health history in primary care. [PMID 23588670](https://pubmed.ncbi.nlm.nih.gov/23588670/). EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny, recenzja kliniczna otwarta.
 
 10. Wu RR, Sultana R, Bylstra Y i wsp. Evaluation of family health history collection methods impact on data and risk assessment outcomes. Prev Med Rep. 2020;18:101072. [PMID 32181122](https://pubmed.ncbi.nlm.nih.gov/32181122/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7066218/), DOI 10.1016/j.pmedr.2020.101072. EN, Singapur; abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
+
+11. Welch BM, Wiley K, Pflieger L i wsp. Review and Comparison of Electronic Patient-Facing Family Health History Tools. J Genet Couns. 2018;27(2):381–391. [PMID 29512060](https://pubmed.ncbi.nlm.nih.gov/29512060/), [pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5861014/), DOI 10.1007/s10897-018-0235-7. EN, abstrakt odczytano 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
