@@ -1,0 +1,9 @@
+flowchart TD
+ A["Wynik serologii"] --> B{"Krwioplucie z dusznością?"}
+ B -->|Tak| C["112 bez oczekiwania na badania"]
+ B -->|Nie| D{"Inne ostre objawy narządowe?"}
+ D -->|Tak| E["Pilna ocena lekarska"]
+ D -->|Nie| F{"Co wymaga wyjaśnienia?"}
+ F -->|ANCA| G["PR3 i MPO oraz obraz kliniczny"]
+ F -->|C3 i C4| H["Trend i ocena nerek"]
+ F -->|aPL| I["Wywiad i trwałość wyniku"]
