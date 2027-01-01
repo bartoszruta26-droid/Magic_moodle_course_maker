@@ -122,9 +122,24 @@ Yazisiz i wsp. [6] retrospektywnie porównali charakterystykę 375 osób z rozpo
 
 **Warsztat:** 58/375 ≈ 15,5%, 40/232 ≈ 17,2%. Zapisz wraz z każdym wynikiem definicję kategorii i kontekst grupy. Nie obliczaj średniej obu proporcji jako wspólnego wyniku klinicznego bez podstaw metodologicznych. Nie wykonuj badań, nie pobieraj materiału i nie ustalaj leczenia.
 
+## 4.6. Stacja I. Zakres wskaźnika aktywności a zakres udokumentowanych objawów
+
+W międzynarodowym rejestrze Big Data Sjögren [8] informacja o objawach poza zakresem ESSDAI była dostępna dla 6331 osób. U 1641 odnotowano co najmniej jedną taką cechę. Wskaźnik aktywności choroby obejmuje określone domeny, natomiast historia kliniczna może zawierać dodatkowe informacje istotne dla opisu funkcjonowania. Brak uwzględnienia danej cechy w konstrukcji wskaźnika nie jest równoznaczny z brakiem objawu lub jego znaczenia. Nie oznacza też, że każdą cechę można przypisać chorobie Sjögrena bez odpowiedniej oceny klinicznej. W pracowni nie stosuje się skali ani kryteriów do osób.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM37 | Liczbę 6331 nazwano ogólną liczbą wszystkich uczestników rejestru. | Sprawdź dostępność określonych danych. |
+| SM38 | 1641 osób opisano jako 1641 niezależnych objawów. | Jednostką jest osoba z co najmniej jedną cechą. |
+| SM39 | Cechę poza zakresem wskaźnika uznano za niewystępującą. | Rozdziel zakres pomiaru i obserwację. |
+| SM40 | Występowanie cechy utożsamiono z udowodnieniem jej przyczyny. | Oddziel opis od związku przyczynowego. |
+| SM41 | Odsetek w rejestrze uogólniono na ludność kraju. | Wskaż populację i mianownik. |
+| SM42 | Opis ucznia ma zastąpić ocenę lekarską. | Zachowaj granice pracowni. |
+
+**Warsztat:** 1641/6331 ≈ 25,9% wśród osób z dostępnymi informacjami. Nie sumuj liczb zgłaszanych cech jako liczby różnych osób, ponieważ jedna osoba może mieć kilka cech. W fikcyjnym zestawie sporządź dwa odrębne pola: „ujęto w źródłowym wskaźniku” oraz „udokumentowano w opisie”. Brak wskazania zaznacz osobno. Nie odtwarzaj skali i nie oceniaj stanu zdrowia uczestników.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM36. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM42. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -141,3 +156,5 @@ Yazisiz i wsp. [6] retrospektywnie porównali charakterystykę 375 osób z rozpo
 6. Yazisiz V, Aslan B, Erbasan F i wsp. Clinical and serological characteristics of seronegative primary Sjögren's syndrome: a comparative study. Clin Rheumatol. 2021;40(1):221–229. [PMID 32504193](https://pubmed.ncbi.nlm.nih.gov/32504193/), DOI 10.1007/s10067-020-05154-9. EN, odczyt 01.01.2027.
 
 7. Seronegative primary Sjögren's syndrome, a distinct subtype of primary Sjögren's syndrome in Chinese patients. [PMID 38627838](https://pubmed.ncbi.nlm.nih.gov/38627838/). EN, odczyt 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania kryteriów, recenzja kliniczna otwarta.
+
+8. Systemic manifestations of primary Sjögren's syndrome out of the ESSDAI classification: prevalence and clinical relevance in a large international, multi-ethnic cohort of patients. [PMID 31464664](https://pubmed.ncbi.nlm.nih.gov/31464664/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Bez odtwarzania skali.
