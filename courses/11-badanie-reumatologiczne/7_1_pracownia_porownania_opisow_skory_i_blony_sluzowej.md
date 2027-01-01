@@ -152,9 +152,24 @@ Ter Borg i Kelder [9] przeanalizowali retrospektywnie 140 osób w kohorcie ambul
 
 **Warsztat:** zestaw dwa abstrakcyjne rejestry: A podaje odsetek kart z cechą X w ustalonym momencie, B oszacowanie wystąpienia X lub Y w okresie dziesięciu lat. Wyjaśnij różnicę w liczniku, czasie i populacji odniesienia. Bez danych źródłowych nie odtwarzaj liczby zdarzeń przez mnożenie estymacji czasowej przez całą kohortę. Nie wykonuj badań i nie ustalaj leczenia.
 
+## 4.8. Stacja K. Podgrupa w kohorcie skierowanej i oś czasu opisu
+
+W retrospektywnym badaniu Akpek i wsp. [10] uwzględniono 163 osoby oceniane w ośrodku specjalistycznym zajmującym się zespołem Sjögrena. U 40 odnotowano co najmniej jedną pozagruczołową manifestację oczną, a u 22 zmiany zakwalifikowane przez autorów jako zagrażające widzeniu. W tej ostatniej podgrupie 12 osób nie miało rozpoznania zespołu Sjögrena w momencie zgłoszenia do ośrodka. Liczby odnoszą się do określonej kohorty, a nie do populacji ogólnej czy wszystkich osób zgłaszających suchość oczu. Praktyczny wniosek dokumentacyjny: zachowuj osobno czas wystąpienia, czas zgłoszenia oraz czas potwierdzenia przez właściwy zespół.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM49 | 12 osób odniesiono do całej grupy, a wynik nazwano odsetkiem podgrupy. | Podać właściwy mianownik. |
+| SM50 | 22 i 40 osób dodano, zakładając rozłączne kategorie. | Sprawdzić relację kategorii. |
+| SM51 | Brak rozpoznania przy zgłoszeniu uznano za brak choroby. | Rozdziel stan rozpoznania i stan kliniczny. |
+| SM52 | Moment dokumentacji utożsamiono z początkiem objawu. | Zachowaj oś czasu. |
+| SM53 | Wynik ośrodka referencyjnego przeniesiono na ogół ludności. | Uwzględnij selekcję. |
+| SM54 | Odczyt publikacji ma zastąpić ocenę okulistyczną. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** zestaw 12/22 ≈ 54,5% i 12/163 ≈ 7,4%. Pierwszy wynik dotyczy podgrupy, drugi udziału wyodrębnionej kategorii względem całej kohorty. Opisz oba w pełnych zdaniach, zachowując moment odniesienia. Nie wykonuj rzeczywistych badań oczu, nie ustalaj rozpoznania lub terapii.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM48. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM54. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -175,3 +190,5 @@ Ter Borg i Kelder [9] przeanalizowali retrospektywnie 140 osób w kohorcie ambul
 8. Systemic manifestations of primary Sjögren's syndrome out of the ESSDAI classification: prevalence and clinical relevance in a large international, multi-ethnic cohort of patients. [PMID 31464664](https://pubmed.ncbi.nlm.nih.gov/31464664/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Bez odtwarzania skali.
 
 9. Ter Borg EJ, Kelder JC. Development of new extra-glandular manifestations or associated auto-immune diseases after establishing the diagnosis of primary Sjögren's syndrome. Rheumatol Int. 2017;37(7):1153–1158. [PMID 28424927](https://pubmed.ncbi.nlm.nih.gov/28424927/), DOI 10.1007/s00296-017-3715-4. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń klinicznych.
+
+10. Akpek EK, Mathews P, Hahn S i wsp. Ocular and systemic morbidity in a longitudinal cohort of Sjögren's syndrome. Ophthalmology. 2015;122(1):56–61. [PMID 25178806](https://pubmed.ncbi.nlm.nih.gov/25178806/), DOI 10.1016/j.ophtha.2014.07.026. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
