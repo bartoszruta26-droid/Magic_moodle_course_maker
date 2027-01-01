@@ -1437,6 +1437,10 @@ Poniższe pozycje stanowią podstawę do dalszej nauki. W razie rozbieżności n
 
 25. How Well Does Subjective Cognitive Decline Correspond to Objectively Measured Cognitive Decline? Assessment of 10–12 Year Change. [PubMed PMID 34308902](https://pubmed.ncbi.nlm.nih.gov/34308902/), EN, abstrakt badania podłużnego, odczyt 28.12.2026; odsyłacz bez reprodukcji.
 
+26. Vaskivuo L, Hokkanen L, Hänninen T i wsp. Self and Informant Memory Reports in FINGER: Associations with Two-Year Cognitive Change. J Alzheimers Dis. 2019;71(3):785–795. [PMID 31424391](https://pubmed.ncbi.nlm.nih.gov/31424391/). EN, odczyt 01.01.2027.
+
+27. Liu Y, Su N, Li W i wsp. Associations between Informant-Reported Cognitive Complaint and Longitudinal Cognitive Decline in Subjective Cognitive Decline: A 7-Year Longitudinal Study. Arch Clin Neuropsychol. 2024;39(4):409–417. [PMID 38180808](https://pubmed.ncbi.nlm.nih.gov/38180808/). EN, odczyt 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania narzędzi.
+
 ### Uwagi dotyczące bibliografii
 
 - Wytyczne NICE i Alzheimer's Association opisują proces diagnostyczny, a nie pojedynczy test rozstrzygający o rozpoznaniu.
@@ -1477,3 +1481,20 @@ Badanie podłużne dotyczące 1170 mężczyzn (PMID 34308902) porównywało samo
 Zaznacz, co pochodzi z relacji osoby, co z dokumentu, czego dotyczy okres obserwacji i jakie pytanie pozostaje dla kompetentnego zespołu. Oceniaj jedynie interpretację fikcyjnych danych i literatury. Nie wykonujemy testów pamięci, nie odtwarzamy zastrzeżonych pozycji testowych i nie zbieramy danych uczestników.
 
 [H5P: cztery pola opisu pamięci](h5p/07_03_cztery_pola_opisu_pamieci.h5p). Klikalne pola, cztery wybierane ekrany i animacja z tekstową alternatywą: relacja → dokument → okres → niewiadoma. Trzy zadania z merytorycznym feedbackiem; renderowanie i import otwarte.
+
+
+## 23.1. Stacja 23C — odrębne źródła relacji i różne cele obserwacji
+
+Vaskivuo i wsp. [26] przeanalizowali podgrupę 303 osób w wieku 60–80 lat z grupy kontrolnej projektu FINGER oraz relacje 261 informatorów. Oceniano związki zgłaszanych trudności pamięciowych z późniejszymi zmianami wyników poznawczych w ciągu dwóch lat. Autorzy odnotowali powiązania samoopisu z późniejszym przebiegiem niektórych wyników; w tym badaniu nie wykazano analogicznego związku dla relacji informatorów. W innym badaniu podłużnym Liu i wsp. [27], dotyczącym odmiennej populacji osób zgłaszających pogorszenie poznawcze, relacja informatora wiązała się z późniejszym rozwojem zaburzeń poznawczych w siedmioletnim okresie. Rozbieżne wyniki badań nie oznaczają, że jedno źródło informacji należy zawsze odrzucać. Należy porównać populację, miarę, warunki i horyzont czasowy; nie przenosić wyniku na indywidualną prognozę.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PA7 | 261 informatorów dodano do 303 uczestników jako niezależne wyniki poznawcze. | Rozdziel jednostki i relacje. |
+| PA8 | Dwuletnią obserwację uznano za równoważną siedmioletniej. | Zachowaj horyzont. |
+| PA9 | Odmienny punkt końcowy nazwano identyczną miarą. | Sprawdź przedmiot pomiaru. |
+| PA10 | Wynik jednej kohorty uznano za powód odrzucenia każdej relacji bliskiego. | Nie uogólniaj. |
+| PA11 | Brak relacji informatora opisano jako brak trudności. | Oznacz niewiadomą. |
+| PA12 | Dane wykorzystano do rozpoznania u kursanta. | Pozostań przy analizie literatury. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki par dokumentów: źródło osobiste, relacja innej osoby, okres i rodzaj wyniku. Nie utożsamiaj relacji z wynikiem pomiaru ani nie rozstrzygaj, która osoba mówi prawdę na podstawie pojedynczej różnicy. Nie przeprowadzaj testów, nie odtwarzaj narzędzi i nie zbieraj danych o zdrowiu.
+
