@@ -98,7 +98,22 @@ NICE NG211, pkt 1.3.1–1.3.3, wskazuje na wspólne ustalanie oraz regularny prz
 
 **Warsztat:** w 12 fikcyjnych kartach dziesięć zawiera opis priorytetu, osiem potwierdzony termin przeglądu, siedem oba pola. Kompletność obu: 7/12 ≈ 58,3%; co najmniej jedno: 11/12 ≈ 91,7%. To wskaźnik dokumentacji, nie skuteczności rehabilitacji. Przygotuj krótkie neutralne przekazanie do fikcyjnego zespołu. Nie wykonuj prób funkcjonalnych, nie modyfikuj leczenia.
 
-[Interaktywne H5P](h5p/58_01_cztery_pola_opisu_funkcjonowania.h5p): animowane cztery pola oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: OF1–OF6. Pakiet content-only, import i renderowanie w Moodle otwarte; cel 2500–3500 słów.
+[Interaktywne H5P](h5p/58_01_cztery_pola_opisu_funkcjonowania.h5p): animowane cztery pola oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: OF1–OF12. Pakiet content-only, import i renderowanie w Moodle otwarte; cel 2500–3500 słów.
+
+## 6.1. Pracownia E — plan rehabilitacji i ciągłość informacji
+
+NICE NG211, pkt 1.4.1–1.4.2 [8], wiąże opracowanie planu rehabilitacji po urazie z oceną potrzeb, wspólnie ustalonymi celami oraz informacją od właściwego zespołu. Plan powinien być zrozumiały i dostosowany do osoby; przewiduje również organizację dalszej opieki, wskazanie odpowiedzialnych osób oraz zasady udostępniania informacji. W pracowni ćwiczymy odczyt już przygotowanego fikcyjnego dokumentu, a nie samodzielne tworzenie planu klinicznego. Zapis celu nie oznacza potwierdzenia, że działanie już zalecono lub wykonano.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| OF7 | Cel funkcjonalny uznano za gotowe zalecenie dotyczące obciążeń. | Zachowaj odrębność celu od dyspozycji klinicznych. |
+| OF8 | W karcie brak osoby odpowiedzialnej za dalszy kontakt. | Oznacz brak i poproś o wyjaśnienie. |
+| OF9 | Dwa dokumenty mają różne daty i zakresy. | Ustal wersję i nie łącz zaleceń domysłem. |
+| OF10 | Niejasny termin kontroli uzupełniono przypuszczeniem. | Zapisz niewiadomą. |
+| OF11 | Plan udostępniono wszystkim bez ustalenia odbiorców. | Zachowaj prywatność i właściwy zakres informacji. |
+| OF12 | Zgłoszenie znacznego pogorszenia ma czekać na potwierdzenie dokumentu. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki, zawierające cel, stan dokumentacji, potwierdzony kontakt i ograniczenie. W 15 modelowych kartach dziesięć wskazuje kontakt, osiem termin przeglądu, sześć oba pola. Oba ma 40%, co najmniej jedno 12/15 = 80%. To miara kompletności informacji, nie skuteczności opieki. Opracuj zrozumiały komunikat o niewiadomej bez obietnicy, że plan jest bezpieczny lub rzeczywiście wdrożony. Nie przeprowadzaj prób funkcjonalnych, nie modyfikuj zaleceń i nie zbieraj danych uczestników.
 
 ## Piśmiennictwo
 
@@ -110,5 +125,7 @@ NICE NG211, pkt 1.3.1–1.3.3, wskazuje na wspólne ustalanie oraz regularny prz
 6. NICE. Low back pain and sciatica in over 16s: assessment and management. NG59 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/NG59/chapter/Recommendations
 
 7. NICE. [NG211, 1.3 Setting rehabilitation goals](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=21), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur.
+
+8. NICE. [NG211, 1.4 Developing a rehabilitation plan and making referrals](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=23), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur.
 
 **Status:** opracowanie praktyczne do niezależnej recenzji i testu importu Moodle.
