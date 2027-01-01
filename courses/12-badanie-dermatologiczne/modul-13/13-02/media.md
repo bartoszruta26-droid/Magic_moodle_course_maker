@@ -36,3 +36,12 @@ Dobór obejmuje materiały, których temat i autor/podmiot można potwierdzić n
 - Materiały JoVE, AAD i Nucleus mogą wymagać konta/subskrypcji albo podlegają ograniczeniom licencyjnym.
 - Nie znaleziono w tym przeglądzie jednoznacznie zweryfikowanego, otwartego materiału NGO z Afryki w języku lokalnym, ani otwartego nagrania społecznościowego dotyczącego biopsji w języku chińskim poza wskazanymi materiałami instytucjonalnymi. Nie zastępujemy ich niezweryfikowanymi linkami.
 - Nagrania procedur oglądaj jako materiały edukacyjne. Nie wykonuj biopsji bez formalnego szkolenia, uprawnień, nadzoru i lokalnej procedury.
+
+
+## Aktualizacja źródeł klinicznych — 1 stycznia 2027
+
+- **AWMF / DDG / DKG, S2k-Leitlinie „Diagnostik und Therapie des Pemphigus vulgaris / foliaceus und des bullösen Pemphigoids”, wersja kwiecień 2026.** Aktualne wskazówki dotyczące odrębnego pobrania H+E i DIF, lokalizacji próbki DIF okołopęcherzowo (do 1 cm od świeżej zmiany) oraz transportu w NaCl/Michel zgodnie z zaleceniami. Próbki DIF nie utrwala się w formalinie. [Pełna wytyczna PDF, s. 23–27](https://register.awmf.org/assets/guidelines/013-071l_S2k_Diagnostik-Therapie-Pemphigus-vulgaris-foliaceaus-bullloeses-Pemphigioids_2026-04.pdf).
+- **JAMA Dermatology, 2 kwietnia 2025.** Przegląd praktyk DIF i ograniczeń przedanalitycznych/interpretacyjnych. [Publikacja](https://jamanetwork.com/journals/jamadermatology/article-abstract/2832060).
+- **ESMO, Cutaneous melanoma: Clinical Practice Guideline, 2024.** Wymagane elementy raportu histopatologicznego, w tym grubość Breslowa, owrzodzenie i marginesy; preferowane diagnostyczne wycięcie całej zmiany, gdy jest możliwe. [Pełny tekst w PMC](https://pmc.ncbi.nlm.nih.gov/articles/pmid/39550033/).
+
+**Zakres weryfikacji:** potwierdzono tytuły, daty i zalecenia widoczne w źródłach. Linki do filmów w sekcjach językowych pozostają odsyłaczami do oryginałów; nie potwierdzono praw do ich kopiowania ani redystrybucji. Materiały H5P zawierają wyłącznie oryginalną treść i autorską grafikę kursową.
