@@ -279,6 +279,21 @@ WCAG 2.2, kryterium 4.1.3 [21], dotyczy informacji o stanie procesu lub wyniku c
 
 **Warsztat:** opracuj modelowe komunikaty „Trwa zapis”, „Zapis potwierdzony” i „Nie udało się potwierdzić zapisu”. Ustal, na podstawie jakiego zdarzenia wolno wybrać każdy z nich. Nie testujemy rzeczywistych formularzy ani nie ingerujemy w konfigurację Moodle, ocen i zaliczeń. Odbiór docelowej dostępności pozostaje otwarty; H5P bez zmian.
 
+## 18. Stacja K — logiczna kolejność fokusu w formularzu
+
+WCAG 2.2, kryterium 2.4.3 [22], dotyczy zachowania sensu i możliwości obsługi podczas sekwencyjnego przechodzenia pomiędzy elementami interaktywnymi. Kolejność fokusu nie musi dokładnie kopiować przestrzennego układu strony, ale ma odpowiadać logicznym relacjom między kontrolkami. W formularzu ewaluacyjnym zadania powinny umożliwiać dotarcie zarówno do opcji odpowiedzi, jak i do dobrowolnego pominięcia, powrotu oraz zakończenia. Nie deklarujemy dostępności na podstawie samego projektu.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF37 | Fokus przeskakuje z pytania pierwszego od razu do przycisku końcowego. | Sprawdź logiczną kolejność i dostęp do odpowiedzi. |
+| QF38 | Wersja mobilna wizualnie zmienia układ kontrolek. | Zweryfikuj zachowanie znaczenia i obsługi. |
+| QF39 | Przycisk pominięcia nie pojawia się w sekwencji. | Zaplanuj dostęp klawiaturą. |
+| QF40 | Przejście do następnego pytania uruchamia zapis bez potwierdzenia. | Rozdziel nawigację od skutku operacji. |
+| QF41 | Dodatkowe okno powoduje utratę kontekstu. | Sprawdź kolejność przy otwieraniu i zamykaniu. |
+| QF42 | Plan testu nazwano potwierdzeniem zgodności. | Zapisz rzeczywisty stan weryfikacji. |
+
+**Warsztat:** rozpisz modelową kolejność fokusu dla dwóch dobrowolnych pytań oraz przycisków nawigacyjnych. Ustal oczekiwany wynik próby klawiaturą i technologią wspomagającą. Nie wprowadzaj prawdziwych odpowiedzi, nie zmieniaj konfiguracji ankiety, ocen ani reguł zaliczenia. Próba techniczna po imporcie pozostaje do wykonania; H5P zachowany.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -312,5 +327,7 @@ WCAG 2.2, kryterium 4.1.3 [21], dotyczy informacji o stanie procesu lub wyniku c
 20. W3C WAI. [Understanding SC 3.3.1](https://www.w3.org/WAI/WCAG22/Understanding/error-identification) oraz [Understanding SC 3.3.3](https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 21. W3C WAI. [Understanding SC 4.1.3: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie deklarujemy zgodności bez testu.
+
+22. W3C WAI. [Understanding SC 2.4.3: Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
 
 Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
