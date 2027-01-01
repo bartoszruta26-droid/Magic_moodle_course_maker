@@ -117,7 +117,22 @@ Poradnik WHO o programach przesiewowych [4,6] odróżnia mierniki procesu, wykry
 
 **Warsztat:** rozrysuj dwie abstrakcyjne osie zdarzeń A i B, z identycznym punktem końcowym w roku 10. W A oznaczenie zdarzenia następuje w roku 4, w B w roku 7. Czas od oznaczenia wynosi sześć i trzy lata, lecz moment końcowy jest ten sam. Wyjaśnij różnicę między wskazanymi wielkościami. Nie są to dane rzeczywistych osób; nie dobieraj badań i nie ustalaj indywidualnych zaleceń.
 
-[Interaktywna pracownia H5P](h5p/24_01_cztery_pola_opisu_profilaktyki.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PR1–PR12. Pakiet content-only, zależności w manifeście; próbny import i test dostępności otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+## 7.3. Pracownia F — ścieżka programu i utrata informacji między etapami
+
+Poradnik WHO [7] ujmuje przesiew jako cały proces obejmujący identyfikację grupy docelowej, informowanie, badanie, przekazanie wyników, dalszą diagnostykę oraz ocenę rezultatów programu. Sam odsetek udziału nie potwierdza, że uczestnicy uzyskali dostęp do dalszej opieki. Ważne jest również umożliwienie świadomego wyboru, przekazanie zrozumiałych informacji i uwzględnienie potencjalnych szkód. Nie należy traktować osoby odmawiającej udziału jako błędu programu bez rozpoznania jej sytuacji. W warsztacie analizujemy wyłącznie fikcyjne etapy administracyjne, bez kwalifikowania do określonych badań.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PR13 | Wysyłkę zaproszeń nazwano udziałem. | Rozdziel etapy. |
+| PR14 | Wynik bez potwierdzenia przekazania uznano za przekazany. | Zachowaj status. |
+| PR15 | Skierowanie na dalszą ocenę opisano jako rozstrzygnięte rozpoznanie. | Rozróżnij etapy i cel. |
+| PR16 | Dobrowolną odmowę uznano za nieprawidłowy wynik badania. | Szanuj odrębne statusy. |
+| PR17 | Udział w programie nazwano redukcją zachorowań. | Sprawdź właściwe mierniki efektu. |
+| PR18 | Z powodu przesiewu odroczono pomoc w nagłym zagrożeniu. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** w neutralnym projekcie zaproszenie wysłano 100 osobom, 75 potwierdziło odbiór, 60 uczestniczyło, a 54 ma udokumentowaną informację końcową. Udział to 60/100 = 60%; kompletność informacji wśród uczestników to 54/60 = 90%. Wskaż, na którym etapie brakuje potwierdzenia, nie nazywając braku wynikiem ujemnym. Dane są fikcyjne, nie mierzą efektu zdrowotnego.
+
+[Interaktywna pracownia H5P](h5p/24_01_cztery_pola_opisu_profilaktyki.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PR1–PR18. Pakiet content-only, zależności w manifeście; próbny import i test dostępności otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Bibliografia (Vancouver)
 
@@ -129,5 +144,7 @@ Poradnik WHO o programach przesiewowych [4,6] odróżnia mierniki procesu, wykry
 5. WHO. [Health literacy](https://www.who.int/news-room/fact-sheets/detail/health-literacy). EN, 22.12.2025; odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
 
 6. WHO Regional Office for Europe. [Krótki poradnik na temat badań przesiewowych w kierunku nowotworów złośliwych](https://www.who.int/poland/pl/publications/i/item/9789289057561), PL; [przewodnik ogólny, s. 56](https://iris.who.int/bitstream/handle/10665/330829/9789289054782-eng.pdf#page=56), EN. Odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiałów i bez rekomendacji badań.
+
+7. WHO Regional Office for Europe. [Screening programmes: a short guide, s. 8 i 37](https://iris.who.int/bitstream/handle/10665/330829/9789289054782eng.pdf?sequence=1#page=18), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania diagramu i rekomendacji badań.
 
 Źródła sprawdzono 24.12.2026. Status: opracowanie do niezależnej recenzji merytorycznej oraz importu Moodle; żadnych realnych badań lub działań profilaktycznych nie wykonano.
