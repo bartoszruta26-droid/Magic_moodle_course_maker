@@ -203,6 +203,21 @@ TRIPOD+AI [12] zawiera uzgodnione zalecenia dotyczące przejrzystego opisywania 
 
 **Warsztat:** dwa fikcyjne streszczenia modelu identyfikują abstrakcyjne kategorie bez danych klinicznych. A podaje wyłącznie wskaźnik poprawności; B opisuje także niezależność zbioru i ograniczenia. Sporządź metrykę przedmiotu, populacji, sposobu oceny i niewiadomej. Nie uszeregowuj skuteczności modeli na podstawie samej kompletności tekstu. W 12 kartach osiem zawiera cel, siedem opis zbioru oceny, pięć oba pola; kompletność obu wynosi około 41,7%. To audyt raportu, a nie trafność modelu. Nie pobieraj próbek ani nie przetwarzaj rzeczywistych danych zdrowotnych.
 
+## 12. Stacja L. Jakość opracowania, ryzyko błędu oceny i zastosowanie
+
+PROBAST+AI [13] rozdziela metodologiczną ocenę procesu budowy modelu od oceny ryzyka błędu w oszacowaniu jego działania. Przydatność odnosi się do pytania i kontekstu, dla których rozważany jest model. Dobrze udokumentowane badanie może pozostawać obciążone błędem systematycznym; model oceniony w jednym otoczeniu może również nie odpowiadać innemu celowi. Wytyczna służy krytycznej ocenie badań i nie jest zezwoleniem na zastosowanie kliniczne. Nie odtwarzamy jej kwestionariusza, nie nadajemy punktacji ryzyka i nie budujemy narzędzia medycznego.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| MH25 | Poprawną strukturę artykułu uznano za dowód braku błędu. | Rozdziel raportowanie i metodę. |
+| MH26 | Zestaw opracowania nazwano niezależną oceną. | Sprawdź etap i źródło danych. |
+| MH27 | Dobry wynik w jednej populacji uznano za potwierdzenie każdego zastosowania. | Oceń kontekst i cel. |
+| MH28 | Brak opisu brakujących danych uznano za brak takich danych. | Zachowaj status nieustalony. |
+| MH29 | Wniosek metodologiczny potraktowano jako dopuszczenie kliniczne. | Rozdziel status badawczy i wdrożeniowy. |
+| MH30 | Model szkoleniowy ma ocenić rzeczywistą osobę. | Nie wykonuj takiej oceny. |
+
+**Warsztat:** przygotuj dwa fikcyjne streszczenia modeli rozróżniania kształtów. W obu podano 90% poprawności, ale w pierwszym ocenę wykonano na kartach używanych do opracowania, w drugim na odrębnych kartach. Wskaż, dlaczego identyczna liczba nie stanowi dowodu jednakowej wiarygodności. Nie używaj danych biologicznych i nie ustalaj decyzji klinicznych.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -224,5 +239,7 @@ TRIPOD+AI [12] zawiera uzgodnione zalecenia dotyczące przejrzystego opisywania 
 11. Cai X, Sun Y, Luo D i wsp. A targeted proteomics assay for the preoperative diagnosis of thyroid nodules. Cell Rep Med. 2026;7(3):102664. [PMID 41812663](https://pubmed.ncbi.nlm.nih.gov/41812663/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC13006405/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiału graficznego, modelu lub protokołu.
 
 12. Collins GS i wsp. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. [Publikacja](https://www.bmj.com/content/385/bmj-2023-078378), DOI 10.1136/bmj-2023-078378. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania listy kontrolnej.
+
+13. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. BMJ. 2025;388:e082505. [Publikacja](https://www.bmj.com/content/388/bmj-2024-082505), DOI 10.1136/bmj-2024-082505. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania narzędzia.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
