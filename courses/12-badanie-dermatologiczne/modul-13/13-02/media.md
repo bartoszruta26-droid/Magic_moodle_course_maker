@@ -12,7 +12,7 @@ Dobór obejmuje materiały, których temat i autor/podmiot można potwierdzić n
 5. **Siascope — materiały o wideodermatoskopii i różnicowaniu zmian barwnikowych.** [Wideo](https://www.siascope.ru/video/videodermatoscopy/). Tematy i prelegenci są opisani na stronie; to materiał pomocniczy do obrazowania, nie substytut szkolenia z biopsji.
 
 ## Angielski
-6. **Dermatology Online by Prof Asher — „Direct immunofluorescence, made easy!”** Demonstracja zasad DIF. [YouTube](https://www.youtube.com/watch?v=yMVQG2DyO88). Zweryfikowano tytuł, kanał, datę publikacji i opis; treść służy powtórce, a nie ustalaniu lokalnego protokołu transportu.
+6. **Dr Maddineni Srinivas Dermatologist — „Direct immunofluorescence findings in Autoimmune Bullous Diseases”.** Omówienie wzorców DIF w pemphigus, pemphigoid, liniowej dermatozie IgA i dermatitis herpetiformis. [YouTube](https://www.youtube.com/watch?v=BZ3W_tOkATU). Zweryfikowano tytuł, autora, datę publikacji 27.10.2021 i opis; materiał powtórkowy, nie zastępuje lokalnej procedury pobrania ani transportu.
 7. **St John’s DermAcademy — Consent for Punch Biopsy / Shave Biopsy / Excisional Biopsy.** Materiały dla klinicystów z zastrzeżeniem konieczności szkolenia i stosowania lokalnych wytycznych. [Galeria filmów](https://www.stjohnsdermacademy.com/healthcare-professionals-videos).
 8. **American Academy of Dermatology — Practical Pearls to Maximize Direct Immunofluorescence Yield.** [Nagranie](https://licensedcontent.aad.org/video/practical-pearls-to-maximize-direct-immunofluorescence-yield-in-pemphigus-and-pemphigoid-disorders/1fef6878-e61d-463e-8b34-d7a8962c0a2c). Dostęp przez platformę AAD; opis obejmuje dobór próbki i interpretację DIF.
 
