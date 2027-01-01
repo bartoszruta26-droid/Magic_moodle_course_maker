@@ -162,6 +162,21 @@ W [Fides et ratio, nr 33](https://www.vatican.va/content/john-paul-ii/pl/encycli
 
 **Warsztat:** przygotuj trzy odrębne pytania o fikcyjną decyzję organizacyjną: o fakt, zasadę działania i sens celu. Wskaż, jakiego rodzaju źródło może pomóc w każdym z nich i czego jeszcze nie wiadomo. Nie wysyłaj wiadomości, nie oceniaj przekonań, nie zmieniaj reguł kursu. H5P bez zmian. Źródło PL, odczyt 01.01.2027.
 
+## Pracownia końcowa X. Jedność prawdy i sprawdzanie pozornej sprzeczności
+
+W [Fides et ratio, nr 34](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II przedstawia teologiczną perspektywę jedności prawdy poznawanej przez rozum i objawionej w Chrystusie. Wskazuje przy tym zasadę niesprzeczności. Nie oznacza to utożsamiania metod filozofii, nauk przyrodniczych i teologii. Rozpatrując pozorny konflikt argumentów, trzeba najpierw ustalić znaczenie pojęć, przedmiot twierdzenia, warunki oraz rodzaj uzasadnienia. Uczestnik może wykonać analizę logiczną niezależnie od osobistych przekonań.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z55 | Dwa zdania używają słowa „natura” w odmiennych znaczeniach. | Ustal definicje. |
+| Z56 | Twierdzenia o różnych okresach uznano za sprzeczne. | Porównaj zakres czasowy. |
+| Z57 | Hipotezę naukową i ocenę moralną potraktowano jako dwa wyniki tego samego pomiaru. | Rozpoznaj rodzaj uzasadnienia. |
+| Z58 | Brak wyjaśnienia nazwano formalnym dowodem fałszu. | Oznacz granicę dowodu. |
+| Z59 | Jedność prawdy ma uzasadnić pomijanie niekorzystnych danych. | Zachowaj rzetelność. |
+| Z60 | Ocena argumentu wymaga osobistego wyznania wiary. | Zapewnij równoważne zadanie fikcyjne. |
+
+**Warsztat:** przygotuj pary modelowych twierdzeń o terminie i celu fikcyjnego wydarzenia. Najpierw porównaj zakres i znaczenie słów, następnie wskaż, które zdania rzeczywiście sobie przeczą. Wyjaśnij różnicę między wykazaniem spójności a udowodnieniem prawdziwości przesłanek. Nie wysyłaj wiadomości, nie oceniaj przekonań i nie zmieniaj reguł kursu. H5P zachowany. Źródło PL, odczyt 01.01.2027.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
