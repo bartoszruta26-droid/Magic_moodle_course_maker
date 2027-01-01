@@ -186,6 +186,21 @@ KKK 1510–1513 [12] omawia świadectwo Listu św. Jakuba, rozumienie namaszczen
 
 **Warsztat:** przygotuj trzy modelowe objaśnienia: o źródle biblijnym, znaczeniu posługi w nauczaniu katolickim i granicy prognozowania zdrowia. Każde ma pozostawić osobie swobodę wyboru rozmowy. Nie organizuj obrzędów, nie oceniaj choroby i nie zmieniaj leczenia.
 
+## 15. Pracownia L — miłosierny Samarytanin: współczucie prowadzące do pomocy
+
+Jan Paweł II w liście apostolskim *Salvifici doloris*, szczególnie nr 28–29 [13], rozwija znaczenie przypowieści o miłosiernym Samarytaninie dla chrześcijańskiej odpowiedzi na cierpienie. Współczucie nie ogranicza się do deklaracji, lecz kieruje ku konkretnej, odpowiedzialnej pomocy. W praktyce katechetycznej nie oznacza to, że trzeba przypisać cierpieniu konkretnej osoby ukryty sens albo oczekiwać od niej określonej postawy. Osoba może przyjąć wsparcie materialne lub organizacyjne bez zgody na rozmowę religijną. Nie należy przeciwstawiać duchowego towarzyszenia profesjonalnej opiece medycznej. Prowadzący nie obiecuje ustąpienia choroby ani nie uzależnia pomocy od deklaracji wiary.
+
+| Karta | Modelowy komunikat | Odpowiedź wzorcowa |
+|---|---|---|
+| NW61 | Zaproponowano pomoc tylko pod warunkiem udziału w modlitwie. | Oddziel pomoc od wymuszania praktyki religijnej. |
+| NW62 | Cierpiącej osobie narzucono wyjaśnienie sensu jej choroby. | Wysłuchaj bez narzucania interpretacji. |
+| NW63 | Chęć pomocy uznano za kompetencję do leczenia. | Zachowaj granice roli. |
+| NW64 | Zapowiedziano poprawę zdrowotną jako pewny skutek posługi. | Nie składaj obietnicy medycznej. |
+| NW65 | Opowieść o pomocy ma zostać upubliczniona bez zgody. | Szanuj prywatność. |
+| NW66 | W rzeczywistym zagrożeniu oczekuje się na zakończenie rozmowy. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** opracuj modelowy dialog, w którym fikcyjna osoba prosi o zwykłe wsparcie, a następnie samodzielnie wybiera, czy chce rozmowy duchowej. Zapisz cztery pola: potrzeba, dobrowolność, właściwa rola i granica odpowiedzialności. Nie nawiązuj rzeczywistych kontaktów, nie organizuj obrzędów i nie ingeruj w leczenie.
+
 ## Źródła
 
 1. KKK. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN, odczyt 30.12.2026.
@@ -211,3 +226,5 @@ Parafrazy, karty, diagram i scenariusz autorskie; recenzja teologiczna i pastora
 11. CIC. [Kan. 1001, 1003 i 1006](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kanonistyczna i pastoralna otwarta.
 
 12. KKK. [Namaszczenie chorych w ekonomii zbawienia, nr 1510–1513](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.index.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja teologiczna i pastoralna pozostaje otwarta.
+
+13. Jan Paweł II. *Salvifici doloris*, 11.02.1984, nr 28–29. [Tekst oficjalny](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Recenzja teologiczna i pastoralna pozostaje otwarta.
