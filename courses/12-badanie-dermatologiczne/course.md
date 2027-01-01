@@ -346,6 +346,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 14.1.2. Udział dziecka
 - 14.1.3. Wysypka z gorączką
 
+[Teoria](modul-14/14-01/rozdzial.md)
+
 ### 14.2. Ciąża
 
 - 14.2.1. Zmiany fizjologiczne
