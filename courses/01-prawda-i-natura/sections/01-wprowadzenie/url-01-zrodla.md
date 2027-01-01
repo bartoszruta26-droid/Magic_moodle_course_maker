@@ -131,3 +131,18 @@ W [Dei verbum 12](https://www.vatican.va/archive/hist_councils/ii_vatican_counci
 | Dyskusję wykorzystano do wymuszania osobistych deklaracji. | Zapewnij dobrowolność i fikcyjne przypadki. |
 
 **Warsztat:** przygotuj trzy modelowe podpisy: dokument źródłowy, parafraza i pytanie interpretacyjne. Partner ma ustalić, czy w każdym zachowano autora, rodzaj i zakres twierdzenia. Oceniaj argumentację, nie wiarę osoby. Źródła EN, odczyt 01.01.2027; parafraza autorska. Nie zmieniamy konfiguracji Moodle ani zasad oceniania.
+
+## 11. Pracownia porównawcza: dostępność źródła i odpowiedzialność za przekład
+
+[Dei verbum 22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) wskazuje w katolickiej perspektywie na znaczenie udostępniania Pisma Świętego wiernym i odpowiednich przekładów, przypominając zarazem o historycznej roli Septuaginty, Wulgaty i przekładów wschodnich. Dostępność tekstu i jego wierność stanowią odrębne cechy. Przy pracy z dokumentami należy rozpoznać, czy odsyłacz prowadzi do oryginału, przekładu autoryzowanego, komentarza czy materiału pomocniczego. Sam fakt, że przekład jest łatwy do znalezienia, nie stanowi gwarancji jego poprawności lub oficjalnego statusu.
+
+| Fikcyjna sytuacja | Rozwiązanie do dyskusji |
+|---|---|
+| Tłumaczenie własne opisano jako tekst oficjalny. | Oznacz autorstwo i status. |
+| Dwa przekłady uznano za dwa niezależne źródła. | Zidentyfikuj wspólną podstawę. |
+| Łatwą dostępność mylono z zezwoleniem na reprodukcję. | Sprawdź prawa do wykorzystania. |
+| Brak przekładu nazwano brakiem oryginału. | Rozdziel dostęp i istnienie źródła. |
+| W interfejsie nie podano języka materiału. | Dodaj oznaczenie i źródło. |
+| Rozbieżność przekładów rozstrzygnięto bez kontekstu. | Wskaż niewiadomą i kompetentne objaśnienia. |
+
+**Warsztat:** opracuj kartę odsyłacza do fikcyjnego tekstu w dwóch językach. Rozdziel rodzaj źródła, autorstwo, język i status praw, a następnie przygotuj neutralne objaśnienie najważniejszej różnicy między wersjami. Nie żądaj deklaracji wiary. Źródło EN, odczyt 01.01.2027; parafraza autorska. Konfiguracja Moodle i ocenianie pozostają bez zmian.
