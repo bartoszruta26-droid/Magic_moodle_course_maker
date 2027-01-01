@@ -68,9 +68,24 @@ Artykuły 12 i 16 Konwencji o prawach dziecka [4] łączą w praktyce potrzebę 
 
 **Warsztat:** przygotuj trzy warianty ćwiczenia: pracę z wymyślonym imieniem, neutralną kartą oznaczoną literą i zadanie słuchowe. Wszystkie mają ten sam cel formacyjny. Partner ocenia, czy można odmówić osobistej wypowiedzi, zachowując możliwość uczestnictwa. Nie przetwarzaj danych dzieci i nie oceniaj ich religijności.
 
+## 5.2. Warsztat D. Znaczenie duchowe imienia a poszanowanie osoby
+
+KKK 2157–2159 [5] łączy chrześcijańskie życie modlitewne z odniesieniem do Boga, szacunek dla imienia z godnością człowieka i eschatologiczną nadzieją pełnego objawienia jego niepowtarzalności. W katolickiej katechezie można przybliżyć te treści bez wartościowania dzieci według brzmienia ich imion lub obyczajów rodzinnych. Pojęcie imienia w języku biblijnym i religijnym nie jest równoznaczne z urzędowym identyfikatorem. Z przypowieści lub symbolu nie wolno wyprowadzać uprawnień cywilnych, sakramentalnych ani hierarchicznych. Nie ustalamy statusu konkretnej osoby.
+
+| Karta | Modelowa sytuacja | Kierunek odpowiedzi |
+|---|---|---|
+| IM13 | Przeczytany fragment o modlitwie nazwano wymogiem danych urzędowych. | Rozdziel porządki. |
+| IM14 | Duchowy sens imienia utożsamiono z etymologią. | Wskaż odmienne znaczenia. |
+| IM15 | Nadzieję eschatologiczną przedstawiono jako ocenę doczesnego statusu. | Uwzględnij kontekst teologiczny. |
+| IM16 | Dziecko ma wykazać swoją wartość przez znajomość patrona. | Nie warunkuj godności wiedzą. |
+| IM17 | Prywatne doświadczenie uznano za przedmiot klasowego egzaminu. | Zapewnij równoważne zadanie. |
+| IM18 | Interpretacja symbolu ma zmienić rzeczywiste dokumenty. | Pozostaw sprawę właściwym osobom. |
+
+**Warsztat:** przygotuj trzy opisy fikcyjnego imienia: językowy, społeczny i teologiczny. Wskaż, które są danymi z wymyślonej karty, a które interpretacją nauczania Kościoła. Prowadzący ocenia wyjaśnienie i szacunek, nie osobiste deklaracje wiary. Nie zbieraj danych dzieci i nie przeprowadzaj obrzędów.
+
 ## 6. Samoocena i ćwiczenie H5P
 
-[Interaktywne H5P: cztery pola opisu imienia](h5p/29_05_cztery_pola_opisu_imienia.h5p) zawiera sekwencję animowaną i trzy pytania decyzyjne z odpowiedziami wyjaśniającymi. Alternatywa tekstowa: tabela porządków i karty IM1–IM12. Wersja content-only, zależności w manifeście; import i dostępność na urządzeniach mobilnych do sprawdzenia.
+[Interaktywne H5P: cztery pola opisu imienia](h5p/29_05_cztery_pola_opisu_imienia.h5p) zawiera sekwencję animowaną i trzy pytania decyzyjne z odpowiedziami wyjaśniającymi. Alternatywa tekstowa: tabela porządków i karty IM1–IM18. Wersja content-only, zależności w manifeście; import i dostępność na urządzeniach mobilnych do sprawdzenia.
 
 Po zakończeniu uczestnik powinien umieć podać neutralne pytanie o wymowę, odróżnić wymiar cywilny od religijnego i udzielić odpowiedzi, która chroni godność dziecka. Kryterium zaliczenia: cztery poprawne rozróżnienia i sześć neutralnych komunikatów. Nie ocenia się stopnia religijności, rodzinnej historii ani autentyczności przeżyć dziecka.
 
@@ -81,5 +96,7 @@ Po zakończeniu uczestnik powinien umieć podać neutralne pytanie o wymowę, od
 3. Codex Iuris Canonici. [Liber IV, can. 855](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html). LA; [wersja rosyjska](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_ru.html). Odczyt 31.12.2026.
 
 4. United Nations. [Convention on the Rights of the Child, art. 12 i 16](https://www.ohchr.org/sites/default/files/crc.pdf#page=4), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja pedagogiczna i prawna otwarta.
+
+5. Katechizm Kościoła Katolickiego. [III. The Christian Name, 2157–2159](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_2/iii_the_christian_name.html). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
 
 Parafrazy, grafika, animacja szablonowa oraz pytania autorskie; teksty źródłowe jako odsyłacze. Docelowo 2500–3500 słów, co najmniej połowa materiału praktycznego. Niezależna recenzja i pilotaż Moodle otwarte.
