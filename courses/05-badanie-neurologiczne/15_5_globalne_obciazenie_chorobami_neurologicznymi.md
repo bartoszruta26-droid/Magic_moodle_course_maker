@@ -1232,6 +1232,21 @@ W drugim zadaniu dodaj zaokrąglone oszacowania 275 + 168 = 443 mln lat. Wyjaśn
 
 [H5P — cztery pola obciążenia](h5p/15_05_cztery_pola_obciazenia.h5p): klikalna numerowana infografika, cztery wybierane etapy, GIF 3,2 s bez zapętlenia, trzy zadania z merytoryczną informacją zwrotną. Wspólny autorski schemat graficzny, opisy tematyczne i alternatywa w tabeli GB1–GB6; pakiet content-only, renderowanie i import otwarte. Źródło EN, odczyt 29.12.2026, odsyłacz do tabeli bez reprodukcji dokumentu.
 
+### 30.1. Warsztat: YLD i źródłowa definicja estymaty
+
+W metadanych wskaźnika 160 WHO Global Health Observatory [21] opisuje YLD w ujęciu opartym na rozpowszechnieniu stanu zdrowia. W tej metodzie oszacowanie związane z danym stanem to iloczyn jego rozpowszechnienia i przypisanej wagi utraty zdrowia. Nie jest to liczba osób ani liczba kalendarzowych lat od rozpoznania. Wartości wag służą szacowaniu obciążeń w populacji i nie określają godności człowieka, jego wartości społecznej czy indywidualnych potrzeb. W porównaniu różnych źródeł należy sprawdzać model obliczeniowy, rok, jednostkę, zakres rozpoznawanych stanów i sposób raportowania.
+
+| Karta | Modelowy materiał | Klucz |
+|---|---|---|
+| GB7 | Wagę utraty zdrowia nazwano oceną wartości człowieka. | Odróżnić miarę populacyjną od godności osoby. |
+| GB8 | Rozpowszechnienie zastąpiono liczbą nowych zdarzeń. | Zachować definicję metody. |
+| GB9 | Iloczyn oszacowań nazwano liczbą osób. | Odczytać jednostkę. |
+| GB10 | Porównano dwa wyniki bez ustalenia okresu. | Sprawdzić metryki. |
+| GB11 | Nieznaną wagę wprowadzono jako zero. | Oznaczyć brak danych. |
+| GB12 | Wynik populacji wykorzystano do ustalenia prawa jednostki do opieki. | Nie dokonywać takiej oceny. |
+
+**Warsztat:** rozważ fikcyjny, niekliniczny model 400 osób z neutralną cechą X w danym okresie i abstrakcyjną wagą 0,25. Iloczyn 400 × 0,25 = 100 jednostek modelu; przy wadze 0,5 wyniósłby 200. Wyjaśnij, dlaczego zmiana wagi wpływa na estymatę niezależnie od liczby osób. Nie przypisujemy tych wag rzeczywistym chorobom ani ludziom. Przy danych WHO uwzględnij opis metod i nie sumuj nakładających się stanów bez sprawdzenia zasad estymacji.
+
 ## 31. Bibliografia
 
 1. GBD 2021 Nervous System Disorders Collaborators. Global, regional, and national burden of disorders affecting the nervous system, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet Neurol*. 2024;23(4):344–381. DOI: [10.1016/S1474-4422(24)00038-3](https://doi.org/10.1016/S1474-4422(24)00038-3). Pełny tekst: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC10949203/).
@@ -1254,6 +1269,8 @@ W drugim zadaniu dodaj zaokrąglone oszacowania 275 + 168 = 443 mln lat. Wyjaśn
 18. World Health Organization. Defeating meningitis by 2030: a global road map. [WHO](https://www.who.int/initiatives/defeating-meningitis-by-2030).
 19. Gill Livingston, Jonathan Huntley, Kathy Y Liu, Sergi G Costafreda, Geir Selbæk, Suvarna Alladi, David Ames, Sube Banerjee, Alistair Burns, Carol Brayne, Nick C Fox, Cleusa P Ferri, Laura N Gitlin, Robert Howard, Helen C Kales, Mika Kivimäki, Eric B Larson, Noeline Nakasujja, Kenneth Rockwood, Quincy Samus, Kokoro Shirai, Archana Singh-Manoux, Lon S Schneider, Sebastian Walsh, Yao Yao, Andrew Sommerlad, Naaheed Mukadam. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404(10452):572–628. DOI: [10.1016/S0140-6736(24)01296-0](https://doi.org/10.1016/S0140-6736(24)01296-0).
 20. Institute for Health Metrics and Evaluation. Global Burden of Disease Results Tool. [GBD Results](https://vizhub.healthdata.org/gbd-results/).
+
+21. WHO. [Years of healthy life lost due to disability (YLD), metadane wskaźnika 160](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/160). EN, odczyt 01.01.2027, odsyłacz do metody źródłowej; scenariusze syntetyczne.
 
 ### Materiały uzupełniające
 
