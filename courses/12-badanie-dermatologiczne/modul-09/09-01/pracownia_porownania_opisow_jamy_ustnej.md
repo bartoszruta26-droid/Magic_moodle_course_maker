@@ -104,9 +104,24 @@ Keshwar i wsp. [5] przeanalizowali retrospektywnie 338 formularzy kierowanych do
 
 **Warsztat:** 243/338 ≈ 71,9% i 20/338 ≈ 5,9% opisują dwa różne statusy zgodności formularzy w badaniu. Nie są odsetkami rozpoznań w populacji ogólnej. Przygotuj fikcyjną metrykę wersji, chronologii, rodzaju zgodności i ograniczenia. Nie wykonuj oględzin, zdjęć uczestników, pobierania materiału ani dobierania leczenia.
 
+## Stanowisko H. Zgodność kategorii szerokich i szczegółowych
+
+W retrospektywnym badaniu [6] z Pakistanu analizowano 910 przypadków z dostępem do zapisów klinicznych i raportów histopatologicznych. Autorzy ocenili rozbieżności dla różnych sposobów grupowania rozpoznań, uzyskując odmienne wartości zależnie od analizowanej kategorii. Zgodność na ogólniejszym poziomie klasyfikacji nie oznacza identyczności szczegółowych opisów. Jeżeli dwa wyniki powstały według odmiennej definicji, ich procentów nie należy porównywać bez ustalenia mianownika i przedmiotu oceny. Próba dogodnościowa nie stanowi losowej reprezentacji wszystkich osób ze zmianami jamy ustnej. Nie odtwarzamy klinicznych kategorii i nie kwalifikujemy do pobierania materiału.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU31 | Zgodność ogólnej kategorii uznano za identyczność opisu szczegółowego. | Zachowaj poziom porównania. |
+| JU32 | 910 przypadków nazwano 910 losowo wybranymi mieszkańcami. | Sprawdź sposób doboru. |
+| JU33 | Odsetki rozbieżności różnych kategorii zsumowano. | Ustal ich mianowniki i zależności. |
+| JU34 | Zgodność liczbową potraktowano jako wyjaśnienie przyczyn rozbieżności. | Rozdziel miarę i przyczynę. |
+| JU35 | Brak odnotowanej kategorii uznano za potwierdzenie prawidłowości. | Zapisz niewiadomą. |
+| JU36 | Opis źródła ma posłużyć diagnozowaniu kursanta. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** dwa zespoły opisują 20 fikcyjnych figur, stosując szeroką kategorię kształtu i bardziej szczegółowy opis. Zgodność kształtu występuje w 18 parach (90%), pełnego opisu w 12 (60%). To nie są wyniki badań klinicznych. Wskaż przedmiot każdej oceny i nie przypisuj rozbieżności automatycznie błędowi jednostki. Nie fotografuj ludzi ani nie ustalaj leczenia.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU30. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU36. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -119,5 +134,7 @@ Keshwar i wsp. [5] przeanalizowali retrospektywnie 338 formularzy kierowanych do
 4. Mendez M, Haas AN, Rados PV, Sant'ana Filho M, Carrard VC. Agreement between clinical and histopathologic diagnoses and completeness of oral biopsy forms. Braz Oral Res. 2016;30:e94. [PMID 27556681](https://pubmed.ncbi.nlm.nih.gov/27556681/), DOI 10.1590/1807-3107BOR-2016.vol30.0094. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 5. Keshwar S, Jain N, Raut T i wsp. A Retrospective Analysis of Concordance Between Clinical and Histopathologic Diagnoses and Completeness of Oral Biopsy Forms at a Tertiary Dental Hospital in Eastern Nepal. Int J Dent. 2024;2024:2528353. [PMID 39391532](https://pubmed.ncbi.nlm.nih.gov/39391532/), DOI 10.1155/2024/2528353. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularzy.
+
+6. Analysis of Discrepancy Index between Clinical and Histopathological Diagnosis of Oral Lesions. [PMID 37774073](https://pubmed.ncbi.nlm.nih.gov/37774073/), DOI 10.31557/APJCP.2023.24.9.3207. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
