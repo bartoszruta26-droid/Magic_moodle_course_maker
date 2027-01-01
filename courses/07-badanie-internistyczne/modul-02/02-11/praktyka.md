@@ -108,6 +108,23 @@ NICE NG222, pkt 1.1.1–1.1.2, podkreśla potrzebę przeciwdziałania stygmatyza
 
 Źródło: NICE, [NG222, 1.1.1–1.1.2](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=8), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
+## Stanowisko I. Dostęp, korzystanie ze świadczeń i ciągłość informacji
+
+NICE NG222, pkt 1.16.1, opisuje organizację opieki nad osobami dorosłymi z depresją z uwzględnieniem dostępności świadczeń, współdziałania różnych szczebli opieki oraz zbierania danych o korzystaniu z pomocy i jej wynikach. Jest to kontekst organizacyjny brytyjskiego systemu, a nie gotowa procedura krajowa. W dokumentacji internistycznej warto rozpoznać, czy przekazano informację o możliwości kontaktu, uzgodniono termin, faktycznie zrealizowano kontakt i potwierdzono dalszy przebieg. Żaden z tych etapów nie stanowi automatycznie rozpoznania lub oceny skuteczności leczenia. W pracowni nie dokonujemy oceny psychiatrycznej ani nie organizujemy rzeczywistych świadczeń.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP37 | Wskazanie możliwości konsultacji opisano jako jej realizację. | Rozdziel etapy. |
+| ZP38 | Brak terminu nazwano odmową osoby. | Zapisz nieustaloną przyczynę. |
+| ZP39 | Wysłanie informacji utożsamiono z potwierdzeniem odbioru. | Sprawdź status. |
+| ZP40 | Zgłoszenie do jednej placówki uznano za zapewnienie ciągłości. | Wskaż odpowiedzialność i dalsze ustalenia. |
+| ZP41 | Odnotowany kontakt nazwano poprawą zdrowia. | Rozdziel korzystanie ze świadczenia i wynik. |
+| ZP42 | Rzeczywiste nagłe zagrożenie ma czekać na uzupełnienie rejestru. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** w fikcyjnej grupie 20 kart 16 zawiera informację o sposobie kontaktu, 12 potwierdzenie odbycia spotkania, a 10 oba pola. Oba zawiera 50% kart, co najmniej jedno 90%. Wskaż znaczenie braków, nie przypisuj ludziom intencji. Nie wykonuj wywiadu, testów przesiewowych ani indywidualnej oceny.
+
+Źródło: NICE, [NG222, 1.16.1](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=77), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP36. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP42. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
