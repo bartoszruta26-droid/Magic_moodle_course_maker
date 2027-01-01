@@ -180,6 +180,21 @@ W *Fratelli tutti* 240 [10] Franciszek objaśnia trudny tekst Mt 10,34–36 w je
 
 **Warsztat:** opracuj dwie neutralne odpowiedzi na fikcyjne różnice dotyczące terminu spotkania: sformułowanie własnej preferencji i przyjęcie odmiennego wyboru bez osądzania osoby. Uzasadnij, dlaczego żadne z nich nie jest deklaracją oceny cudzego sumienia. Nie wykorzystuj realnych konfliktów rodzinnych ani nie wymagaj deklaracji wiary lub przebaczenia. H5P pozostaje powiązany.
 
+## 14. Stacja L — naprawienie problemu a wspólnota oparta na odwecie
+
+W *Fratelli tutti* 242–243 [11] Franciszek przeciwstawia budowanie relacji oparte na solidarności i sprawiedliwości tworzeniu wspólnoty zjednoczonej przez wrogość lub pragnienie odwetu. Trudne dziedzictwo konfliktów nie znika przez pojedynczą deklarację. W dydaktyce rozróżniamy cel naprawienia ustalonego problemu, ochronę osób i zbiorową presję na podjęcie działania przeciwko rozmówcy. Odpowiedzialne dochodzenie sprawiedliwości nie wymaga wymuszania pojednania ani kontaktu z osobą, która mogłaby stanowić zagrożenie. Nie należy rozstrzygać cudzej winy na podstawie przynależności do grupy.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF61 | Grupa jednoczy się wokół obraźliwej etykiety innej osoby. | Zastąp etykietę opisem problemu. |
+| KF62 | Korektę błędu utożsamiono z odwetem. | Rozróżnij proporcjonalną naprawę i krzywdę. |
+| KF63 | Nieznaną intencję przypisano wszystkim członkom grupy. | Zachowaj indywidualność i źródła. |
+| KF64 | Osobie narzucono spotkanie jako warunek wsparcia. | Szanuj bezpieczeństwo i dobrowolność kontaktu. |
+| KF65 | Rozwiązanie organizacyjne nazwano gwarancją trwałej zgody. | Oddziel rezultat i relację. |
+| KF66 | W rzeczywistym zagrożeniu oczekuje się na zgodę grupy. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** przygotuj modelowy opis zwykłej pomyłki organizacyjnej. Zapisz ustalony fakt, proporcjonalne działanie naprawcze, jego odpowiedzialnego wykonawcę i sposób sprawdzenia rezultatu. Porównaj z komunikatem zawierającym nieuzasadnione oskarżenie. Nie prowadź realnej mediacji, nie inscenizuj krzywdy i nie żądaj deklaracji przebaczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -201,3 +216,5 @@ W *Fratelli tutti* 240 [10] Franciszek objaśnia trudny tekst Mt 10,34–36 w je
 9. Franciszek. [Fratelli tutti, 238–239](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
 
 10. Franciszek. [Fratelli tutti, 240](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
+
+11. Franciszek. [Fratelli tutti, 242–243](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
