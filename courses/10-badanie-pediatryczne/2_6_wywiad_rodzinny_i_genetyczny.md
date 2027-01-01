@@ -144,6 +144,21 @@ MedlinePlus Genetics [9] rozróżnia badania genetyczne prowadzone dla rozwoju w
 
 **Warsztat:** przygotuj cztery fikcyjne metryki: udział w projekcie, publikacja zbiorowa, raport kliniczny i brak raportu. Wskaż przedmiot, odbiorcę, status oraz niewiadomą w każdej. Nie zbieraj danych rodzinnych ani nie organizuj testów.
 
+## 2.6.10. Stanowisko J — trafność analityczna, kliniczna i użyteczność
+
+MedlinePlus Genetics [10] odróżnia wiarygodność wykrywania określonej zmiany genetycznej, związek tej zmiany z określonym stanem klinicznym i praktyczną użyteczność informacji. Są to trzy różne pytania. Potwierdzenie dobrej jakości analitycznej nie dowodzi samodzielnie, że wynik może przewidzieć przebieg choroby lub zmienić postępowanie. Dokument opisujący możliwości techniczne badania nie zastępuje konsultacji genetycznej. W ćwiczeniu nie wykorzystujemy raportów rodzin ani prawdziwych danych; omawiamy ogólne pojęcia na fikcyjnych materiałach.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG43 | Wiarygodność wykrywania zmiany nazwano trafnością prognozowania objawów. | Rozdziel właściwości. |
+| RG44 | Związek statystyczny przedstawiono jako pewność dotyczącą każdej osoby. | Zachowaj granice uogólnienia. |
+| RG45 | Dokładny odczyt uznano za dowód korzyści klinicznej. | Odróżnij pomiar i użyteczność. |
+| RG46 | Opis techniczny zastąpił informację o celu badania. | Określ zakres zastosowania. |
+| RG47 | Brak danych o wartości klinicznej uznano za jej potwierdzenie. | Oznacz niewiadomą. |
+| RG48 | Modelowa karta ma posłużyć decyzji o badaniu dziecka. | Nie dokonuj takiej kwalifikacji. |
+
+**Warsztat:** przygotuj trzy opisy hipotetycznego urządzenia rozpoznającego neutralne symbole. Pierwszy dotyczy zgodności odczytu ze wzorcem, drugi związku symbolu z kategorią zadania, trzeci praktycznej użyteczności wyniku. Wskaż, jakiego dowodu brakuje, jeżeli znamy tylko pierwszy opis. Nie wykorzystuj genotypów i nie obliczaj indywidualnego ryzyka.
+
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
@@ -161,5 +176,7 @@ MedlinePlus Genetics [9] rozróżnia badania genetyczne prowadzone dla rozwoju w
 8. MedlinePlus Genetics. [What are the risks and limitations of genetic testing?](https://medlineplus.gov/genetics/understanding/testing/riskslimitations/), EN, odczyt 01.01.2027, odsyłacz do źródła, bez reprodukcji procedur.
 
 9. MedlinePlus Genetics. [How does genetic testing in a research setting differ from clinical genetic testing?](https://medlineplus.gov/genetics/understanding/testing/researchtesting/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedur.
+
+10. MedlinePlus Genetics. [How can I be sure a genetic test is valid and useful?](https://medlineplus.gov/genetics/understanding/testing/validtest/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedur i bez rekomendacji testu.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
