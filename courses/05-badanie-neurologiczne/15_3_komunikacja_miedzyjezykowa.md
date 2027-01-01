@@ -1127,6 +1127,8 @@ Poniższe źródła obejmują wytyczne organizacji publicznych, publikacje recen
 31. Flores G, Abreu M, Barone CP, Bachur R, Lin H. Errors of medical interpretation and their potential clinical consequences. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), EN, abstrakt.
 32. Casas R, Guzmán-Vélez E, Cardona-Rodriguez J, et al. Interpreter-mediated neuropsychological testing of monolingual Spanish speakers. Clin Neuropsychol. 2012;26(1):88–101. [PMID 22185676](https://pubmed.ncbi.nlm.nih.gov/22185676/), EN, abstrakt. Odczyt obu źródeł 28.12.2026.
 
+33. Lion KC, Brown JC, Ebel BE i wsp. Effect of Telephone vs Video Interpretation on Parent Comprehension, Communication, and Utilization in the Pediatric Emergency Department: A Randomized Clinical Trial. JAMA Pediatr. 2015;169(12):1117–1125. [PMID 26501862](https://pubmed.ncbi.nlm.nih.gov/26501862/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC5524209/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedur.
+
 **Zasada korzystania z bibliografii:** źródła zagraniczne służą do porównania standardów i dobrych praktyk. Przy podejmowaniu decyzji prawnych w Polsce należy sprawdzić aktualne brzmienie polskich przepisów, a przy stosowaniu testów – instrukcję, wersję językową, normy i warunki walidacji konkretnego narzędzia.
 
 ---
@@ -1156,3 +1158,20 @@ Casas i współautorzy [32] porównali wyniki 40 dorosłych osób hiszpańskoję
 | KT6 | Potrzebę tłumaczenia potraktowano jako podstawę odmowy informacji. | Zapewnić właściwy dostęp, osobno opisywać ograniczenie wyniku. |
 
 W fikcyjnym modelu 20 kart, 14 określa język i warunki, 12 rodzaj miary, dziewięć oba. Oba: 45%; tylko warunki: 5; tylko miara: 3; brak obu: 2. To kompletność materiału, nie wynik pacjenta. Nie wykonujemy testów, nie korzystamy z arkuszy chronionych ani rzeczywistych nagrań. [H5P: cztery pola opisu tłumaczenia](h5p/15_03_cztery_pola_opisu_tlumaczenia.h5p) · [rejestr](media/15_03_rejestr.md). Recenzja specjalistyczna i Moodle otwarte; przy nagłym zagrożeniu życia pomoc nie może czekać na ćwiczenie lub tłumaczenie.
+
+
+## 27.1. Pracownia porównania kanałów tłumaczenia i punktów końcowych
+
+Lion i wsp. [33] przeprowadzili randomizowane według dni badanie tłumaczenia telefonicznego i wideo na pediatrycznym oddziale ratunkowym w USA. Spośród 249 włączonych opiekunów 208 ukończyło ankietę kontrolną. Liczebności odpowiedzi dostępnych dla poszczególnych punktów końcowych były różne. Poprawne przytoczenie rozpoznania z dokumentacji odnotowano u 85 spośród 114 osób w grupie wideo i u 52 spośród 87 w grupie telefonicznej. Ocenę jakości komunikacji samą przez opiekuna raportowano odrębnie; w tej mierze nie wykazano istotnej różnicy. Nie jest to dowód uniwersalnej przewagi kanału wideo dla każdego języka, pacjenta i warunków neurologicznych. Nie mylimy dostępu do komunikacji ze standaryzacją wyniku badania.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| KT7 | 249 włączonych uznano za liczbę zakończonych ankiet. | Zachowaj etapy. |
+| KT8 | Dla wszystkich pytań zastosowano wspólny mianownik. | Sprawdź dostępność odpowiedzi. |
+| KT9 | Poprawne przytoczenie nazwy rozpoznania nazwano trafnością diagnozy. | Rozdziel przedmiot oceny. |
+| KT10 | Ocenę komunikacji i odtworzenie informacji uznano za tę samą miarę. | Zachowaj odrębne punkty końcowe. |
+| KT11 | Wynik pediatryczny z jednego ośrodka automatycznie rozszerzono na neurologię dorosłych. | Określ granice uogólnienia. |
+| KT12 | Brak tłumaczenia ma opóźniać wezwanie pomocy. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** 85/114 ≈ 74,6%, 52/87 ≈ 59,8%, różnica około 14,8 punktu procentowego. Te wartości dotyczą konkretnego pytania i podgrup z dostępną odpowiedzią. W fikcyjnym zadaniu organizacyjnym przygotuj cztery pola: kanał, odbiorca, treść do odtworzenia i ograniczenie. Nie wykorzystuj realnych nagrań, nie przeprowadzaj testów neuropsychologicznych i nie ustalaj rozpoznania.
+
