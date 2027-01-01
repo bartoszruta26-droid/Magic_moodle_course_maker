@@ -1,0 +1,186 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 1</text>
+    </name>
+    <questiontext>
+      <text>A zgłasza świąd wcześniej niż B. Kto był źródłem infestacji?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Objawy mogą wystąpić z opóźnieniem.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Nie można tego ustalić z kolejności objawów</text>
+    </answer>
+    <answer fraction="0">
+      <text>Na pewno A</text>
+    </answer>
+    <answer fraction="0">
+      <text>Na pewno B</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 2</text>
+    </name>
+    <questiontext>
+      <text>Który kontakt najbardziej przemawia za transmisją świerzbu zwykłego?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Ważny jest dłuższy kontakt skóry ze skórą.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Regularne wspólne spanie</text>
+    </answer>
+    <answer fraction="0">
+      <text>Rozmowa przez telefon</text>
+    </answer>
+    <answer fraction="0">
+      <text>Przejście korytarzem</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 3</text>
+    </name>
+    <questiontext>
+      <text>Gdzie szukać nor u dorosłego?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Obejrzyj też boki palców i pozostałe typowe okolice.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Między palcami i na nadgarstkach</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie na policzkach</text>
+    </answer>
+    <answer fraction="0">
+      <text>Tylko w obrębie przeczosów</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 4</text>
+    </name>
+    <questiontext>
+      <text>Co oznacza ujemna mikroskopia przy zgodnym obrazie?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Znaczenie ma czułość badania i wybór ogniska.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Nie wyklucza świerzbu</text>
+    </answer>
+    <answer fraction="0">
+      <text>Potwierdza wyprysk</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyklucza infestację</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 5</text>
+    </name>
+    <questiontext>
+      <text>Rozpoznano świerzb. Domownik nie odczuwa świądu. Co zaplanować?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Transmisja jest możliwa przed objawami.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Równoczesne leczenie zgodnie z zaleceniem lekarza</text>
+    </answer>
+    <answer fraction="0">
+      <text>Czekanie do pojawienia się zmian</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wyłącznie zmianę pościeli</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 6</text>
+    </name>
+    <questiontext>
+      <text>Które tekstylia uwzględnia zalecenie CDC?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Skup się na używanych tekstyliach mających kontakt ze skórą.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Odzież i pościel używane w trzech dniach przed leczeniem</text>
+    </answer>
+    <answer fraction="0">
+      <text>Tylko ubranie z dnia wizyty</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wszystkie przedmioty w domu należy wyrzucić</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 7</text>
+    </name>
+    <questiontext>
+      <text>Po terapii świąd słabnie, brak nowych nor. Co wynika z samego utrzymywania się świądu przez tydzień?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Odczyn zapalny może utrzymywać się po leczeniu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Nie przesądza o nieskuteczności leczenia</text>
+    </answer>
+    <answer fraction="0">
+      <text>Dowodzi oporności</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wymaga samodzielnego podwojenia dawki</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>12.3 / 8</text>
+    </name>
+    <questiontext>
+      <text>Rozległe nawarstwienia rogowe u osoby z immunosupresją i słabym świądem. Co zrobić?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Postać strupiejąca może powodować niewielki świąd mimo dużej zakaźności.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100">
+      <text>Pilnie ocenić możliwość świerzbu strupiejącego i wdrożyć ochronę kontaktową</text>
+    </answer>
+    <answer fraction="0">
+      <text>Wykluczyć świerzb z powodu słabego świądu</text>
+    </answer>
+    <answer fraction="0">
+      <text>Czekać na nasilony świąd</text>
+    </answer>
+  </question>
+</quiz>

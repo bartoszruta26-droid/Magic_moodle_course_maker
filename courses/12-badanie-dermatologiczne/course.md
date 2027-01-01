@@ -310,7 +310,7 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 12.3.2. Typowe lokalizacje
 - 12.3.3. Ograniczenie transmisji
 
-[Teoria](modul-12/12-03/rozdzial.md)
+[Teoria](modul-12/12-03/rozdzial.md) · [Praktyka](modul-12/12-03/praktyka.md) · [Media](modul-12/12-03/media.md) · [Quiz XML](modul-12/12-03/quiz.xml) · [Schemat SVG](modul-12/12-03/schemat.svg) · [Animacja H5P](modul-12/12-03/animacja.h5p) · [Infografika H5P](modul-12/12-03/infografika.h5p)
 
 ## Moduł 13. Badania dodatkowe
 
