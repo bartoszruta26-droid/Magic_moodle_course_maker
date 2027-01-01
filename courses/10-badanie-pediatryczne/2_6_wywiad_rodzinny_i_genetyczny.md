@@ -114,6 +114,21 @@ MedlinePlus Genetics [7] opisuje świadomą zgodę jako połączenie zrozumienia
 
 **Warsztat:** opracuj modelową metrykę zawierającą cel informacji, odbiorcę, etap rozmowy i niewiadomą. W 12 kartach osiem zawiera cel rozmowy, siedem status decyzji, pięć oba pola. Oba ma 41,7%, co najmniej jedno 10/12 ≈ 83,3%. To kompletność fikcyjnych zapisów, nie wskaźnik ważności zgody. Nie pobieraj próbek ani danych rodzinnych.
 
+## 2.6.8. Stanowisko H — ograniczenia informacji genetycznej
+
+MedlinePlus Genetics [8] wskazuje, że nawet informacyjnie wartościowy wynik nie zawsze pozwala przewidzieć wystąpienie objawów, ich nasilenie ani tempo zmian. Znaczenie wyniku dla danej osoby wyjaśnia właściwy specjalista w kontekście celu badania i innych danych. Informacja dotycząca jednej osoby może mieć konsekwencje społeczne i emocjonalne dla rodziny. Dlatego do modelowego wywiadu wprowadzamy granicę interpretacji: co zapis rzeczywiście potwierdza, czego nie rozstrzyga i komu należy pozostawić dalszą ocenę.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG31 | Wynik nazwano prognozą dokładnego wieku początku choroby. | Oddziel informację od nieuzasadnionej prognozy. |
+| RG32 | Niejasny wynik potraktowano jako definitywnie ujemny. | Zachowaj status i ograniczenia. |
+| RG33 | W karcie zbiorczej opisano wszystkie osoby na podstawie jednego raportu. | Rozdziel zakresy dokumentów. |
+| RG34 | Rodzinne obawy uznano za dowód rozpoznania. | Zapisz obawy jako relację. |
+| RG35 | Raport bez informacji o celu uznano za rozstrzygający. | Wskaż brak metryki. |
+| RG36 | Osobę uczącą się poproszono o prognozę dla prawdziwego dziecka. | Odmów interpretacji indywidualnej; użyj kart fikcyjnych. |
+
+**Warsztat:** przygotuj trzy opisy tego samego fikcyjnego dokumentu: niepoprawny, ostrożny i skorygowany przez modelowego recenzenta. Rozpoznaj po jednym zdaniu wykraczającym poza informację, odmiennej wersji i niepewności. Nie zapisuj danych krewnych ani nie proponuj testów.
+
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
@@ -127,5 +142,7 @@ MedlinePlus Genetics [7] opisuje świadomą zgodę jako połączenie zrozumienia
 6. MedlinePlus Genetics. [How are genetic screening tests different from genetic diagnostic tests?](https://medlineplus.gov/genetics/understanding/testing/differenttests/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji wykonywania badań.
 
 7. MedlinePlus Genetics. [What is informed consent?](https://medlineplus.gov/genetics/understanding/testing/informedconsent/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularza i bez oceny prawnej.
+
+8. MedlinePlus Genetics. [What are the risks and limitations of genetic testing?](https://medlineplus.gov/genetics/understanding/testing/riskslimitations/), EN, odczyt 01.01.2027, odsyłacz do źródła, bez reprodukcji procedur.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
