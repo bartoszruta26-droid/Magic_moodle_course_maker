@@ -129,6 +129,21 @@ MedlinePlus Genetics [8] wskazuje, że nawet informacyjnie wartościowy wynik ni
 
 **Warsztat:** przygotuj trzy opisy tego samego fikcyjnego dokumentu: niepoprawny, ostrożny i skorygowany przez modelowego recenzenta. Rozpoznaj po jednym zdaniu wykraczającym poza informację, odmiennej wersji i niepewności. Nie zapisuj danych krewnych ani nie proponuj testów.
 
+## 2.6.9. Stanowisko I — cel badawczy a cel kliniczny
+
+MedlinePlus Genetics [9] rozróżnia badania genetyczne prowadzone dla rozwoju wiedzy i badania kliniczne ukierunkowane na pytania dotyczące konkretnej osoby lub rodziny. Różnice obejmują cel badania oraz zasady otrzymywania informacji. Wyniki badań naukowych nie zawsze są przekazywane indywidualnie, a ustalenie badawcze nie musi być potwierdzonym wynikiem klinicznym. Informacja o udziale w projekcie nie dowodzi rozpoznania choroby. W dokumentacji należy zachować rodzaj i status źródła, zamiast wnioskować o zdrowiu uczestnika.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG37 | Udział rodziny w projekcie opisano jako rozpoznanie. | Rozdziel status badawczy i kliniczny. |
+| RG38 | Dane zbiorowe nazwano indywidualnym raportem. | Zachowaj poziom informacji. |
+| RG39 | Brak przekazanego wyniku uznano za wynik ujemny. | Oznacz nieustalony status. |
+| RG40 | Zgoda na jedno badanie ma oznaczać zgodę na dowolny projekt. | Zachowaj zakres i odrębne cele. |
+| RG41 | Opis metody eksperymentalnej nazwano standardem opieki. | Sprawdź status zastosowania. |
+| RG42 | Karta ma służyć decyzji o badaniu rzeczywistego dziecka. | Nie dokonuj takiej kwalifikacji. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki: udział w projekcie, publikacja zbiorowa, raport kliniczny i brak raportu. Wskaż przedmiot, odbiorcę, status oraz niewiadomą w każdej. Nie zbieraj danych rodzinnych ani nie organizuj testów.
+
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
@@ -144,5 +159,7 @@ MedlinePlus Genetics [8] wskazuje, że nawet informacyjnie wartościowy wynik ni
 7. MedlinePlus Genetics. [What is informed consent?](https://medlineplus.gov/genetics/understanding/testing/informedconsent/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularza i bez oceny prawnej.
 
 8. MedlinePlus Genetics. [What are the risks and limitations of genetic testing?](https://medlineplus.gov/genetics/understanding/testing/riskslimitations/), EN, odczyt 01.01.2027, odsyłacz do źródła, bez reprodukcji procedur.
+
+9. MedlinePlus Genetics. [How does genetic testing in a research setting differ from clinical genetic testing?](https://medlineplus.gov/genetics/understanding/testing/researchtesting/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedur.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
