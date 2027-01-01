@@ -107,9 +107,24 @@ Takagi i wsp. [5] przeprowadzili retrospektywne badanie ultrasonograficznych opi
 
 **Warsztat:** oblicz 62/213 ≈ 29,1%. Pozostałe 151 osób nie znalazło się w tym porównaniu. Nie nazywaj ich wynikami ujemnymi. Sporządź metrykę: grupa wyjściowa, podgrupa analizowana, odniesienie, ograniczenie. Wskaż, której informacji brakuje, aby ocenić reprezentatywność tej podgrupy. Nie wykonuj badań, nie interpretuj rzeczywistych obrazów i nie ustalaj leczenia.
 
+## 4.5. Stacja H. Definicja seronegatywności a porównywalność kohort
+
+Yazisiz i wsp. [6] retrospektywnie porównali charakterystykę 375 osób z rozpoznanym pierwotnym zespołem Sjögrena. Zdefiniowaną przez autorów seronegatywność dotyczącą czterech przeciwciał odnotowano u 58 osób. Inne badanie w Chinach [7] wykorzystało definicję opartą na dwóch przeciwciałach, a w kohorcie 232 osób odnotowano 40 przypadków odpowiadających tej definicji. Wartości odnoszą się do wcześniej dobranych grup oraz różnych definicji. Nie można potraktować ich jako bezpośrednio porównywalnych oszacowań rozpowszechnienia choroby ani samodzielnych kryteriów rozpoznania. Brak wyniku badania różni się od wyniku ujemnego, a wynik jednego markera nie zastępuje odpowiedniej oceny klinicznej.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM31 | Dwie odmienne definicje uznano za identyczne. | Zachowaj zakres oznaczeń. |
+| SM32 | Wynik ujemny jednego markera nazwano brakiem wszystkich markerów. | Rozdziel zakres wyników. |
+| SM33 | Brak badania opisano jako ujemny wynik. | Oznacz niewiadomą. |
+| SM34 | Odsetek w kohorcie chorych nazwano rozpowszechnieniem w kraju. | Wskaż dobór próby. |
+| SM35 | Zbliżone odsetki uznano za dowód identyczności podgrup. | Porównaj definicje i projekt. |
+| SM36 | Dane wykorzystano do samodzielnego rozpoznania u uczestnika. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** 58/375 ≈ 15,5%, 40/232 ≈ 17,2%. Zapisz wraz z każdym wynikiem definicję kategorii i kontekst grupy. Nie obliczaj średniej obu proporcji jako wspólnego wyniku klinicznego bez podstaw metodologicznych. Nie wykonuj badań, nie pobieraj materiału i nie ustalaj leczenia.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM30. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM36. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -122,3 +137,7 @@ Takagi i wsp. [5] przeprowadzili retrospektywne badanie ultrasonograficznych opi
 4. Tsuboi H i wsp. Comparison of performance of the 2016 ACR-EULAR classification criteria for primary Sjögren's syndrome with other sets of criteria in Japanese patients. Ann Rheum Dis. 2017;76:1980–1985. [PMID 28330998](https://pubmed.ncbi.nlm.nih.gov/28330998/), DOI 10.1136/annrheumdis-2016-210758. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne, bez reprodukcji kryteriów.
 
 5. Takagi Y, Nakamura H, Sumi M i wsp. Combined classification system based on ACR/EULAR and ultrasonographic scores for improving the diagnosis of Sjögren's syndrome. PLoS One. 2018;13(4):e0195113. [PMID 29614092](https://pubmed.ncbi.nlm.nih.gov/29614092/), DOI 10.1371/journal.pone.0195113. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne, bez odtwarzania protokołu lub kryteriów.
+
+6. Yazisiz V, Aslan B, Erbasan F i wsp. Clinical and serological characteristics of seronegative primary Sjögren's syndrome: a comparative study. Clin Rheumatol. 2021;40(1):221–229. [PMID 32504193](https://pubmed.ncbi.nlm.nih.gov/32504193/), DOI 10.1007/s10067-020-05154-9. EN, odczyt 01.01.2027.
+
+7. Seronegative primary Sjögren's syndrome, a distinct subtype of primary Sjögren's syndrome in Chinese patients. [PMID 38627838](https://pubmed.ncbi.nlm.nih.gov/38627838/). EN, odczyt 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania kryteriów, recenzja kliniczna otwarta.
