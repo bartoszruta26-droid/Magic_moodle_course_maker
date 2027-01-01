@@ -167,6 +167,21 @@ Bijur i wsp. [9] opisali badanie porównawcze pomiarów temperatury u 987 doros�
 
 **Warsztat:** dwa sztuczne zbiory po 20 kart opisują odrębne, abstrakcyjne metody oceny cechy X. W pierwszym zgodne kategorie ma 18 par, w drugim 16; odpowiednio 90% i 80%. Nie znamy różnic liczbowych, dlatego nie wyznaczamy z tych proporcji błędu pomiaru. Zapisz odniesienie, jednostkę, kompletność i ograniczenie. Przykład nie dotyczy temperatury ciała, nie służy do ustalania progów ani do rzeczywistych badań. W nagłym zagrożeniu zdrowia nie opóźniaj właściwej pomocy.
 
+## Stanowisko K. Niejednorodność badań i pomiar błędu
+
+Cutuli i wsp. [10] przeprowadzili przegląd systematyczny i metaanalizę dotyczącą metod szacowania temperatury ciała w warunkach intensywnej terapii. Uwzględnili 13 badań kohortowych, 632 osoby oraz 105 375 pomiarów. Badacze wskazali znaczną niejednorodność wyników i niewystarczającą liczbę badań pozwalających ocenić precyzję poszczególnych technik. Duża liczba zapisów pochodzących od powtarzanych pomiarów nie musi oznaczać równie dużej liczby niezależnych uczestników ani jednakowej jakości materiału. Zbiorcze oszacowanie efektu nie gwarantuje identycznego działania metody w każdym ośrodku. Uczestnik kursu odróżnia liczebność badań, osób i odczytów, rodzaj metryki oraz zakres jej stosowalności. W szczególności nie oblicza indywidualnych korekt temperatury ani nie wnioskuje o etiologii reakcji alergicznej.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PZ55 | 105 375 pomiarów opisano jako liczbę niezależnych uczestników. | Rozdziel jednostki. |
+| PZ56 | Wynik metaanalizy nazwano identycznym wynikiem trzynastu badań. | Sprawdź niejednorodność. |
+| PZ57 | Brak danych do oceny precyzji nazwano doskonałą precyzją. | Zapisz lukę dowodową. |
+| PZ58 | Dane OIT przypisano osobom w dowolnym środowisku. | Zachowaj granice populacji. |
+| PZ59 | Uśrednioną różnicę wykorzystano do zmiany mierzonego wyniku. | Nie dokonuj takiej korekty. |
+| PZ60 | Karta ma służyć do wyboru urządzenia dla chorego. | Poprzestań na dydaktycznej analizie źródła. |
+
+**Warsztat:** zestaw trzy fikcyjne publikacje o abstrakcyjnej wielkości X, każda obejmująca inną liczbę obiektów i zapisów. A: 10 obiektów i 40 zapisów, B: 20 obiektów i 40 zapisów, C: 10 obiektów i 80 zapisów. Łącznie to 40 obiektów i 160 zapisów pod założeniem braku wspólnych obiektów. Proporcja zapisów C wynosi 50%, proporcja obiektów C 25%. Nie zmieniaj jednej w drugą. Wskaż, jak należałoby ustalić ewentualne powtarzanie obiektów między publikacjami, zanim zsumuje się liczebności. Dane są niekliniczne. Ćwiczenie nie dotyczy wykonywania pomiarów, kalibracji termometrów, rozpoznawania przyczyn choroby ani ustalania leczenia.
+
 ## Interaktywna powtórka
 
 [Pobierz pakiet H5P](h5p/03_02_cztery_pola_opisu_parametrow_zyciowych.h5p): trzy pytania decyzyjne z informacją zwrotną oraz animacja porządku czterech pól. Alternatywą tekstową są tabele i karty powyżej. Weryfikacja importu w Moodle pozostaje do wykonania.
@@ -190,3 +205,5 @@ Bijur i wsp. [9] opisali badanie porównawcze pomiarów temperatury u 987 doros�
 8. Accuracy of recorded body temperature of critically ill patients related to measurement site: a prospective observational study. [PMID 22934864](https://pubmed.ncbi.nlm.nih.gov/22934864/). EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi instrukcji pomiarowej, niezależna recenzja kliniczna otwarta.
 
 9. Bijur PE, Shah PD, Esses D. Temperature measurement in the adult emergency department: oral, tympanic membrane and temporal artery temperatures versus rectal temperature. Emerg Med J. 2016;33(12):843–847. [PMID 27334759](https://pubmed.ncbi.nlm.nih.gov/27334759/), DOI 10.1136/emermed-2015-205122. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez instrukcji pomiarowej.
+
+10. Cutuli SL, See EJ, Osawa EA i wsp. Accuracy of non-invasive body temperature measurement methods in adult patients admitted to the intensive care unit: a systematic review and meta-analysis. Crit Care Resusc. 2021;23(1):6–13. [PMID 38046384](https://pubmed.ncbi.nlm.nih.gov/38046384/), DOI 10.51893/2021.1.SR1. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez instrukcji pomiarowej.
