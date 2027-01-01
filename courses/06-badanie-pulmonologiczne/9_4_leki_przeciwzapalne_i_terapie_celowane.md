@@ -87,7 +87,7 @@ W randomizowanej próbie NAVIGATOR [8], obejmującej 1061 uczestników z ciężk
 
 **Warsztat:** dla dwóch fikcyjnych rejestrów zdarzeń neutralnych oblicz częstości: A = 12 zdarzeń na 24 jednostki czasu, B = 9 na 18. Obie wynoszą 0,5 na jednostkę czasu, mimo różnych liczników. Nie są to dane medyczne ani prognozy. Zapisz cztery pola metryki i omów, jak można wyjaśnić znaczenie miary bez składania obietnic pacjentowi.
 
-[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabele TC1–TC12. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
+[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabele TC1–TC18. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
 
 ## 6B. Pracownia F: przedłużone badanie i osobolata
 
@@ -103,6 +103,21 @@ DESTINATION [9] było przedłużeniem dwóch wcześniejszych badań, NAVIGATOR i
 | TC12 | Zadanie szkoleniowe zastępuje konsultację leczenia. | Nie podejmuj decyzji klinicznych. |
 
 **Warsztat:** dwa neutralne rejestry zdarzeń A i B zawierają odpowiednio 12 zdarzeń na 24 umowne osobolata oraz 18 na 60. Przy tej samodzielnie zdefiniowanej miarze częstości dają 50 i 30 zdarzeń na 100 osobolat. To fikcyjny rachunek, nie estymacja wyników DESTINATION ani odsetek osób. Nie dobieraj leku i nie dokonuj zmian terapii.
+
+## 6C. Pracownia G: dalsza obserwacja i zmienny przebieg wskaźników
+
+Brightling i wsp. [10] opisali dodatkową obserwację po zakończeniu dwuletniego badania DESTINATION. Spośród 569 osób przyjętych do przedłużonej obserwacji w analizie uwzględniono 426; 289 otrzymywało wcześniej badany lek, a 137 placebo. Autorzy oceniali przebieg różnych biomarkerów i wyników klinicznych względem czasu. Poszczególne wskaźniki nie muszą zmieniać się równocześnie ani w taki sam sposób. Wynik zbiorowy zależy od populacji, dostępności danych, czasu odniesienia i rodzaju wyniku. Nie wolno traktować tego badania jako zalecenia rozpoczęcia, zakończenia lub zmiany terapii u konkretnej osoby.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TC13 | 569 uczestników nazwano liczebnością analizowaną. | Rozdziel etapy. |
+| TC14 | Pominiętych 143 osób uznano za osoby z wynikiem ujemnym. | Nie imputuj braku. |
+| TC15 | Przebieg jednego biomarkera przypisano wszystkim wskaźnikom. | Rozdziel rodzaje pomiarów. |
+| TC16 | Wynik późniejszej obserwacji utożsamiono z wynikiem wyjściowym. | Zachowaj oś czasu. |
+| TC17 | Zmianę wskaźnika przedstawiono jako gwarancję kliniczną. | Zachowaj zakres i niepewność. |
+| TC18 | Publikacja ma posłużyć samodzielnemu odstawieniu leczenia. | Nie dokonuj zmian terapii. |
+
+**Warsztat:** 426/569 ≈ 74,9% włączonych do dodatkowej obserwacji uwzględniono w analizie. W jej obrębie 289 + 137 = 426. Te liczby opisują udział i strukturę grup, nie skuteczność ani bezpieczeństwo leczenia. Przygotuj cztery pola metryki: etap, czas, rodzaj wyniku i ograniczenie. Nie wykorzystuj indywidualnych danych i nie dobieraj leczenia.
 
 ## 7. Ocena
 
@@ -121,5 +136,7 @@ Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka,
 8. **Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma.** [PMID 33979488](https://pubmed.ncbi.nlm.nih.gov/33979488/). Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 9. Long-term safety and efficacy of tezepelumab in people with severe, uncontrolled asthma (DESTINATION): a randomised, placebo-controlled extension study. [PMID 36702146](https://pubmed.ncbi.nlm.nih.gov/36702146/), 2023. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
+
+10. Brightling CE, Caminati M, Llanos JP i wsp. Biomarkers and clinical outcomes after tezepelumab cessation: Extended follow-up from the 2-year DESTINATION study. Ann Allergy Asthma Immunol. 2024;133(3):310–317.e4. [PMID 38697286](https://pubmed.ncbi.nlm.nih.gov/38697286/), DOI 10.1016/j.anai.2024.04.031. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji zmiany leczenia.
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
