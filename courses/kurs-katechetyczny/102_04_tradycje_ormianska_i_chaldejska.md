@@ -111,9 +111,24 @@ Dekret *Orientalium Ecclesiarum*, 2–4 [10], przedstawia różnorodne tradycje 
 
 **Warsztat:** opracuj porównawcze noty dla fikcyjnego wydarzenia edukacyjnego poświęconego obu tradycjom. W jednej wymień możliwy wspólny cel informacyjny, w drugiej dwa obszary wymagające zachowania właściwej terminologii. Rozróżnienie nie wymaga odgrywania obrzędów, osobistych deklaracji wiary ani tworzenia rozstrzygnięć kanonicznych. H5P pozostaje powiązany.
 
+## 4.5. Pracownia F — obowiązek poznawania tradycji a zakres kompetencji
+
+CCEO, kan. 39–41 [11], ujmuje obrządki Kościołów wschodnich jako dziedzictwo całego Kościoła Chrystusowego. Kan. 40 określa obowiązki hierarchów, duchownych, członków instytutów życia konsekrowanego i innych wiernych w zakresie zachowania i poznawania własnego obrządku. Kan. 41 odnosi się do przygotowania osób, których obowiązki lub posługa wiążą się z częstym kontaktem z wiernymi innego Kościoła sui iuris, także gdy osoby te należą do Kościoła łacińskiego. Znajomość tradycji ormiańskiej lub chaldejskiej nie daje sama przez się uprawnienia do sprawowania obrzędów, zmiany przynależności kościelnej czy rozstrzygania spraw kanonicznych. W kursie ćwiczymy lekturę norm, nie wydajemy decyzji.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OT31 | Obrządki przedstawiono jako prywatny zwyczaj kilku osób. | Rozpoznaj pojęcie dziedzictwa kościelnego. |
+| OT32 | Obowiązek ochrony tradycji nazwano dowolną kompetencją jej zmiany. | Sprawdź adresata normy i jej ograniczenia. |
+| OT33 | Osobę z Kościoła łacińskiego uznano za wyłączoną z kan. 41. | Sprawdź zakres adresatów. |
+| OT34 | Nauka o tradycji została utożsamiona z uzyskaniem uprawnień liturgicznych. | Rozdziel wiedzę i kompetencję. |
+| OT35 | Ktoś uznaje pochodzenie rodzinne za wystarczające do orzeczenia przynależności. | Nie dokonuj takiej kwalifikacji. |
+| OT36 | Kursant ma odtworzyć obrzęd w ramach zaliczenia. | Zastąp go analizą źródła i fikcyjnego opisu. |
+
+**Warsztat:** przygotuj trzy noty do fikcyjnego szkolenia: dla osoby prowadzącej zajęcia, dla osoby odpowiedzialnej za materiały i dla uczestnika. W każdej wskaż właściwy zakres informacji i kwestię do przekazania kompetentnej osobie. Zachowaj dobrowolność i prywatność. Nie odtwarzaj obrzędów ani nie ustanawiaj norm.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT30. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -133,5 +148,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 9. Leon XIV. [Audiencja generalna: Orientalium Ecclesiarum](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), 16.12.2026, EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i kanoniczna otwarta.
 
 10. Sobór Watykański II. *Orientalium Ecclesiarum*, 2–4, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
+
+11. Jan Paweł II. CCEO, kan. 39–41. [Tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualne normy i recenzję kanonisty.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
