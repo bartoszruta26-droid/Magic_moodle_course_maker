@@ -72,7 +72,7 @@ W randomizowanej próbie Schönenberga i wsp. [4] 118 dorosłych z ADHD przydzie
 
 **Warsztat:** 113/118 ≈ 95,8% osób przydzielonych do grup uwzględniono w analizie zdefiniowanej w publikacji. Nie jest to odsetek poprawy. W modelowym zadaniu edukacyjnym dwie grupy zwiększają średni wynik kompletności kart o trzy punkty. Poprawa zachodzi w obu; sama zmiana nie dowodzi przewagi jednego sposobu pracy. Sporządź metrykę populacji, punktu końcowego, rodzaju porównania i niewiadomej. Nie stosuj klinicznego EEG, nie oceniaj stanu zdrowia uczestników i nie modyfikuj terapii.
 
-[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF12. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
+[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF18. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
 
 ## 6.2. Pracownia V — obserwacja po zakończeniu interwencji
 
@@ -89,6 +89,21 @@ W publikacji dotyczącej obserwacji po 25 miesiącach w badaniu dzieci z ADHD [5
 
 **Warsztat:** 120/142 ≈ 84,5%, pozostałych 22 uczestników nie miało opisanego wyniku tej obserwacji. Nie można uznać ich za osoby bez poprawy ani z poprawą. Przygotuj modelową metrykę etapu, mianownika, rodzaju porównania i ograniczenia. Nie zbieraj danych dzieci, nie stosuj treningu EEG i nie oceniaj stanu zdrowia uczestników.
 
+## 6.3. Pracownia VI — audyt kompletności raportu CRED-nf
+
+CRED-nf [6] jest uzgodnioną listą dobrych praktyk projektowania i raportowania badań neurofeedbacku. W szczególności pozycje 5a–5c dotyczą oceny zmian sygnału oraz porównania warunków, a 6a dotyczy wcześniej określonej istotności klinicznej lub behawioralnej. Oceniając publikację, zapisuj miejsce, w którym opisano dany element. Brak informacji w artykule nie dowodzi, że czynności nie wykonano; kompletna lista nie dowodzi natomiast skuteczności ani niskiego ryzyka błędu systematycznego. W ramach kursu czytamy wyłącznie opisy, bez odtwarzania treningu.
+
+| Karta | Problem fikcyjnego streszczenia | Rozwiązanie |
+|---|---|---|
+| BF13 | Autor podał jedynie zmianę zmiennej niewykorzystywanej w informacji zwrotnej. | Zaznacz brak wyniku odnoszącego się do właściwego sygnału. |
+| BF14 | Zmianę między sesjami utożsamiono z dynamiką wewnątrz sesji. | Rozdziel poziomy czasu. |
+| BF15 | Przedstawiono wyłącznie istotne wyniki. | Odnotuj niekompletność, nie dopisuj brakujących wartości. |
+| BF16 | Zbadano tylko zmianę względem początku, choć istnieje grupa kontrolna. | Brakuje bezpośredniego porównania warunków. |
+| BF17 | Korzystną zmianę pośredniej miary nazwano poprawą kliniczną. | Poszukaj wcześniej zdefiniowanego wyniku zachowania lub funkcjonowania. |
+| BF18 | Raport bez informacji o działaniach niepożądanych opisano jako dowód bezpieczeństwa. | Oddziel brak informacji od udokumentowanego wyniku. |
+
+**Warsztat:** przygotuj cztery fikcyjne streszczenia: A podaje wyłącznie zmianę sygnału; B podaje także porównanie grup; C zawiera dodatkowo wcześniej określony wynik funkcjonalny; D omawia również brakujące wyniki i bezpieczeństwo. Uczestnik przy każdym zaznacza: „opisano”, „nie opisano”, „nie dotyczy” lub „niejasne”, wraz z uzasadnieniem. Nie sumuje oznaczeń w ocenę skuteczności. Porównaj odpowiedzi dwóch czytelników: zgodność 7/8 oznaczeń to 87,5% zgodności ćwiczebnej, nie dowód trafności oceny badania. Nie zbieraj danych biologicznych ani danych o zdrowiu uczestników.
+
 ## 7. Karta wyników i ocena
 
 Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | cel funkcjonalny | ograniczenie | dalsza konsultacja. Punktacja 12: poprawne rozróżnienia 2, rozpoznanie jakości 2, rachunki 3, ocena dowodów 2, prywatność 1, bezpieczne skierowanie 2. Krytyczny błąd: diagnoza na podstawie pojedynczego wykresu albo obietnica zastąpienia terapii.
@@ -101,5 +116,7 @@ Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | c
 4. Schönenberg M i wsp. Neurofeedback, sham neurofeedback, and cognitive-behavioural group therapy in adults with attention deficit hyperactivity disorder: a triple-blind, randomised, controlled trial. [PubMed PMID 28803030](https://pubmed.ncbi.nlm.nih.gov/28803030/), DOI 10.1016/S2215-0366(17)30291-2. Odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 5. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: 25-Month Follow-up of Double-Blind Randomized Controlled Trial. [PMID 36521694](https://pubmed.ncbi.nlm.nih.gov/36521694/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
+
+6. Ros T, Enriquez-Geppert S, Zotev V, et al. Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). Brain. 2020;143(6):1674–1685. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/). EN, odczyt 01.01.2027. Parafraza autorska; karty fikcyjne.
 
 Recenzja kliniczna i próbny import Moodle pozostają otwarte.
