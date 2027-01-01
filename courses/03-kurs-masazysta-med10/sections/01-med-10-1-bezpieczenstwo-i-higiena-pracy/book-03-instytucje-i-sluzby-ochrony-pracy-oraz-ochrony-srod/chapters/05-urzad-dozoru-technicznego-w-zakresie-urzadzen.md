@@ -154,9 +154,24 @@ Artykuły 26, 29–31 ustawy o dozorze technicznym [9] rozróżniają obowiązki
 
 **Warsztat:** opracuj cztery fikcyjne wiersze organizacyjne dotyczące przygotowania dokumentów, osoby odpowiedzialnej, potwierdzenia warunków i statusu kontroli. Rozdziel plan od wykonania, bez tworzenia dokumentów naśladujących urzędowe. Nie wykonuj prób urządzeń ani nie dokonuj kontroli technicznej. W faktycznym zagrożeniu nie opóźniaj właściwej pomocy.
 
+## 5G. Stanowisko J — odmowa czynności, protokół i odbiór
+
+Art. 32 ustawy o dozorze technicznym [10] przewiduje możliwość odmowy wykonania czynności przez inspektora, gdy warunki są nieodpowiednie. Przepis wymienia przykłady odnoszące się do przygotowania urządzenia, widoczności oraz warunków środowiska pracy. Art. 33 rozróżnia czynność sporządzenia protokołu, potwierdzenie jego odbioru przez odpowiednią osobę oraz obowiązek przedsiębiorcy dotyczący zbioru protokołów. Nieobecny protokół nie jest dowodem pomyślnego zakończenia kontroli, a potwierdzenie odbioru protokołu nie stanowi samo w sobie odrębnej decyzji o dopuszczeniu eksploatacji. W pracowni omawiamy wyłącznie kwestie dokumentacyjne.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD43 | Odmowę czynności opisano jako wykonaną kontrolę. | Zachowaj status. |
+| UD44 | Obiecano poprawę warunków i nazwano ją potwierdzoną. | Rozróżnij zamiar i stan udokumentowany. |
+| UD45 | Księgę danego urządzenia zastąpiono zbiorem bez identyfikacji. | Sprawdź zakres. |
+| UD46 | Wykaz przekazanych dokumentów nazwano protokołem. | Rozpoznaj rodzaje dokumentów. |
+| UD47 | Odbiór protokołu uznano za każdą wymaganą decyzję. | Nie utożsamiaj rodzajów rozstrzygnięć. |
+| UD48 | Kursant ma odtworzyć pieczęć lub wykonać próbę urządzenia. | Pozostań przy abstrakcyjnej karcie. |
+
+**Warsztat:** przygotuj cztery fikcyjne etapy: warunki, status czynności, status dokumentu i status odbioru. Zaznacz różnicę między brakiem potwierdzenia a odmową. Nie twórz wzorów urzędowych, nie przeprowadzaj kontroli i nie uruchamiaj urządzeń.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD42. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD48. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -177,6 +192,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 8. Ustawa o dozorze technicznym, art. 17. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 9. Ustawa o dozorze technicznym, art. 26, 29–31. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+10. Ustawa o dozorze technicznym, art. 32–33. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
