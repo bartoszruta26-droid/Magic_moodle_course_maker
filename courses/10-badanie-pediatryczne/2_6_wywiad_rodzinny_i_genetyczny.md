@@ -52,7 +52,7 @@ Opis alternatywny: zapis źródła, rodzaju relacji, zdarzenia, czasu i statusu 
 
 **Stanowisko C – rachunek kompletności.** W 16 modelowych kartach dziesięć zawiera oznaczone źródło, dziewięć czas, a sześć oba pola. Co najmniej jedno: 13/16 = 81,25%; oba: 6/16 = 37,5%; żadne: 3/16 = 18,75%. Nie są to dane medyczne ani miary występowania choroby. Wyjaśnij różnicę między jakością zapisu a prawdziwością i przydatnością kliniczną informacji.
 
-[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele RG1–RG12 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
+[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele RG1–RG18 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
 
 ## 2.6.4. Stanowisko D — wynik genetyczny a zakres jego znaczenia
 
@@ -69,6 +69,21 @@ W materiale MedlinePlus Genetics [4] rozróżniono wyniki dodatnie, ujemne i nie
 
 **Warsztat:** opracuj cztery krótkie noty o fikcyjnych dokumentach dotyczących abstrakcyjnych symboli X, Y, Z i W. Oznacz źródło, zakres, status i pytanie otwarte do właściwego odbiorcy. W dwóch kartach dokumenty są dostępne, w jednej istnieje tylko wzmianka, w jednej brak informacji. To 50% kart z dokumentem, nie 50% rozpoznań. Nie przetwarzamy danych genetycznych osób, nie dobieramy testów ani leczenia.
 
+## 2.6.5. Stanowisko E — pytanie do konsultacji genetycznej a rozstrzygnięcie
+
+MedlinePlus Genetics [5] opisuje konsultację genetyczną jako formę dostarczania informacji oraz wsparcia przy podejmowaniu świadomych decyzji. Zespół specjalistyczny może wyjaśnić znaczenie danych klinicznych i rodzinnych. W przygotowywaniu dokumentacji szczególne znaczenie ma zachowanie pytania, z którym osoba lub rodzina zwraca się o pomoc. Nie jest ono równoznaczne z decyzją o wykonaniu testu. W pediatrii należy uwzględniać wiek dziecka, jego rozumienie sytuacji, godność i prywatność. Nie wyprowadzamy wniosków o jego przyszłości z relacji o krewnych ani nie naciskamy na ujawnianie danych.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG13 | Pytanie o konsultację zapisano jako zgodę na test. | Rozdziel pytanie i decyzję. |
+| RG14 | Termin spotkania nazwano ukończoną oceną. | Zachowaj status. |
+| RG15 | Opiekun zgłasza niepewność, a zapis zawiera pewne rozpoznanie. | Przywróć źródło i niewiadomą. |
+| RG16 | Zbierane są zbędne dane o krewnych. | Ogranicz do właściwego zakresu. |
+| RG17 | Opis specjalistycznej konsultacji nazwano zaleceniem dla każdego dziecka. | Nie przenoś automatycznie zastosowania. |
+| RG18 | Uczestnika proszono o przedstawienie prawdziwego raportu rodzinnego. | Użyj fikcyjnej karty. |
+
+**Warsztat:** opracuj modelową notę zawierającą zgłoszone pytanie, źródło, brakujące informacje i status dalszego kontaktu. W 10 kartach siedem opisuje pytanie, sześć status kontaktu, cztery oba pola. Kompletność obu 40%, co najmniej jednego 90%. To audyt dokumentacji, nie ocena genetyczna. Nie organizuj rzeczywistych badań ani nie ustalaj indywidualnego ryzyka.
+
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
@@ -76,5 +91,7 @@ W materiale MedlinePlus Genetics [4] rozróżniono wyniki dodatnie, ujemne i nie
 3. MedlinePlus Genetics. [How are genetic conditions diagnosed?](https://medlineplus.gov/genetics/understanding/consult/diagnosis/), EN, odczyt 31.12.2026.
 
 4. MedlinePlus Genetics. [What do the results of genetic tests mean?](https://medlineplus.gov/genetics/understanding/testing/interpretingresults/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja genetyczna otwarta.
+
+5. MedlinePlus Genetics. [What happens during a genetic consultation?](https://medlineplus.gov/genetics/understanding/consult/expectations/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury. Niezależna recenzja genetyczna otwarta.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
