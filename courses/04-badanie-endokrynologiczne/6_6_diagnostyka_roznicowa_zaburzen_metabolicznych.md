@@ -1184,3 +1184,22 @@ W warsztacie analizujemy wyłącznie wyniki opublikowanych badań i fikcyjne tab
 | MW6 | Brak danych o metodzie odniesienia pominięto w ocenie publikacji. | Oznaczyć brak; nie wnioskować o trafności bez właściwej podstawy. |
 
 Gdy w abstrakcyjnym modelu 100 rekordów należy do grupy bez badanego stanu, swoistość 35% oznacza 35 poprawnie ujemnych i 65 fałszywie dodatnich przy założonej mierze. Nie określa wartości predykcyjnej dodatniej bez dalszych danych. To rachunek dydaktyczny, nie rzeczywista prognoza kliniczna. [H5P: cztery pola opisu włóknienia](h5p/06_06_cztery_pola_opisu_wloknienia.h5p) · [rejestr](media/06_06_rejestr.md). Recenzja specjalisty i renderowanie Moodle otwarte.
+
+## 27. Pracownia: trafność względem histologii a przewidywanie odległych zdarzeń
+
+Metaanaliza danych indywidualnych [16] dotycząca NAFLD objęła 37 badań pierwotnych i 5735 osób. Autorzy oceniali nieinwazyjne wskaźniki i pomiary sztywności w odniesieniu do histologicznej oceny włóknienia. Inna metaanaliza [17], poświęcona rokowaniu, obejmowała dane 2518 osób z 25 badań, z obserwacją klinicznych zdarzeń w czasie. Oba projekty nie odpowiadają na to samo pytanie. Trafność względem określonej kategorii histologicznej nie jest automatycznie trafnością prognozowania przyszłego zdarzenia. W drugim przypadku należy ustalić definicję zdarzenia, horyzont, cenzorowanie i ewentualne inne czynniki. Zbiory mogą wykorzystywać częściowo wspólną literaturę, dlatego nie sumujemy ich liczebności jako niezależnych uczestników.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| MW7 | Wynik trafności histologicznej nazwano przewidywaniem odległych zdarzeń. | Rozdziel pytania badawcze. |
+| MW8 | Wspólne badania pierwotne policzono dwukrotnie. | Sprawdź pochodzenie danych. |
+| MW9 | Wynik z jednego czasu przypisano dowolnemu horyzontowi. | Zachowaj przedział obserwacji. |
+| MW10 | Histologię nazwano bezpośrednim pomiarem przyszłego zdarzenia. | Rozróżnij punkt odniesienia i wynik. |
+| MW11 | Metaanalizę nazwano bezpośrednią próbą terapii. | Ustal typ projektu. |
+| MW12 | Wskaźnik użyto do indywidualnej kwalifikacji kursanta. | Ogranicz ćwiczenie do fikcyjnych danych. |
+
+**Warsztat:** przygotuj dwa modelowe rejestry abstrakcyjnej cechy X. Pierwszy porównuje klasyfikację z opisem referencyjnym w jednym momencie; drugi dotyczy wystąpienia zdarzenia Y w ustalonym okresie. Napisz różne pytania badawcze i nie stosuj tych samych interpretacji parametrów bez sprawdzenia ich definicji. Nie obliczaj klinicznych wskaźników dla rzeczywistych osób, nie dobieraj progów ani leczenia.
+
+16. Diagnostic accuracy of non-invasive tests for advanced fibrosis in patients with NAFLD: an individual patient data meta-analysis. [PMID 34001645](https://pubmed.ncbi.nlm.nih.gov/34001645/). EN, odczyt 01.01.2027.
+
+17. Performance of non-invasive tests and histology for the prediction of clinical outcomes in patients with non-alcoholic fatty liver disease: an individual participant data meta-analysis. [PMID 37290471](https://pubmed.ncbi.nlm.nih.gov/37290471/). EN, odczyt 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Recenzja kliniczna otwarta.
