@@ -60,9 +60,24 @@ W klasyfikacji ICF [2,3] WHO ujmuje funkcjonowanie w związku z otoczeniem. Rozr
 
 **Warsztat:** Na kartach A i B ta sama fikcyjna czynność ma różne warunki organizacyjne. Opisz oddzielnie działanie, kontekst i brakujące informacje. W ośmiu modelowych kartach pięć wskazuje otoczenie, trzy pomoc, a dwie oba pola. Co najmniej jedno pole ma sześć kart (75%); oba pola 25%. Nie jest to poziom ograniczenia sprawności. Prowadzący ocenia kompletność i neutralność języka, a nie możliwość wykonania ruchu. Nie zbieramy wywiadów uczestników ani nie przeprowadzamy rzeczywistych testów.
 
+## 4.2. Stanowisko E. Dostosowanie informacji do potrzeb i możliwości
+
+NICE NG59, pkt 1.2.1 [4], dotyczy udzielania odpowiednio dostosowanych informacji i wsparcia osobom od 16. roku życia z bólem dolnej części pleców lub rwą kulszową. W dokumentacji ważna jest różnica między dostarczeniem informacji, jej zrozumieniem przez odbiorcę, możliwością zastosowania oraz wynikiem podjętego działania. Nie wolno uznać, że sama nierealizacja planu dowodzi niechęci. Może istnieć bariera organizacyjna, językowa lub związana z innym problemem zdrowotnym. Nie przenosimy zaleceń tej wytycznej na urazy, nowe nieocenione objawy i inne choroby bez właściwej oceny.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PS13 | Ulotkę wysłano, lecz nie ustalono, czy jest dostępna. | Rozdziel przekazanie i dostęp. |
+| PS14 | Trudność w dotarciu do miejsca spotkania nazwano brakiem starań. | Zachowaj zgłoszoną barierę. |
+| PS15 | Preferowaną formę kontaktu pominięto. | Uwzględnij warunki komunikacji. |
+| PS16 | Plan działania uznano za potwierdzone wykonanie. | Rozróżnij etapy. |
+| PS17 | Brak danych o wyniku wypełniono obietnicą poprawy. | Oznacz niewiadomą. |
+| PS18 | Nowe niepokojące objawy pominięto w imię realizacji wcześniejszego planu. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** opracuj dwa równoważne komunikaty organizacyjne: jeden w formie prostego tekstu, drugi w formie listy kolejnych punktów dotyczących umówionej fikcyjnej konsultacji. Partner odtwarza sens, a prowadzący ocenia zgodność informacji. Wskaż potencjalny problem z dostępnością, bez wnioskowania o zdrowiu osoby. Nie dobieraj ćwiczeń ruchowych, nie przeprowadzaj badań i nie zmieniaj terapii.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS12. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS18. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
@@ -70,3 +85,5 @@ W klasyfikacji ICF [2,3] WHO ujmuje funkcjonowanie w związku z otoczeniem. Rozr
 
 2. WHO. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). EN, odczyt 01.01.2027.
 3. WHO. [Towards a common language for functioning, disability and health: ICF beginners' guide](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kodów i kwalifikatorów.
+
+4. NICE. [NG59, 1.2.1](https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16sassessment-and-management-pdf-1837521693637#page=6). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń terapeutycznych.
