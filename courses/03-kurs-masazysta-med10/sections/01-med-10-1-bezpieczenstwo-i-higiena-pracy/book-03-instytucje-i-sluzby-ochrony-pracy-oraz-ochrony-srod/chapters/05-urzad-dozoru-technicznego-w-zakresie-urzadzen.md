@@ -184,9 +184,24 @@ Art. 37 ustawy o dozorze technicznym [11] określa zakres działania Urzędu Doz
 
 **Warsztat:** rozdziel sześć abstrakcyjnych kart na trzy grupy: informacja, czynność nadzoru, dokument rozstrzygający. Jeżeli karta nie pozwala określić rodzaju, przenieś ją do grupy „nieustalone” i dopisz pytanie o źródło. Nie twórz urzędowych formularzy ani nie podejmuj czynności przy urządzeniach.
 
+## 5I. Stanowisko L — opłata a potwierdzenie czynności dozoru
+
+Art. 34 ustawy o dozorze technicznym [12] określa zasady pobierania opłat za czynności jednostek dozoru, przewidując odrębność Wojskowego Dozoru Technicznego. Ustawa wskazuje podmioty, na rzecz których czynność jest wykonywana, oraz podstawę regulacji wysokości opłat. W dokumentacji zakładu należy oddzielić informacje o rozliczeniu od wyniku czynności technicznych i od właściwego rozstrzygnięcia dotyczącego urządzenia. Potwierdzenie uiszczenia opłaty nie świadczy automatycznie o dopuszczeniu eksploatacji. Dokładne stawki i właściwość jednostki trzeba ustalić według aktualnego prawa i danych urządzenia. Ćwiczenie nie dotyczy dokonywania płatności.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD55 | Potwierdzenie opłaty nazwano decyzją o eksploatacji. | Rozdziel funkcje dokumentów. |
+| UD56 | Dawne zestawienie stawek nazwano aktualnym. | Sprawdź datę i podstawę prawną. |
+| UD57 | Zaplanowaną czynność nazwano wykonaną. | Ustal status. |
+| UD58 | Informację o odbiorcy opłaty pominięto. | Wskaż niewiadomą. |
+| UD59 | Ogólny przepis uznano za rozliczenie konkretnego urządzenia. | Zachowaj zakres i kompetencje. |
+| UD60 | Kursant ma wystawić urzędowy dokument. | Użyj abstrakcyjnej karty szkoleniowej. |
+
+**Warsztat:** rozpoznaj w czterech neutralnych kartach odpowiednio plan, rozliczenie, informację o wyniku i brak rozstrzygnięcia. Ułóż je na osi czasu bez wymyślania brakujących zdarzeń. Nie przygotowuj rzeczywistych dokumentów, nie wpłacaj opłat i nie wykonuj kontroli technicznej.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD54. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD60. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -211,6 +226,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 10. Ustawa o dozorze technicznym, art. 32–33. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 11. Ustawa o dozorze technicznym, art. 37. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=21), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+12. Ustawa o dozorze technicznym, art. 34. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=20), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
