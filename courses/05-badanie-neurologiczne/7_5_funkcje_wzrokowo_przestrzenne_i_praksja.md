@@ -1439,3 +1439,20 @@ Nishida i wsp. (2021) [19] przeanalizowali ocenę zaniedbywania przestrzennego w
 | WP6 | Model dotyczy nagłego początku zaburzeń neurologicznych. | W sytuacji faktycznego zagrożenia natychmiast wezwać 112/999, nie czekać na test. |
 
 Samokontrola: zapisz różnicę między odsetkiem dodatnich wyników i czułością, a następnie opisz ograniczenia obu źródeł. [H5P: cztery pola opisu przestrzeni](h5p/07_05_cztery_pola_opisu_przestrzeni.h5p) zawiera klikalną planszę, cztery etapy, animację 3,2 s i trzy pytania ze specyficzną informacją zwrotną. Alternatywa tekstowa: metoda, mianownik, kontekst, granica wnioskowania. Współdzielony autorski szablon graficzny, pakiet do pilotażu Moodle, niezweryfikowane renderowanie i import. Odczyt źródła 28.12.2026.
+
+## 28. Pracownia interpretacji: właściwości psychometryczne i jakość dowodów
+
+W zaktualizowanym przeglądzie narzędzi oceny zaniedbywania przestrzennego u dorosłych po udarze [28] przeanalizowano 164 artykuły, obejmujące 12 463 osoby. Oceniano jakość metodologiczną badań i właściwości psychometryczne narzędzi. Autorzy nie znaleźli jednego narzędzia z dowodami wysokiej jakości zarówno dla trafności, jak i rzetelności. Jedenaście spełniało jednak minimalne kryteria dobrych właściwości w obu tych obszarach. Nie jest to sprzeczność: wartość oszacowania właściwości i pewność dowodów dotyczących tego oszacowania to odrębne kwestie. Rzetelny pomiar może być mało trafny dla innego celu lub kontekstu.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| WP7 | Powtarzalność wyniku uznano za dowód trafności. | Rozdziel właściwości. |
+| WP8 | Minimalne kryteria nazwano dowodem najwyższej jakości. | Oddziel wynik i pewność dowodu. |
+| WP9 | Liczbę artykułów nazwano liczbą narzędzi. | Zachowaj jednostkę. |
+| WP10 | Wniosek dotyczący dorosłych po udarze przeniesiono na dzieci. | Zachowaj populację. |
+| WP11 | Brak dowodu wysokiej jakości przedstawiono jako potwierdzony brak przydatności. | Nie utożsamiaj tych twierdzeń. |
+| WP12 | Ocena kart ma zastąpić test neurologiczny. | Pozostań przy analizie metodologicznej. |
+
+**Warsztat:** dwa fikcyjne urządzenia mierzą długość abstrakcyjnej linii; pierwsze za każdym razem podaje 12 cm, mimo że wzorzec ma 10 cm, drugie daje 9,9, 10,0 i 10,1 cm. Porównaj powtarzalność i bliskość wzorca. To analogia pomiarowa, nie walidacja sprawności lub percepcji. Nie reprodukuj testów neuropsychologicznych i nie oceniaj uczestników; przy faktycznym nagłym zagrożeniu wezwij 112/999.
+
+28. Identifying spatial neglect - an updated systematic review of the psychometric properties of assessment tools in adults post-stroke. [PMID 38727637](https://pubmed.ncbi.nlm.nih.gov/38727637/), EN, odczyt 01.01.2027, parafraza autorska; scenariusze syntetyczne. Niezależna recenzja neurologiczna i test Moodle otwarte.
