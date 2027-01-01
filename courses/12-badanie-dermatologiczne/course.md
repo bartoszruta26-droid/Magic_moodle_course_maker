@@ -336,6 +336,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 13.3.2. Testy punktowe
 - 13.3.3. Znaczenie kliniczne wyniku
 
+[Teoria](modul-13/13-03/rozdzial.md)
+
 ## Moduł 14. Badanie w różnych grupach pacjentów
 
 ### 14.1. Dziecko
