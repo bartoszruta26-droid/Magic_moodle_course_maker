@@ -141,6 +141,21 @@ W tabeli 2.1.1 raportu WHO 2026 [9] dla 2025 r. podano 8 631 754 zgłoszenia ł�
 
 **Warsztat:** różnica wynosi 8 631 754 − 8 376 174 = 255 580 zgłoszeń. Druga kategoria stanowi około 97,0% pierwszej. Nie oznacza to odsetka wykrytych zachorowań ani pokrycia zapadalności. Przygotuj tabelę zawierającą nazwę wskaźnika, rok, liczbę i definicję. Nie pobieraj próbek ani nie dokonuj zgłoszeń.
 
+## 5.4. Pracownia G — kompletność informacji o współwystępowaniu HIV
+
+W raporcie WHO [10], obejmującym dane za 2025 r., udokumentowany wynik HIV dotyczył 83% osób z nowo rozpoznaną gruźlicą. Raport odnotował 405 436 nowych zgłoszeń gruźlicy u osób żyjących z HIV: około 5,9% wśród 6,9 mln osób z gruźlicą, u których dostępny był wynik. Są to dwa odmienne wskaźniki: pokrycie informacją oraz udział określonego wyniku w podzbiorze. Brak wyniku nie pozwala określić statusu osoby. Dane pochodzą z systemów raportowania i nie mogą zastępować indywidualnej oceny. Nie odtwarzamy wykresu WHO ani nie gromadzimy danych medycznych.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TB19 | 83% przedstawiono jako odsetek dodatnich wyników. | To kompletność informacji według definicji WHO. |
+| TB20 | 5,9% odniesiono do wszystkich zgłoszonych osób. | Mianownikiem jest grupa z dostępnym wynikiem. |
+| TB21 | Brak wyniku przypisano do kategorii ujemnej. | Pozostawić status nieustalony. |
+| TB22 | Porównano okresy o różnych definicjach populacji. | Sprawdzić metryki serii i zakres. |
+| TB23 | Wskaźnik populacyjny przeniesiono na konkretną osobę. | Nie dokonywać takiej interpretacji. |
+| TB24 | Do lekcji dołączono listę rzeczywistych nazwisk. | Użyć tylko syntetycznych zestawień. |
+
+**Warsztat:** w fikcyjnej grupie 1000 zarejestrowanych przypadków dostępne są wyniki 800, z których 48 opisano jako dodatnie. Kompletność 800/1000 = 80%; udział w dostępnych wynikach 48/800 = 6%. Nie znamy statusu pozostałych 200. Wynik 48/1000 = 4,8% oznacza udokumentowane dodatnie wyniki względem całej fikcyjnej grupy, nie rzeczywisty odsetek współwystępowania. Przygotuj legendę wykresu z trzema kategoriami, bez ukrywania niewiadomych.
+
 ## 6. Kontrola wiedzy i kryteria oceny
 
 1. Czy dodatni IGRA potwierdza czynną gruźlicę? **Nie.**
@@ -166,5 +181,7 @@ Rubryka: wywiad i bezpieczeństwo 4 pkt, interpretacja badań 4 pkt, chronologia
 8. WHO GHO. [TB case notifications](https://www.who.int/data/gho/data/indicators/indicator-details/gho/tuberculosis---new-and-relapse-cases) i [TB incidence rate](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/incidence-of-tuberculosis-%28per-100-000-population-per-year%29). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 9. WHO. [Global tuberculosis report 2026, 2.1 Case notifications, tabela 2.1.1](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-1-case-notifications). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania tabeli raportu.
+
+10. WHO. [Global tuberculosis report 2026, 2.2 Diagnostic testing, HIV status](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-2-diagnostic-testing). EN, odczyt 01.01.2027, odsyłacz bez reprodukcji wykresów. 
 
 Źródła sprawdzono 24.12.2026. Niezależna recenzja kliniczna, aktualizacja lokalnych procedur i próba importu Moodle pozostają wymagane. Następny punkt programu: 6.5. Rak płuca.
