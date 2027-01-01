@@ -1112,3 +1112,20 @@ WHO w raporcie z 2025 r. [1–2] opisała udział 102 ze 194 państw członkowsk
 | NZ6 | Raport krajowy uznano za dowód skutecznej opieki jednostki. | Odróżnić poziom polityki od rzeczywistej dostępności i wyniku. |
 
 Samokontrola: wyjaśnij różnicę między populacją reprezentowaną, liczbą państw i grupą raportującą określony wskaźnik. [WHO – raport](https://www.who.int/publications/i/item/9789240116139), [komunikat ES](https://www.who.int/es/news-room/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care), [podsumowanie 2026](https://www.who.int/publications/i/item/B09657). Odczyt 28.12.2026, odsyłacze bez reprodukcji dokumentów. [H5P: cztery pola wskaźnika zasobów](h5p/15_04_cztery_pola_wskaznika_zasobow.h5p), klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; wspólny autorski szablon. Alternatywa tekstowa: jednostka, mianownik, brak danych, zakres. Test renderowania i import Moodle otwarte.
+
+## 29. Pracownia danych systemowych: liczba specjalistów a dostępność opieki
+
+W rejestrze metadanych Global Health Observatory WHO opisuje wskaźnik liczby neurologów na 100 tys. ludności w ramach obserwatorium demencji. Jego licznik obejmuje neurologów pracujących w systemie ogólnym lub specjalistycznym, w pełnym albo częściowym wymiarze, zgodnie z definicją źródła. Nie jest to automatycznie liczba pełnych etatów ani liczba dostępnych wizyt. Nie należy też mieszać tej kategorii ze wskaźnikiem całego personelu neurologicznego, który w dokumentach IGAP może łączyć inne specjalności. Zrozumienie jednostki i zakresu pomaga uczciwie przedstawiać ograniczenia organizacji opieki, bez tworzenia wniosków o konkretnej placówce na podstawie średniej krajowej.
+
+| Karta | Materiał do oceny | Klucz |
+|---|---|---|
+| NZ7 | 30 neurologów w populacji miliona osób. | 3 na 100 tys. ludności. |
+| NZ8 | Wskaźnik liczby osób nazwano liczbą pełnych etatów. | Rozróżnij osoby i nakład pracy. |
+| NZ9 | Średnią krajową opisano jako dostępność w każdym powiecie. | Nie przenoś agregatu na lokalną sieć usług. |
+| NZ10 | Wspólny wskaźnik neurologów i neurochirurgów nazwano liczbą neurologów. | Sprawdź kategorię zawodową. |
+| NZ11 | Brak odpowiedzi krajowej uznano za zero specjalistów. | Zachowaj status braku danych. |
+| NZ12 | Wskaźnik użyto do decyzji o pilności pomocy dla osoby. | Nie dokonuj takiej oceny na podstawie danych systemowych. |
+
+**Warsztat:** dwa wymyślone regiony: 10 specjalistów na 200 tys. mieszkańców oraz 30 na 1,5 mln. Otrzymujemy 5 oraz 2 na 100 tys. Łącznie 40/1,7 mln × 100 tys. ≈ 2,35, a nie 3,5, czyli nieważona średnia obu wskaźników. Podaj jednostkę, zakres kadry, rok i ograniczenia danych. Ćwiczenie nie dotyczy ustalania norm zatrudnienia lub priorytetów klinicznych.
+
+Źródło: WHO, [Dementia workforce: neurologists — metadane wskaźnika 5068](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/5068), EN, odczyt 01.01.2027, odsyłacz bez reprodukcji bazy. Przypadki syntetyczne. Zachowano H5P; niezależna recenzja neurologiczna i dydaktyczna otwarta.
