@@ -1151,3 +1151,20 @@ Poniższe źródła obejmują dokumenty Światowej Organizacji Zdrowia, publikac
 ---
 
 **Uwaga dotycząca stosowania bibliografii:** przed wykorzystaniem konkretnego testu, formularza lub procedury należy sprawdzić aktualną wersję, warunki licencyjne, lokalną walidację, wymagane kwalifikacje oraz przepisy obowiązujące w miejscu udzielania świadczeń. Materiały dotyczące kompetencji kulturowych nie zastępują standardów diagnostyki neurologicznej ani zasad postępowania w stanach nagłych.
+
+## Pracownia uzupełniająca: liczba konsultacji a liczba błędów przekładu
+
+Flores i wsp. [38] przeanalizowali nagrane rozmowy podczas 57 wizyt w dwóch pediatrycznych oddziałach ratunkowych w USA, w tym 20 z profesjonalnym tłumaczem, 27 z tłumaczeniem doraźnym oraz 10 bez tłumacza. W sumie odnotowano 1884 błędy przekładu, z których część oceniono jako potencjalnie istotne klinicznie. Udział błędów o potencjalnych konsekwencjach nie jest odsetkiem pacjentów, u których wystąpiła udokumentowana szkoda. Badanie nie dotyczyło wyłącznie neurologii ani wszystkich grup językowych. Przy komunikowaniu wyników należy rozróżnić jakość przekładu, rozumienie wypowiedzi i rzeczywiste zdarzenia zdrowotne. Celem jest zwiększenie dostępności, nie ocenianie pochodzenia lub kompetencji osoby na podstawie jej języka.
+
+| Karta | Modelowy materiał | Odpowiedź wzorcowa |
+|---|---|---|
+| MK1 | 1884 błędy opisano jako 1884 poszkodowane osoby. | Rozdziel jednostki. |
+| MK2 | Potencjalną konsekwencję uznano za udokumentowaną szkodę. | Zachowaj status oceny. |
+| MK3 | Wynik z pediatrii przedstawiono jako osobne badanie wszystkich pacjentów neurologicznych. | Wskaż granicę populacji. |
+| MK4 | Nie rozróżniono relacji tłumacza i wypowiedzi pacjenta. | Zachowaj źródło wiadomości. |
+| MK5 | Barierę językową nazwano zaburzeniem poznawczym. | Nie utożsamiaj komunikacji z rozpoznaniem. |
+| MK6 | W nagłym zagrożeniu oczekuje się na zakończenie ćwiczenia. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** opracuj neutralne fikcyjne wiersze z oznaczeniem liczby rozmów, uwag do przekładu oraz statusu ich weryfikacji. W grupie A 10 rozmów zawiera 20 uwag, w grupie B 15 rozmów zawiera 30. Oba ilorazy wynoszą 2 uwagi na rozmowę; nie opisują proporcji ludzi ze szkodą. Nie nagrywamy rzeczywistych osób, nie przeprowadzamy testów klinicznych ani nie interpretujemy indywidualnych wyników. Oceniana jest poprawność rozróżnienia danych.
+
+38. Flores G, Abreu M, Barone CP i wsp. Errors of medical interpretation and their potential clinical consequences: a comparison of professional versus ad hoc versus no interpreters. Ann Emerg Med. 2012;60(5):545–553. [PMID 22424655](https://pubmed.ncbi.nlm.nih.gov/22424655/), DOI 10.1016/j.annemergmed.2012.01.025. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
