@@ -65,7 +65,24 @@ flowchart TD
 
 Schemat dotyczy komunikacji i odczytu dokumentu, a nie wykonywania procedury higienicznej.
 
-[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD6. Pakiet content-only do pilotażu Moodle.
+[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD12. Pakiet content-only do pilotażu Moodle.
+
+## 4.1. Pracownia III — odczyt obowiązku, zakazu i braku konieczności
+
+W języku angielskim *must not* wyraża zakaz; *do not have to* oznacza brak obowiązku [3]. Nie są to konstrukcje wymienne. W dokumentacji higieny i BHP nadinterpretacja lub odwrócenie znaczenia może prowadzić do błędnej komunikacji. Karta charakterystyki (SDS), zgodnie z opisem ECHA [4], przekazuje informacje o właściwościach produktu, zagrożeniach i postępowaniu z substancją lub mieszaniną. Nie traktujemy SDS jako automatycznego dowodu dopuszczenia konkretnego zastosowania. Uczymy się czytać znaczenie dokumentu i rozpoznawać, kiedy konieczna jest dalsza weryfikacja.
+
+| Karta | Modelowe zdanie | Przekład i uwaga |
+|---|---|---|
+| SD7 | You must check the document. | Musisz sprawdzić dokument. |
+| SD8 | You must not use the unlabelled container. | Nie wolno używać nieoznaczonego pojemnika. |
+| SD9 | You do not have to print the sample card. | Nie musisz drukować karty szkoleniowej. |
+| SD10 | The current version must be verified. | Należy zweryfikować aktualną wersję. |
+| SD11 | You may ask the supervisor for clarification. | Możesz poprosić przełożonego o wyjaśnienie. |
+| SD12 | It is not clear whether this document applies. | Nie wiadomo, czy dokument ma zastosowanie. |
+
+**Warsztat:** przygotuj po jednym modelowym zdaniu o obowiązku, zakazie i braku konieczności, dotyczącym wyłącznie dokumentów szkoleniowych. Partner odtwarza sens po polsku, a następnie wskazuje, które słowo zmieniłoby zakaz w brak obowiązku. Nie konstruuj rzeczywistych instrukcji stosowania preparatów, nie mieszaj środków i nie podejmuj żadnych czynności chemicznych.
+
+**Dialog kontrolny:** „Do I have to attach the sample file?” — „No, you don't have to. But you must state its version.” Uczestnik ma wskazać odrębne obowiązki. Nie używa informacji o rzeczywistych klientach.
 
 ## 5. Ocena i informacja zwrotna
 
@@ -75,5 +92,8 @@ Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnien
 
 1. CDC. Cleaning and Disinfecting. [WASH](https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html). EN, zakres higieny środowiskowej, odczyt 01.01.2027.
 2. ECHA. Product-types. [EN](https://echa.europa.eu/en/regulations/biocidal-products-regulation/product-types), [PL](https://echa.europa.eu/pl/regulations/biocidal-products-regulation/product-types). Odczyt 01.01.2027.
+
+3. Cambridge Dictionary, English Grammar Today. [Must](https://dictionary.cambridge.org/grammar/british-grammar/must), EN, odczyt 01.01.2027. Autorskie przykłady.
+4. ECHA. [Extended safety data sheets](https://echa.europa.eu/safety-data-sheets), [PL](https://echa.europa.eu/pl/safety-data-sheets). Odczyt 01.01.2027. Parafraza autorska; bez reprodukowania kart charakterystyki.
 
 Materiały są parafrazą, dialogi i karty są autorskie. Cel 2500–3500 słów; recenzja BHP, językowa i test Moodle pozostają otwarte.
