@@ -147,6 +147,21 @@ W [Lumen fidei, 34](https://www.vatican.va/content/francesco/en/encyclicals/docu
 
 **Warsztat:** przygotuj krótką odpowiedź na fikcyjne pytanie o prawdę, wskazując źródło argumentu oraz jedno zagadnienie otwarte. Zaproponuj rozwiązanie wspólnego zadania, które nie wymaga przyjęcia jednolitej deklaracji. Nie naruszaj prywatności, nie wysyłaj wiadomości. H5P i konfiguracja ocen bez zmian; odczyt źródła 31.12.2026.
 
+## Pracownia końcowa IX. Pytanie o fakt a pytanie o sens
+
+W [Fides et ratio, nr 33](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) Jan Paweł II opisuje poszukiwanie prawdy jako wykraczające poza gromadzenie pojedynczych informacji ku pytaniu o sens ludzkiej egzystencji. W katolickiej perspektywie znaczenie mają również relacja zaufania i otwarcie rozumu na prawdę. W szkoleniu rozróżniamy pytania empiryczne, filozoficzne oraz teologiczne, nie przeciwstawiając sobie automatycznie tych porządków. Odpowiedź na pytanie o sens nie zastępuje sprawdzenia konkretnego faktu; sprawdzenie daty lub liczby również nie rozstrzyga wszystkich problemów egzystencjalnych. Uczestnik może analizować argument bez ujawniania osobistych przekonań.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| Z49 | Datę wydarzenia próbowano ustalić wyłącznie przez ocenę moralną. | Sprawdź źródło faktu. |
+| Z50 | Pytanie filozoficzne uznano za pomiar laboratoryjny. | Rozpoznaj rodzaj pytania. |
+| Z51 | Własną refleksję przedstawiono jako cytat z encykliki. | Oddziel komentarz i źródło. |
+| Z52 | Ustalenie jednej informacji nazwano pełnym wyjaśnieniem sensu. | Wskaż granice wniosku. |
+| Z53 | Uczestnik ma uzasadnić argument bez ujawniania osobistych doświadczeń. | Zapewnij równoważne zadanie fikcyjne. |
+| Z54 | Odmienny pogląd uznano za powód wykluczenia z grupy. | Zachowaj godność rozmówcy. |
+
+**Warsztat:** przygotuj trzy odrębne pytania o fikcyjną decyzję organizacyjną: o fakt, zasadę działania i sens celu. Wskaż, jakiego rodzaju źródło może pomóc w każdym z nich i czego jeszcze nie wiadomo. Nie wysyłaj wiadomości, nie oceniaj przekonań, nie zmieniaj reguł kursu. H5P bez zmian. Źródło PL, odczyt 01.01.2027.
+
 Po zakończeniu użyj przewidzianego w lekcji przycisku kończącego. Samo odczytanie tej strony nie potwierdza uzyskania oceny, ukończenia kursu ani przyznania ECTS. Właściwe warunki poda organizator po weryfikacji konfiguracji.
 
 Źródła odczytano 27–30.12.2026, EN/ES; linki bez reprodukcji.
