@@ -57,6 +57,23 @@ WHO w klasyfikacji ICF porządkuje informacje dotyczące funkcjonowania, włącz
 
 Źródło: WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania klasyfikacji i kodowania osób.
 
+## Stanowisko F. Liczba zgłoszonych trudności i ich znaczenie
+
+NICE NG222, punkty 1.2.6–1.2.7, opisuje potrzebę całościowej oceny podejrzenia depresji przez kompetentnego specjalistę, uwzględniającej przebieg, czas oraz wpływ na funkcjonowanie. Same liczby opisanych trudności nie określają stanu osoby. W internie istotne jest również zachowanie danych o współistniejących problemach zdrowotnych, zamiast automatycznego przypisywania ich emocjom. W ćwiczeniu nie wykonujemy oceny psychiatrycznej, nie stosujemy formularzy przesiewowych i nie wnioskujemy o ryzyku na podstawie liczby informacji.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP19 | Trzy wzmianki o tej samej trudności nazwano trzema niezależnymi trudnościami. | Rozdziel liczbę zapisów i ich treść. |
+| ZP20 | Pominięto czas podany w relacji. | Zachowaj chronologię. |
+| ZP21 | Wzmianka o dolegliwości fizycznej została usunięta. | Zachowaj odrębne informacje. |
+| ZP22 | Zgłoszenie emocji nazwano diagnozą. | Rozpoznaj rodzaj informacji. |
+| ZP23 | Niejasny zakres pomocy zastąpiono obietnicą terapii. | Ustal odpowiedzialnego odbiorcę. |
+| ZP24 | Osobie narzucono ujawnienie prywatnej historii. | Użyj wyłącznie fikcyjnej karty. |
+
+**Warsztat:** porównaj dwa fikcyjne opisy: pierwszy ma cztery wiersze z powtórzeniem informacji o tej samej czynności, drugi dwa wiersze dotyczące odrębnych czynności. Nie porównuj ich przez samą liczbę wierszy. Ustal, co można odczytać z treści, czego brakuje i które pytanie powinno zostać przekazane właściwemu odbiorcy. W razie rzeczywistego zagrożenia życia lub zdrowia nie opóźniaj właściwej pomocy. Nie diagnozuj uczestników i nie ustalaj leczenia.
+
+Źródło: NICE, [NG222, 1.2.6–1.2.7](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=10), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularzy i procedur.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP18. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP24. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
