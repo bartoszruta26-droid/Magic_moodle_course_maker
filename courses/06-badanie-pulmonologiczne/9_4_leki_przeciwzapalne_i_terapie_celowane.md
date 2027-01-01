@@ -134,6 +134,21 @@ Wechsler i wsp. [11] analizowali wyniki badań NAVIGATOR i DESTINATION, rozróż
 
 **Warsztat:** fikcyjna grupa A poprawia neutralny wynik o sześć punktów, grupa B o dwa. Nie wiadomo, czy obie osiągają poziom określonego celu i utrzymują go w następnym okresie. Zapisz osobno zmianę, poziom osiągnięty, czas i status obserwacji. Nie odtwarzaj kryteriów klinicznych ani nie interpretuj realnych danych. W razie rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
 
+## 6E. Pracownia I: zależność wyników od definicji punktu końcowego
+
+W pracy porównującej kryteria remisji klinicznej w ciężkiej astmie [12] oceniono dane 39 osób otrzymujących terapię biologiczną. W zależności od zastosowanej definicji wynik oznaczony jako remisja uzyskiwało 20–41% badanej grupy. Zgodność między zestawami kryteriów także była zróżnicowana. Przykład pokazuje, że odmienne definicje mogą prowadzić do odmiennej klasyfikacji tych samych danych, a niekoniecznie odzwierciedlać zmianę stanu osoby. Zakres procentów nie jest przedziałem ufności jednej estymacji, a wynik małej grupy nie stanowi gwarancji osiągnięcia celu w innej populacji. Nie odtwarzamy klinicznych kryteriów i nie kwalifikujemy do terapii.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TC25 | 20–41% przedstawiono jako przedział ufności. | Rozpoznaj zakres odmiennych definicji. |
+| TC26 | Zmienioną klasyfikację nazwano pogorszeniem stanu. | Sprawdź zmianę definicji. |
+| TC27 | Wynik małej grupy przeniesiono na wszystkich leczonych. | Zachowaj dobór uczestników. |
+| TC28 | Zgodność klasyfikacji nazwano skutecznością terapii. | Rozdziel miary. |
+| TC29 | Brak wskazania definicji uznano za nieistotny. | Odtwórz metrykę wyniku. |
+| TC30 | Publikacja ma posłużyć zmianie leczenia. | Nie podejmuj takiej decyzji. |
+
+**Warsztat:** w 20 fikcyjnych kartach neutralnych figur reguła A oznacza jako zgodne 12, reguła B osiem, a oba oznaczenia występują w siedmiu kartach. Udziały 60% i 40% nie są odsetkami poprawy. Jedynie siedem kart spełnia obie reguły. Oblicz i opisz denominatory oraz definicje, bez zastosowania kryteriów medycznych. 
+
 ## 7. Ocena
 
 Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka, ocena możliwych działań niepożądanych oraz przekaz do zespołu. Próg 8/10, niebezpieczna decyzja wymaga powtórzenia stacji. Nie sprawdzamy rzeczywistego podawania leków. Raport obejmuje także datę kolejnego przeglądu wyznaczoną przez lekarza.
@@ -155,5 +170,7 @@ Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka,
 10. Brightling CE, Caminati M, Llanos JP i wsp. Biomarkers and clinical outcomes after tezepelumab cessation: Extended follow-up from the 2-year DESTINATION study. Ann Allergy Asthma Immunol. 2024;133(3):310–317.e4. [PMID 38697286](https://pubmed.ncbi.nlm.nih.gov/38697286/), DOI 10.1016/j.anai.2024.04.031. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji zmiany leczenia.
 
 11. Wechsler ME i wsp. Clinical response and on-treatment clinical remission with tezepelumab in a broad population of patients with severe, uncontrolled asthma: results over 2 years from the NAVIGATOR and DESTINATION studies. Eur Respir J. 2024;64(6). [PMID 39326921](https://pubmed.ncbi.nlm.nih.gov/39326921/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11618813/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kryteriów i rekomendacji terapii.
+
+12. Comparison of clinical remission criteria for severe asthma patients receiving biologic therapy. [PMID 38199287](https://pubmed.ncbi.nlm.nih.gov/38199287/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kryteriów i rekomendacji terapii.
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
