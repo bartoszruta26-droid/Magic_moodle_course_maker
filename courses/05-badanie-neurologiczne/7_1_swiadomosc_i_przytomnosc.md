@@ -1607,3 +1607,22 @@ Druga stacja: oblicz brak wykrytej odpowiedzi w grupie z odpowiedzią behawioral
 - [PubMed – przegląd ostrego zaburzenia świadomości](https://pubmed.ncbi.nlm.nih.gov/39066639/)
 
 **Zasada końcowa:** świadomość pacjenta należy oceniać przez uważną obserwację, standaryzowane próby, poszanowanie ograniczeń komunikacyjnych i powtarzanie badania. Każda nowa zmiana poziomu czuwania jest objawem wymagającym wyjaśnienia, a nie etykietą diagnostyczną. Pacjent, który nie może mówić, poruszać się lub odpowiadać w typowy sposób, nadal zasługuje na bezpośrednie zwracanie się do niego, ochronę godności i poszukiwanie możliwego kanału kontaktu.
+
+## 28. Pracownia dokumentacyjna: zmienność reakcji oraz punkt odniesienia
+
+Wannez i wsp. [20] analizowali wyniki powtarzanych ocen u 123 dorosłych osób z przewlekłymi zaburzeniami świadomości. Porównywali kategorie uzyskane po określonej liczbie ocen z kategorią opartą na najwyższej ocenie behawioralnej z sześciu obserwacji w badaniu. Nie był to niezależny biologiczny pomiar całego doświadczenia świadomości. W innej retrospektywnej analizie [21] u 241 osób z przedłużającymi się zaburzeniami świadomości odnotowano znaczną zmienność obserwowanych zachowań. Zmiana odnotowanej reakcji nie musi oznaczać trwałej zmiany stanu. Dane z przewlekłych i przedłużających się zaburzeń świadomości nie są instrukcją rozpoznawania przyczyn nagłej utraty kontaktu. Nie wyprowadzamy indywidualnego rokowania i nie wykonujemy ocen przy użyciu skali w ramach pracowni.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SW7 | Punkt odniesienia z powtórzonych ocen nazwano niezależnym pomiarem biologicznym. | Zachowaj definicję odniesienia. |
+| SW8 | Zmienną odpowiedź uznano za trwałą zmianę świadomości. | Rozdziel obserwację i interpretację. |
+| SW9 | Kilka zapisów jednej osoby uznano za kilka osób. | Rozdziel jednostki. |
+| SW10 | Brak zapisu reakcji nazwano potwierdzonym brakiem reakcji. | Oznacz brak dokumentacji. |
+| SW11 | Dane z przewlekłej populacji przeniesiono na każdy stan nagły. | Wskaż ograniczenie. |
+| SW12 | W nagłym rzeczywistym zagrożeniu oczekuje się na powtórzenie ćwiczenia. | Natychmiast uzyskaj właściwą pomoc. |
+
+**Warsztat:** porównaj sześć modelowych zapisów abstrakcyjnego zdarzenia X: dwa zawierają opis obserwacji, trzy oznaczenie braku odnotowanego zdarzenia, jeden brak metryki. Nie wprowadzaj wspólnej kategorii dla wszystkich. Nie wywołuj bodźców, nie badaj uczestników ani nie ustalaj rokowania.
+
+20. Wannez S, Heine L, Thonnard M i wsp. The repetition of behavioral assessments in diagnosis of disorders of consciousness. Ann Neurol. 2017;81:883–889. [PMID 28543735](https://pubmed.ncbi.nlm.nih.gov/28543735/), DOI 10.1002/ana.24962.
+
+21. Behavioral Fluctuation in Disorders of Consciousness: A Retrospective Analysis. [PMID 40139629](https://pubmed.ncbi.nlm.nih.gov/40139629/), EN, odczyt obu 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania skali lub procedury. Recenzja kliniczna otwarta.
