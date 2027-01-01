@@ -65,7 +65,7 @@ flowchart TD
 
 Schemat dotyczy komunikacji i odczytu dokumentu, a nie wykonywania procedury higienicznej.
 
-[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD12. Pakiet content-only do pilotażu Moodle.
+[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD18. Pakiet content-only do pilotażu Moodle.
 
 ## 4.1. Pracownia III — odczyt obowiązku, zakazu i braku konieczności
 
@@ -84,6 +84,23 @@ W języku angielskim *must not* wyraża zakaz; *do not have to* oznacza brak obo
 
 **Dialog kontrolny:** „Do I have to attach the sample file?” — „No, you don't have to. But you must state its version.” Uczestnik ma wskazać odrębne obowiązki. Nie używa informacji o rzeczywistych klientach.
 
+## 4.2. Pracownia IV — strona bierna, wykonawca i stan dokumentacji
+
+W stronie biernej przedmiot działania staje się tematem zdania; wykonawcę można wskazać przez przyimek *by* albo pominąć [5,6]. W komunikacji zawodowej nie należy utożsamiać zdania oznaczającego konieczność weryfikacji z potwierdzeniem jej zakończenia. Wymagana czynność może pozostawać niewykonana; gotowy dokument może z kolei pozostawać nieprzekazany. Dobra notatka określa status, źródło i odpowiedzialność, gdy są znane. Poniższe przykłady odnoszą się wyłącznie do fikcyjnej dokumentacji, nie do procedur chemicznych.
+
+| Karta | Modelowe zdanie | Przekład i uwaga |
+|---|---|---|
+| SD13 | The label is checked by the supervisor. | Etykietę sprawdza przełożony; opis zwyczaju, nie potwierdzenie konkretnej czynności. |
+| SD14 | The sample document has been checked. | Dokument szkoleniowy został sprawdzony; wykonawca niewskazany. |
+| SD15 | The revision must be confirmed. | Wersję należy potwierdzić; nie oznacza wykonania. |
+| SD16 | The old card was replaced yesterday. | Starą kartę wymieniono wczoraj; określony moment. |
+| SD17 | The new file has not been received yet. | Nowego pliku jeszcze nie otrzymano. |
+| SD18 | The responsible person has not been identified. | Nie ustalono osoby odpowiedzialnej. |
+
+**Warsztat:** zamień zdanie „Anna checks the sample label” na stronę bierną: „The sample label is checked by Anna.” Następnie zmień sens na czynność jeszcze niewykonaną: „The sample label has not been checked yet.” Uzasadnij różnicę. 
+
+**Dialog:** „Has the revised document been received?” — „Not yet. The request was sent this morning, but receipt has not been confirmed.” Wskaż plan, faktycznie wysłane zapytanie i niewiadomą. Nie wykorzystuj realnych danych, kart charakterystyki ani preparatów.
+
 ## 5. Ocena i informacja zwrotna
 
 Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnienie przeznaczenia, 2 za odczyt brakujących informacji, 2 za czytelne pytania, 2 za bezpieczną komunikację statusu. Błąd krytyczny: zalecenie stosowania środka na skórze wyłącznie dlatego, że ma nazwę *sanitizer* lub *disinfectant*, wbrew nieznanemu przeznaczeniu. Powtórz zadanie z inną makietą etykiety.
@@ -95,5 +112,8 @@ Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnien
 
 3. Cambridge Dictionary, English Grammar Today. [Must](https://dictionary.cambridge.org/grammar/british-grammar/must), EN, odczyt 01.01.2027. Autorskie przykłady.
 4. ECHA. [Extended safety data sheets](https://echa.europa.eu/safety-data-sheets), [PL](https://echa.europa.eu/pl/safety-data-sheets). Odczyt 01.01.2027. Parafraza autorska; bez reprodukowania kart charakterystyki.
+
+5. Cambridge Dictionary, English Grammar Today. [Passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives), EN, odczyt 01.01.2027. Autorskie przykłady.
+6. Cambridge Dictionary, English Grammar Today. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms), EN, odczyt 01.01.2027. Autorskie przykłady.
 
 Materiały są parafrazą, dialogi i karty są autorskie. Cel 2500–3500 słów; recenzja BHP, językowa i test Moodle pozostają otwarte.
