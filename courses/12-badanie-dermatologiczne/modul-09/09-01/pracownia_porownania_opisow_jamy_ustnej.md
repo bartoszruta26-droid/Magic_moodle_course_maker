@@ -149,9 +149,24 @@ Shamloo i wsp. [8] analizowali retrospektywnie 7901 przypadków zmian tkanek mi�
 
 **Warsztat:** dwa modelowe archiwa neutralnych figur: 80/100 zgodnych w okresie A i 180/300 w B. Łącznie 260/400 = 65%, a średnia prostego uśrednienia (80% + 60%)/2 = 70%. Wyjaśnij różnicę w ważeniu i wskaż, dlaczego nawet poprawne obliczenie nie uzasadnia połączenia nieporównywalnych kategorii. Pracuj wyłącznie na fikcyjnych danych, bez oględzin i fotografowania ludzi.
 
+## Stanowisko K. Zgodność obserwowana a zgodność uwzględniająca rozkład kategorii
+
+W wieloośrodkowej analizie retrospektywnej Faria i wsp. [9], obejmującej 20 005 przypadków z czterech brazylijskich uczelni, zgodność rozpoznań klinicznych i histopatologicznych wyniosła 67,8%, natomiast współczynnik kappa 0,23. Miary nie są równoważne: kappa uwzględnia zgodność oczekiwaną na podstawie rozkładów kategorii. Zróżnicowanie między kategoriami i placówkami wymaga odrębnego opisania. Nie interpretujemy wyniku zbiorowego jako prawdopodobieństwa poprawnej oceny konkretnej zmiany. Pracownia analizuje wyłącznie neutralne kategorie i dane syntetyczne.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU49 | Kappa 0,23 została nazwana 23% zgodnych opisów. | Rozdziel miary. |
+| JU50 | Wynik ogólny przypisano każdej kategorii. | Sprawdź podgrupy. |
+| JU51 | Zgodność dwóch opisów uznano za dowód ich bezwzględnej trafności. | Rozpoznaj cel porównania. |
+| JU52 | Wieloośrodkowy dobór uznano za pełną reprezentację kraju. | Zachowaj zakres próby. |
+| JU53 | Rozbieżność opisów przypisano automatycznie winie osoby. | Wskaż ograniczenia badania. |
+| JU54 | Karta ma przesądzić o rozpoznaniu zmiany u kursanta. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** w modelowych 100 parach neutralnych symboli zgodność wynosi 80%, a zgodność oczekiwana z rozkładów kategorii wynosi 50%. Kappa = (0,80 − 0,50)/(1 − 0,50) = 0,60. Inny rozkład kategorii może zmienić kappa przy tym samym odsetku zgodności. Nie stosuj tych liczb do decyzji medycznych. Do publikacji [9] istnieją komentarz i odpowiedź autorów; przed wykorzystaniem w analizie klinicznej należy je również uwzględnić.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU48. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU54. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -170,5 +185,7 @@ Shamloo i wsp. [8] analizowali retrospektywnie 7901 przypadków zmian tkanek mi�
 7. Sindi AM, Aljohani K. Agreement Between Clinical and Histopathological Diagnoses of Oral and Maxillofacial Lesions and Influencing Factors: A Five-Year Retrospective Study. Clin Cosmet Investig Dent. 2024;16:273–282. [PMID 39220270](https://pubmed.ncbi.nlm.nih.gov/39220270/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11366236/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
 
 8. Shamloo N, Afzali Z, Rezaeianjam M, Khanlari Goodarzi M. Evaluating the Harmony Between Clinical Observations and Pathological Findings in Oral Soft Tissue Lesions: A Two-Decade Retrospective Study of Diagnostic Consistency. J Maxillofac Oral Surg. 2025;24:24–29. [PMID 39902451](https://pubmed.ncbi.nlm.nih.gov/39902451/), DOI 10.1007/s12663-025-02447-x. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania tabel.
+
+9. Faria CAB i wsp. Agreement between clinical and histopathological diagnoses of oral-maxillofacial lesions: a multicenter study. Oral Surg Oral Med Oral Pathol Oral Radiol. 2026;141(6):832–840. [PMID 41654415](https://pubmed.ncbi.nlm.nih.gov/41654415/), DOI 10.1016/j.oooo.2025.12.006. Powiązana korespondencja: [PMID 42562754](https://pubmed.ncbi.nlm.nih.gov/42562754/) i [PMID 42502020](https://pubmed.ncbi.nlm.nih.gov/42502020/). EN, odczyt 01.01.2027, odsyłacze bez reprodukcji tabel.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
