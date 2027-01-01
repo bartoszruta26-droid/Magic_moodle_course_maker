@@ -56,7 +56,7 @@ Katechizm Kościoła Katolickiego w nr 2488–2492 [1] odróżnia szacunek dla p
 
 Wybierz kartę albo wymyśl własny bezpieczny przykład, bez rozpowszechniania danych innych osób. W co najmniej 150 słowach przedstaw sytuację, własne rozumowanie, uzasadnienie oraz jedno pytanie otwarte. W dwóch komentarzach wskaż, co rozumiesz z argumentu rozmówcy, z czym się zgadzasz lub nie zgadzasz i dlaczego. Nie przypisuj mu poglądów, których nie wyraził. W przypadku niepewności co do faktu poproś o źródło. Nie wymagamy osobistych zwierzeń, ujawniania historii rodzinnej, zdrowotnej ani przekonań religijnych. Forum nie jest z definicji publiczne: dostęp zależy od konfiguracji i ról Moodle.
 
-[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD30. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
+[H5P: cztery pola dialogu o prawdzie](h5p/cztery_pola_dialogu.h5p) — cztery klikalne pola, wybór etapów, animacja GIF, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: PD1–PD42. To dobrowolny materiał przygotowawczy, nie dodatkowe kryterium zaliczenia. Pakiet content-only wymaga sprawdzenia bibliotek, renderowania oraz dostępności w Moodle.
 
 ## Pracownia II: weryfikacja wiadomości i odpowiedzialna korekta
 
@@ -134,6 +134,21 @@ We *Fratelli tutti* 215–217 [7] Franciszek odróżnia budowanie wspólnoty uwz
 
 **Próba odpowiedzi:** „Mamy dwa sposoby rozwiązania modelowej trudności. Ustalmy, jakie przesłanki nas łączą i czy ktoś miał utrudniony dostęp do materiału. To, na co się nie zgadzamy, zapiszmy jako pytanie otwarte”. Przygotuj drugi wariant wyraźnie wskazujący granicę współpracy. Nie zmieniamy wymogów forum, nie prowadzimy realnej mediacji i nie wymagamy deklaracji poglądów.
 
+## Pracownia VII: uznanie odmienności i rzeczywista dostępność dialogu
+
+We *Fratelli tutti* 218–219 [8] Franciszek wskazuje, że uznanie drugiego człowieka i jego odmienności jest warunkiem rzeczywistego porozumienia społecznego. Krytykuje sytuacje, w których interes silniejszej grupy przesłania prawa innych oraz w których dobre propozycje nie docierają do odbiorców z powodu różnic kulturowych. W modelowym forum należy zatem rozważyć nie tylko poprawność argumentu, ale i to, czy przedstawiono go zrozumiale i czy zainteresowani mogą odpowiedzieć. Szacunek dla człowieka nie oznacza uznania za prawdziwe wszystkich twierdzeń ani obowiązku rozmowy w sytuacji zagrożenia.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD37 | Grupa odrzuca poprawne pytanie przez sposób wypowiedzi. | Oddziel treść od formy; poproś o doprecyzowanie. |
+| PD38 | Przyjęto, że wszyscy znają specjalistyczny termin. | Dodaj zrozumiałe objaśnienie. |
+| PD39 | Różnicę językową nazwano sprzeciwem wobec celu. | Sprawdź zrozumienie, nie przypisuj intencji. |
+| PD40 | Wygoda organizatorów przesądziła o dostępie do materiału. | Rozważ równoważny format. |
+| PD41 | Szacunek dla osoby utożsamiono z akceptacją jej tezy. | Zachowaj możliwość uzasadnionej krytyki. |
+| PD42 | Uczestnika przymusza się do kontaktu z osobą krzywdzącą. | Nie zastępuj ochrony przymusowym dialogiem. |
+
+**Próba odpowiedzi:** wybierz abstrakcyjne zadanie forum i napisz je w dwóch wersjach językowych: specjalistycznej i przystępnej, bez zmiany tezy. Porównaj znaczenie przesłanek i dodaj pytanie sprawdzające zrozumienie. Nie wymagamy osobistych deklaracji ani nie zmieniamy warunków zaliczenia.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
@@ -148,6 +163,8 @@ We *Fratelli tutti* 215–217 [7] Franciszek odróżnia budowanie wspólnoty uwz
 6. KKK 2477–2478. [Offenses Against Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), EN; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 7. Franciszek. [Fratelli tutti, 215–217](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
+
+8. Franciszek. [Fratelli tutti, 218–219](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
