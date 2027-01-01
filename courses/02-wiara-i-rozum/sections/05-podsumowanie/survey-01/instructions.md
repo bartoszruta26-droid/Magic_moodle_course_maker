@@ -309,6 +309,21 @@ WCAG 2.2, kryteria 2.4.7 oraz 2.4.11 [23], rozróżniają widoczne oznaczenie fo
 
 **Warsztat:** opracuj modelową tabelę odbioru nawigacji z klawiatury: element, oczekiwane oznaczenie, widoczność kontrolki i wynik próby. Przed importem pola wyniku pozostaw niezweryfikowane. Nie przesyłaj prawdziwych odpowiedzi, nie zmieniaj ustawień ankiety, ocen ani reguł zaliczenia. H5P pozostaje powiązany.
 
+## 20. Stacja M — możliwość opuszczenia komponentu z klawiatury
+
+W3C WCAG 2.2, kryterium 2.1.2 [24], dotyczy możliwości wyjścia fokusu z komponentu obsługiwanego klawiaturą przy użyciu tej samej formy dostępu. Jeżeli potrzebny jest nietypowy sposób wyjścia, użytkownik powinien otrzymać odpowiednią informację. W ankiecie Moodle należy później sprawdzić zarówno sam formularz, jak i osadzone elementy H5P. Dialog modalny może czasowo ograniczać poruszanie się do swojego wnętrza, ale musi umożliwiać jego opuszczenie z klawiatury. Samo działanie przy użyciu myszy nie potwierdza dostępności. Poniższe karty stanowią plan odbioru, nie wyniki rzeczywistych prób.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF49 | Tabulator wchodzi do komponentu, lecz nie pozwala go opuścić. | Sprawdź mechanizm wyjścia. |
+| QF50 | Przycisk zamknięcia działa tylko myszą. | Zaplanuj obsługę klawiaturą. |
+| QF51 | Nietypowy skrót wyjścia nie został opisany. | Dodaj dostępną instrukcję. |
+| QF52 | Zamknięcie dialogu nie pozwala kontynuować nawigacji. | Sprawdź powrót fokusu. |
+| QF53 | Element osadzony pominięto w planie testu. | Uwzględnij całą stronę. |
+| QF54 | Przeczytanie wymagań nazwano potwierdzeniem zgodności. | Rozdziel plan i wykonanie. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze planu odbioru: wejście, nawigacja, wyjście i kontynuacja pracy. Podaj oczekiwaną obserwację oraz pole wyniku, pozostawione jako „nie sprawdzono”. Nie wykonuj rzeczywistej ankiety ani nie wysyłaj odpowiedzi. H5P i konfiguracja oceniania bez zmian.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -346,5 +361,7 @@ WCAG 2.2, kryteria 2.4.7 oraz 2.4.11 [23], rozróżniają widoczne oznaczenie fo
 22. W3C WAI. [Understanding SC 2.4.3: Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
 
 23. W3C WAI. [Understanding SC 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html), [Understanding SC 2.4.11: Focus Not Obscured (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
+
+24. W3C WAI. [Understanding SC 2.1.2: No Keyboard Trap](https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
 
 Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
