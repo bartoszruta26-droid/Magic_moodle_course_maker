@@ -45,10 +45,28 @@ Prowadzący wybiera fikcyjny komunikat „w tej sytuacji trudno mi wykonywać co
 
 W modelowych 20 kartach 14 wskazuje źródło wypowiedzi, 12 warunki, a 8 oba pola. Co najmniej jedno pole jest obecne w 18 kartach (90%), oba w ośmiu (40%), żadne w dwóch (10%). To wskaźnik kompletności dokumentacji, nie miara psychologicznego ryzyka. Przygotuj notę dla fikcyjnego zespołu zawierającą źródło, czas, czynność i granicę. Porównaj ją z alternatywnym opisem, który błędnie przypisuje przyczynę dolegliwości. Nie oceniaj zdrowia kursantów, nie interpretuj rzeczywistych skal ani nie dobieraj leczenia.
 
+## 4.1. Stanowisko D. Możliwość wykonania czynności i rzeczywiste funkcjonowanie
+
+W klasyfikacji ICF [2,3] WHO ujmuje funkcjonowanie w związku z otoczeniem. Rozróżnienie między możliwością wykonania zadania w określonych, ujednoliconych warunkach (*capacity*) a działaniem w zwykłym środowisku (*performance*) pomaga uporządkować informacje bez przypisywania osobie winy za trudności. Współpraca, dostępność transportu, sposób organizacji pracy i nastawienie otoczenia mogą wspierać albo utrudniać funkcjonowanie. Nie jest to jednak automatyczny dowód konkretnej przyczyny. W pracowni nie mierzymy zdolności uczestników ani nie stosujemy kodów ICF w indywidualnej ocenie.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PS7 | Jednorazową czynność w dostępnym pomieszczeniu utożsamiono z funkcjonowaniem w każdym miejscu. | Zachowaj kontekst. |
+| PS8 | Zmianę codziennego funkcjonowania nazwano dowodem zmiany anatomii. | Oddziel obserwację i wyjaśnienie. |
+| PS9 | Wsparcie drugiej osoby pominięto w opisie zadania. | Zapisz warunki i źródło. |
+| PS10 | Brak informacji o transporcie nazwano brakiem przeszkód. | Oznacz nieustalone dane. |
+| PS11 | Zmianę dostępności otoczenia uznano za zmianę zdolności w ujednoliconym środowisku. | Rozróżnij poziomy. |
+| PS12 | Z opisu karty wyprowadzono ocenę zdrowia kursanta. | Zachowaj fikcyjny charakter. |
+
+**Warsztat:** Na kartach A i B ta sama fikcyjna czynność ma różne warunki organizacyjne. Opisz oddzielnie działanie, kontekst i brakujące informacje. W ośmiu modelowych kartach pięć wskazuje otoczenie, trzy pomoc, a dwie oba pola. Co najmniej jedno pole ma sześć kart (75%); oba pola 25%. Nie jest to poziom ograniczenia sprawności. Prowadzący ocenia kompletność i neutralność języka, a nie możliwość wykonania ruchu. Nie zbieramy wywiadów uczestników ani nie przeprowadzamy rzeczywistych testów.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS6. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS12. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
 1. World Health Organization. [WHO guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings](https://www.who.int/publications/i/item/9789240081789), 2023; [komunikat WHO](https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur. Recenzja kliniczna otwarta.
+
+2. WHO. [International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health). EN, odczyt 01.01.2027.
+3. WHO. [Towards a common language for functioning, disability and health: ICF beginners' guide](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kodów i kwalifikatorów.
