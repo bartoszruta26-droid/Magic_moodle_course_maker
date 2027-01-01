@@ -74,6 +74,23 @@ NICE NG222, punkty 1.2.6–1.2.7, opisuje potrzebę całościowej oceny podejrze
 
 Źródło: NICE, [NG222, 1.2.6–1.2.7](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=10), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularzy i procedur.
 
+## Stanowisko G. Dostęp do komunikacji a zakres oceny
+
+NICE NG222, pkt 1.2.5, omawia potrzebę dostosowania sposobu kontaktu z osobą, u której rozważa się depresję, jeżeli istnieją trudności językowe lub komunikacyjne. Może być potrzebny odpowiednio dobrany tłumacz albo komunikacja wspomagająca. Dodatkowe informacje od bliskich lub opiekunów nie zastępują automatycznie wypowiedzi osoby. W realnej opiece trzeba uwzględnić jej preferencje, poufność i właściwe zasady udostępniania informacji. W pracowni nie przeprowadzamy wywiadu klinicznego i nie dobieramy narzędzi diagnostycznych; analizujemy wyłącznie warunki powstania opisów.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP25 | Brak odpowiedzi na pytanie w niedostępnym formacie uznano za brak trudności. | Rozdziel dostęp i treść. |
+| ZP26 | Wypowiedź osoby zastąpiono opinią innego rozmówcy. | Zachowaj źródło każdej wypowiedzi. |
+| ZP27 | Brak tłumaczenia uznano za dowód braku współpracy. | Opisz barierę, nie przypisuj intencji. |
+| ZP28 | Dwie wersje zapisu nie podają zastosowanego sposobu kontaktu. | Wskaż brak metadanych. |
+| ZP29 | Modelowy rozmówca wybiera odpowiedź pisemną. | Uwzględnij formę bez wymuszania zwierzeń. |
+| ZP30 | Nagłe zagrożenie ma czekać na uzupełnienie karty. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj dwa warianty neutralnego komunikatu, krótki ustny i pisemny, dotyczące fikcyjnej organizacji spotkania. Sprawdź równoważność przekazywanych faktów. W 10 kartach sześć wskazuje preferowaną formę kontaktu, cztery źródło wypowiedzi, trzy oba pola. Oba ma 30%, co najmniej jedno 70%. To wskaźnik dokumentacji, nie miara zdrowia. Nie proś uczestników o osobiste historie.
+
+Źródło: NICE, [NG222, 1.2.5](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=9), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania narzędzi i procedur.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP24. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP30. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
