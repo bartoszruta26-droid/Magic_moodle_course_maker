@@ -1,6 +1,6 @@
 # 14.2. Ciąża
 
-[Spis treści kursu](../../course.md) · [Poprzedni rozdział – dziecko](../14-01/rozdzial.md) · [Następny rozdział – senior i pacjent zależny](../14-03/rozdzial.md)
+[Spis treści kursu](../../course.md) · [Poprzedni rozdział – dziecko](../14-01/rozdzial.md)
 
 ## Cel i zakres
 
