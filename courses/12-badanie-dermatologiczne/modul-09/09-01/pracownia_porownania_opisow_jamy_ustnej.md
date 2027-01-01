@@ -89,9 +89,24 @@ W brazylijskim badaniu Mendez i wsp. [4] odszukano dane dotyczące 8168 materia�
 
 **Warsztat:** 5368/8168 ≈ 65,7% liczbowego stosunku włączonych przypadków do zebranych rekordów materiału; nie jest to odsetek poprawnych diagnoz ani osób z określoną zmianą. Zapisz jednostki, zakres selekcji i rodzaj porównania. Nie wykonuj oględzin, nie fotografuj uczestników i nie dobieraj leczenia.
 
+## Stanowisko G. Zgodność całkowita i zgodność po doprecyzowaniu
+
+Keshwar i wsp. [5] przeanalizowali retrospektywnie 338 formularzy kierowanych do pracowni patologii stomatologicznej w Nepalu. W 243 formularzach stwierdzili całkowitą zgodność opisu rozpoznania z raportem histopatologicznym, a w 20 zgodność uzyskano dopiero po doprecyzowaniu kategorii rozpoznania klinicznego. Te dwie sytuacje należy odróżniać: późniejsze uściślenie nie powinno być przedstawiane jako pierwotna całkowita zgodność. Autorzy oceniali również kompletność skierowań. Związek między danymi formularza i wynikiem raportu nie dowodzi samodzielnie relacji przyczynowej. Pracownia nie służy kwalifikowaniu do badania ani ocenie rzeczywistej zmiany.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU25 | Doprecyzowany opis nazwano pierwotnym zapisem. | Zachowaj wersje i kolejność. |
+| JU26 | 243 formularze uznano za 243 niezależnych lekarzy. | Rozdziel jednostki. |
+| JU27 | Ogólną zgodność uznano za czułość każdej kategorii. | Sprawdź definicję. |
+| JU28 | Związek statystyczny nazwano potwierdzoną przyczyną. | Wskaż ograniczenie projektu. |
+| JU29 | Brak dokumentu zastąpiono domysłem. | Zachowaj niewiadomą. |
+| JU30 | Zdjęcie szkoleniowe wykorzystano do rozpoznania u uczestnika. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** 243/338 ≈ 71,9% i 20/338 ≈ 5,9% opisują dwa różne statusy zgodności formularzy w badaniu. Nie są odsetkami rozpoznań w populacji ogólnej. Przygotuj fikcyjną metrykę wersji, chronologii, rodzaju zgodności i ograniczenia. Nie wykonuj oględzin, zdjęć uczestników, pobierania materiału ani dobierania leczenia.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU24. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU30. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -102,5 +117,7 @@ W brazylijskim badaniu Mendez i wsp. [4] odszukano dane dotyczące 8168 materia�
 3. Patel KJ, De Silva HL, Tong DC, Love RM. Concordance between clinical and histopathologic diagnoses of oral mucosal lesions. J Oral Maxillofac Surg. 2011;69:125–133. [PMID 20971541](https://pubmed.ncbi.nlm.nih.gov/20971541/), DOI 10.1016/j.joms.2010.07.075. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne.
 
 4. Mendez M, Haas AN, Rados PV, Sant'ana Filho M, Carrard VC. Agreement between clinical and histopathologic diagnoses and completeness of oral biopsy forms. Braz Oral Res. 2016;30:e94. [PMID 27556681](https://pubmed.ncbi.nlm.nih.gov/27556681/), DOI 10.1590/1807-3107BOR-2016.vol30.0094. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
+5. Keshwar S, Jain N, Raut T i wsp. A Retrospective Analysis of Concordance Between Clinical and Histopathologic Diagnoses and Completeness of Oral Biopsy Forms at a Tertiary Dental Hospital in Eastern Nepal. Int J Dent. 2024;2024:2528353. [PMID 39391532](https://pubmed.ncbi.nlm.nih.gov/39391532/), DOI 10.1155/2024/2528353. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularzy.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
