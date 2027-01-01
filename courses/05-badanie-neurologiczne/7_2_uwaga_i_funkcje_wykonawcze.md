@@ -1394,7 +1394,22 @@ W odrębnym badaniu Suchy i wsp. [26] porównano MSET i D-KEFS u 93 dorosłych w
 
 W stacji rachunkowej uczestnik oblicza 19/32 ≈ 59,4%, 13/32 ≈ 40,6%. Są to udziały artykułów stosujących odmienne rodzaje dowodu, nie odsetki prawidłowych rozpoznań. Formułuje jedno pytanie o populację, drugie o metodę pomiaru i trzecie o zakres przewidywanego wyniku. Przygotowuje neutralny opis dwóch fikcyjnych rekordów bez orzekania o zdrowiu osoby.
 
-[H5P: cztery pola trafności](h5p/07_02_cztery_pola_trafnosci.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tekstowa: tabela TF1–TF6. Pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu neurologicznego i neuropsychologicznego.
+[H5P: cztery pola trafności](h5p/07_02_cztery_pola_trafnosci.h5p) — numerowana plansza z hotspotami, cztery wybierane etapy, autorski GIF 3,2 s bez zapętlenia, trzy zadania z wyjaśnieniami. Wspólny abstrakcyjny schemat graficzny, opisy dla tematu; alternatywa tekstowa: tabela TF1–TF12. Pakiet content-only, renderowanie i import otwarte. Uzupełnienie do niezależnego przeglądu neurologicznego i neuropsychologicznego.
+
+### 23.2. Pracownia porównania metod: związek między pomiarami a ich wymienność
+
+Toplak, West i Stanovich [27] przeanalizowali 20 badań dotyczących relacji pomiędzy wynikami zadań wykonaniowych i ocenami codziennych funkcji wykonawczych. Uwzględniono próby dzieci i dorosłych, kliniczne i niekliniczne. Spośród 286 raportowanych korelacji 68 osiągnęło istotność statystyczną; mediana współczynników wynosiła 0,19. Liczba korelacji nie jest liczbą osób. Autorzy wskazali, że te dwa rodzaje pomiarów mogą ujmować odmienne poziomy funkcjonowania. Nie oznacza to automatycznie, że jeden rodzaj pomiaru jest bardziej trafny dla każdego celu. W badaniu z udziałem 136 dzieci w wieku 8–13 lat [28] wykazano również umiarkowanie słaby związek między metodami, a obie wnosiły informacje związane z osiągnięciami szkolnymi. Przenoszenie wyników na dorosłych lub inne cele wymaga odrębnych danych.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| TF7 | 286 korelacji opisano jako 286 pacjentów. | Rozdziel jednostki. |
+| TF8 | Odsetek istotnych korelacji uznano za czułość diagnostyczną. | Zidentyfikuj przedmiot analizy. |
+| TF9 | Medianę 0,19 opisano jako 19% zgodności indywidualnych wyników. | Rozróżnij korelację i zgodność. |
+| TF10 | Słaby związek automatycznie dyskwalifikuje jedną metodę. | Sprawdź cel i odrębne dowody trafności. |
+| TF11 | Wyniki szkolne u dzieci rozszerzono na każdą aktywność u dorosłych. | Zachowaj populację i wynik odniesienia. |
+| TF12 | Rozbieżne opisy uznano za dowód niewiarygodności osoby. | Zapisz źródła, warunki i ograniczenia bez osądu. |
+
+**Warsztat:** 68/286 ≈ 23,8% raportowanych korelacji było istotnych statystycznie. Nie interpretuj pozostałych 218 jako dowodu zerowego związku. Sporządź metrykę zawierającą rodzaj pomiaru, populację, miarę związku i granicę wniosku. Zastosuj ją do dwóch fikcyjnych rekordów o odmiennym kontekście. Nie reprodukuj skal, nie testuj kursantów ani nie oceniaj stanu zdrowia.
 
 ## 24. Bibliografia i materiały źródłowe
 
@@ -1459,6 +1474,10 @@ W stacji rachunkowej uczestnik oblicza 19/32 ≈ 59,4%, 13/32 ≈ 40,6%. Są to 
 25. Neuropsychological Assessment. StatPearls [Internet]. NCBI Bookshelf. [Rozdział przeglądowy](https://www.ncbi.nlm.nih.gov/books/NBK513310/).
 
 26. Suchy Y, Gereau Mora M, Lipio Brothers S, DesRuisseaux LA. Six elements test vs D-KEFS: what does “Ecological Validity” tell us? J Int Neuropsychol Soc. 2024;30(4):350–359. doi:10.1017/S1355617723000723. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38465734/), EN, abstrakt; [przegląd 17](https://pubmed.ncbi.nlm.nih.gov/38421761/), EN, ponowny odczyt 28.12.2026. Odsyłacze bez reprodukcji testów, tabel lub pełnych tekstów.
+
+27. Toplak ME, West RF, Stanovich KE. Practitioner review: do performance-based measures and ratings of executive function assess the same construct? J Child Psychol Psychiatry. 2013;54(2):131–143. [PMID 23057693](https://pubmed.ncbi.nlm.nih.gov/23057693/), DOI 10.1111/jcpp.12001. EN, odczyt 01.01.2027.
+
+28. Executive functioning rating scales: Ecologically valid or construct invalid? [PMID 32730048](https://pubmed.ncbi.nlm.nih.gov/32730048/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7483691/). EN, odczyt 01.01.2027. Parafrazy, zadania syntetyczne. Bez reprodukowania narzędzi.
 
 ### 24.6. Uwagi do korzystania ze źródeł
 
