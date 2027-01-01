@@ -75,9 +75,24 @@ Groh i wsp. [4] przeprowadzili cyfrową symulację teledermatologiczną, w któr
 
 **Warsztat:** dwa modelowe zestawy kart z figurami mają wyniki 90/100 i 60/100, po zmianie sposobu prezentacji 95/100 i 62/100. Wynik ogólny rośnie z 75% do 78,5%, ale różnica zwiększa się z 30 do 33 punktów procentowych. To przykład matematyczny bez danych medycznych. Nie wykonuj oględzin, zdjęć osób ani klasyfikacji klinicznych.
 
+## 4.3. Stanowisko F. Pewność odpowiedzi a trafność opisu
+
+Krefting i wsp. [5] przeanalizowali odpowiedzi 129 dermatologów pracujących w Niemczech w ankiecie internetowej obejmującej 24 fotografie. Odrębnie oceniali zgodność przypuszczalnego rozpoznania z odpowiedzią odniesienia oraz deklarowaną pewność uczestników. Obie miary różniły się między zestawami obrazów o różnych odcieniach skóry. Pewność nie jest tym samym co trafność; osoba może być przekonana o interpretacji, która wymaga dalszej weryfikacji. Wynik ankiety fotograficznej nie daje pełnego obrazu badania klinicznego i nie stanowi narzędzia oceny alergii.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SK19 | Wysoką pewność odpowiedzi uznano za dowód trafności. | Rozdziel miary. |
+| SK20 | Wynik ankiety opisano jako wynik pełnego badania. | Zachowaj kontekst. |
+| SK21 | Liczbę fotografii nazwano liczbą uczestników. | Rozróżnij jednostki. |
+| SK22 | Niewiarygodny opis zastąpiono bardziej stanowczym. | Zachowaj granice informacji. |
+| SK23 | Wynik grupowy przypisano każdemu dermatologowi. | Wskaż ograniczenie. |
+| SK24 | Kursant ma ocenić rzeczywistą zmianę na podstawie zdjęcia. | Pozostań przy abstrakcyjnym materiale. |
+
+**Warsztat:** przygotuj 20 fikcyjnych kart z figurami. Modelowo 15 odpowiedzi oznaczono jako udzielone z wysoką pewnością, 12 jako poprawne, a 10 spełnia oba warunki. Wysoka pewność to 75%, trafność 60%; wspólna kategoria 50%. Nie są to dane medyczne. Wyjaśnij różnice i nie oceniaj stanu skóry uczestników.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK18. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK24. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
@@ -87,5 +102,7 @@ Groh i wsp. [4] przeprowadzili cyfrową symulację teledermatologiczną, w któr
 3. Photography in dermatology – a scoping review: Practices, skin of color, patient preferences, and medical-legal considerations. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), DOI 10.1111/ddg.15129. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania fotografii.
 
 4. Groh M, Badri O, Daneshjou R i wsp. Deep learning-aided decision support for diagnosis of skin disease across skin tones. Nat Med. 2024;30(2):573–583. [PMID 38317019](https://pubmed.ncbi.nlm.nih.gov/38317019/), DOI 10.1038/s41591-023-02728-3. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiału badawczego.
+
+5. Krefting F, Moelleken M, Hölsken S i wsp. Comparison of visual diagnostic accuracy of dermatologists practicing in Germany in patients with light skin and skin of color. Sci Rep. 2024;14:8740. [PMID 38627499](https://pubmed.ncbi.nlm.nih.gov/38627499/), DOI 10.1038/s41598-024-59426-4. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zdjęć.
 
 Odsyłacze do źródeł, bez kopiowania zdjęć klinicznych. Parafraza autorska; scenariusze i grafika autorskie. Recenzja kliniczna otwarta.
