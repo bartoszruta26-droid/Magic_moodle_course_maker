@@ -109,7 +109,7 @@ W skonsolidowanych wytycznych dotyczących danych nadzoru WHO [6] rozróżnia pr
 
 **Warsztat:** przygotuj cztery fikcyjne identyfikatory dokumentów, w tym dwa dotyczące tej samej sprawy z różnymi datami. W zbiorze 12 rekordów osiem ma pełną metrykę wersji, a cztery nie. Kompletność wynosi 66,7%; to nie odsetek zachorowań ani wskaźnik wykrywalności. Nie zbieraj próbek, nie kontaktuj się z rzeczywistymi pacjentami, nie wysyłaj zgłoszeń i nie ustalaj leczenia.
 
-[Interaktywna pracownia H5P](h5p/06_04_cztery_pola_opisu_gruzlicy.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: karty TB1–TB12. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia H5P](h5p/06_04_cztery_pola_opisu_gruzlicy.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: karty TB1–TB18. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 5.2. Pracownia E — zgłoszone przypadki a szacowana zapadalność
 
@@ -125,6 +125,21 @@ Global Tuberculosis Report 2026 WHO [7] porównuje liczbę osób z nowo rozpozna
 | TB12 | Dane zbiorowe użyto do rozpoznania uczestnika. | Nie podejmuj takiej oceny. |
 
 **Warsztat:** 8,38/10,56 ≈ 79,36%; różnica 10,56 − 8,38 = 2,18 mln (po zaokrągleniu około 2,2 mln). Obliczenia opierają się na zaokrąglonych danych raportu, nie zastępują jego analizy niepewności. Zachowaj rok, jednostkę, zakres i źródło. Nie zbieraj próbek ani realnych danych kontaktowych, nie dokonuj zgłoszeń i nie dobieraj leczenia.
+
+## 5.3. Pracownia F — wszystkie zgłoszenia i zgłoszenia nowych epizodów
+
+W tabeli 2.1.1 raportu WHO 2026 [9] dla 2025 r. podano 8 631 754 zgłoszenia łącznie oraz 8 376 174 zgłoszenia nowych i kolejnych epizodów uwzględnianych w określonym wskaźniku. Definicja tej drugiej kategorii obejmuje również przypadki z nieznaną historią leczenia, ale wyłącza określone ponowne rejestracje wcześniejszych leczonych przypadków. Dlatego łącznej liczby zgłoszeń nie wolno utożsamiać z liczbą nowych epizodów ani swobodnie używać jako licznika pokrycia szacowanej zapadalności. Dane dotyczą raportowania choroby w populacji i nie określają stanu poszczególnych osób.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TB13 | Wszystkie zgłoszenia nazwano nowymi epizodami. | Rozdziel kategorie raportowania. |
+| TB14 | Nieznaną historię leczenia utożsamiono z wykluczeniem ze wskaźnika. | Sprawdź definicję. |
+| TB15 | Wskaźnik pokrycia obliczono bez zgodności licznika i mianownika. | Wybierz właściwe kategorie. |
+| TB16 | Zgłoszenie ponowne nazwano niezależnym nowym zachorowaniem. | Zachowaj status rejestracji. |
+| TB17 | W danych zmieniono terminologię bez zaznaczenia wersji. | Wskaż wydanie i definicję. |
+| TB18 | Dane zbiorowe użyto do indywidualnego rozpoznania. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** różnica wynosi 8 631 754 − 8 376 174 = 255 580 zgłoszeń. Druga kategoria stanowi około 97,0% pierwszej. Nie oznacza to odsetka wykrytych zachorowań ani pokrycia zapadalności. Przygotuj tabelę zawierającą nazwę wskaźnika, rok, liczbę i definicję. Nie pobieraj próbek ani nie dokonuj zgłoszeń.
 
 ## 6. Kontrola wiedzy i kryteria oceny
 
@@ -149,5 +164,7 @@ Rubryka: wywiad i bezpieczeństwo 4 pkt, interpretacja badań 4 pkt, chronologia
 
 7. WHO. [Global tuberculosis report 2026, 2.3 TB treatment: coverage and outcomes](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-3-tb-treatment-coverage-outcomes). EN, 2026, odczyt 01.01.2027, odsyłacz bez reprodukcji wykresu.
 8. WHO GHO. [TB case notifications](https://www.who.int/data/gho/data/indicators/indicator-details/gho/tuberculosis---new-and-relapse-cases) i [TB incidence rate](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/incidence-of-tuberculosis-%28per-100-000-population-per-year%29). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
+9. WHO. [Global tuberculosis report 2026, 2.1 Case notifications, tabela 2.1.1](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-diagnosis-and-treatment/2-1-case-notifications). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania tabeli raportu.
 
 Źródła sprawdzono 24.12.2026. Niezależna recenzja kliniczna, aktualizacja lokalnych procedur i próba importu Moodle pozostają wymagane. Następny punkt programu: 6.5. Rak płuca.
