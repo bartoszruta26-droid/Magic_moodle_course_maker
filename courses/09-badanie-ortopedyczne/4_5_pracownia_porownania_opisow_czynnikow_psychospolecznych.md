@@ -75,9 +75,24 @@ NICE NG59, pkt 1.2.1 [4], dotyczy udzielania odpowiednio dostosowanych informacj
 
 **Warsztat:** opracuj dwa równoważne komunikaty organizacyjne: jeden w formie prostego tekstu, drugi w formie listy kolejnych punktów dotyczących umówionej fikcyjnej konsultacji. Partner odtwarza sens, a prowadzący ocenia zgodność informacji. Wskaż potencjalny problem z dostępnością, bez wnioskowania o zdrowiu osoby. Nie dobieraj ćwiczeń ruchowych, nie przeprowadzaj badań i nie zmieniaj terapii.
 
+## 4.3. Stanowisko F. Preferencja, informacja i wspólne ustalenia
+
+Wytyczna NICE NG197 [5], punkty 1.2.9–1.2.14, omawia uczestnictwo osoby w rozmowie o możliwych działaniach, jej priorytety, czas na pytania oraz ustalanie dalszego przeglądu decyzji. W dokumentacji psychospołecznej preferencji nie wolno utożsamiać z formalną decyzją ani traktować jej jako cechy niezmiennej. Możliwość wyrażenia wątpliwości nie jest oznaką niechęci do współpracy. Rozdzielamy: jakie informacje przekazano, co osoba uznaje za ważne, jaki jest stan decyzji i co pozostaje do wyjaśnienia. Pracownia uczy komunikacji w granicach roli; nie ustala rzeczywistego postępowania ortopedycznego.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PS19 | Zgłoszenie preferencji opisano jako podjętą decyzję. | Rozdziel etapy. |
+| PS20 | Prośbę o czas na pytania opisano jako odmowę współpracy. | Zachowaj neutralny język. |
+| PS21 | Ustalenie przeglądu nazwano gwarancją poprawy. | Oddziel plan i wynik. |
+| PS22 | Brak odpowiedzi w rubryce preferencji uznano za obojętność. | Oznacz niewiadomą. |
+| PS23 | Cel zespołu zastąpił w opisie cel zgłoszony przez osobę. | Zachowaj źródło obu perspektyw. |
+| PS24 | Ćwiczenie ma przesądzić o leczeniu osoby. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** przygotuj modelowy dialog dotyczący wyboru formy następczej rozmowy szkoleniowej. Partner wyraża preferencję i jedną wątpliwość; druga osoba parafrazuje bez wywierania nacisku. Na końcu zapisz, czy forma została ustalona, czy tylko omówiona. Nie pytaj o prywatne problemy, nie wykonuj badań ani nie dobieraj terapii.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS18. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS24. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
@@ -87,3 +102,5 @@ NICE NG59, pkt 1.2.1 [4], dotyczy udzielania odpowiednio dostosowanych informacj
 3. WHO. [Towards a common language for functioning, disability and health: ICF beginners' guide](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kodów i kwalifikatorów.
 
 4. NICE. [NG59, 1.2.1](https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16sassessment-and-management-pdf-1837521693637#page=6). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń terapeutycznych.
+
+5. NICE. [NG197 Shared decision making, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i bez indywidualnych decyzji klinicznych.
