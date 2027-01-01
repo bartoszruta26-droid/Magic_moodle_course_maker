@@ -1,0 +1,11 @@
+flowchart TD
+ A["Nagły ból i obrzęk stawu"] --> B["Pilna ocena kliniczna"]
+ B --> C{"Podejrzenie zakażenia stawu?"}
+ C -->|Tak| D["Natychmiastowe skierowanie w trybie ostrym"]
+ C -->|Nie| E{"Podejrzenie dny?"}
+ E -->|Nie| F["Diagnostyka innych przyczyn"]
+ E -->|Tak| G{"Urykemia poniżej 6 mg/dl podczas napadu?"}
+ G -->|Tak| H["Przy silnym podejrzeniu powtórz co najmniej 2 tygodnie po ustąpieniu napadu"]
+ G -->|Nie| I["Oceń zgodność z obrazem klinicznym"]
+ H --> I
+ I -->|Nadal niejasne| J["Lekarz rozważa badanie płynu stawowego"]
