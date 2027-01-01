@@ -72,7 +72,7 @@ W randomizowanej próbie Schönenberga i wsp. [4] 118 dorosłych z ADHD przydzie
 
 **Warsztat:** 113/118 ≈ 95,8% osób przydzielonych do grup uwzględniono w analizie zdefiniowanej w publikacji. Nie jest to odsetek poprawy. W modelowym zadaniu edukacyjnym dwie grupy zwiększają średni wynik kompletności kart o trzy punkty. Poprawa zachodzi w obu; sama zmiana nie dowodzi przewagi jednego sposobu pracy. Sporządź metrykę populacji, punktu końcowego, rodzaju porównania i niewiadomej. Nie stosuj klinicznego EEG, nie oceniaj stanu zdrowia uczestników i nie modyfikuj terapii.
 
-[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF18. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
+[Interaktywny H5P](h5p/70_01_cztery_pola_opisu_biofeedbacku.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Odpowiednik tekstowy: BF1–BF24. Pakiet content-only do pilotażu w Moodle; cel rozbudowy 2500–3500 słów.
 
 ## 6.2. Pracownia V — obserwacja po zakończeniu interwencji
 
@@ -104,6 +104,21 @@ CRED-nf [6] jest uzgodnioną listą dobrych praktyk projektowania i raportowania
 
 **Warsztat:** przygotuj cztery fikcyjne streszczenia: A podaje wyłącznie zmianę sygnału; B podaje także porównanie grup; C zawiera dodatkowo wcześniej określony wynik funkcjonalny; D omawia również brakujące wyniki i bezpieczeństwo. Uczestnik przy każdym zaznacza: „opisano”, „nie opisano”, „nie dotyczy” lub „niejasne”, wraz z uzasadnieniem. Nie sumuje oznaczeń w ocenę skuteczności. Porównaj odpowiedzi dwóch czytelników: zgodność 7/8 oznaczeń to 87,5% zgodności ćwiczebnej, nie dowód trafności oceny badania. Nie zbieraj danych biologicznych ani danych o zdrowiu uczestników.
 
+## 6.4. Pracownia VII — fMRI, wynik kliniczny i granice uogólnienia
+
+Randomizowane, podwójnie zaślepione badanie z grupą kontrolną [7] porównywało dwie grupy po 44 chłopców z ADHD. Autorzy nie wykazali istotnej przewagi aktywnego fMRI-neurofeedbacku w głównej ocenie objawów. Wyniki nie uzasadniają przyjęcia, że badana forma fMRI przynosi oczekiwaną poprawę kliniczną. Nie jest jednak poprawne rozszerzanie tego wniosku na każdy rodzaj biofeedbacku, wszystkie populacje i inne punkty końcowe. Sam przegląd wyniku nie daje podstaw do zmiany terapii. W pracowni uczymy się analizować dowody bez stosowania neurofeedbacku na osobach.
+
+| Karta | Problem modelowego streszczenia | Rozwiązanie |
+|---|---|---|
+| BF19 | Wyniki fMRI nazwano dowodem o każdej technice EEG. | Zachowaj konkretną technikę. |
+| BF20 | 44 osoby w grupie opisano jako 44 osoby z poprawą. | Oddziel przydział od wyniku. |
+| BF21 | Brak istotnej różnicy uznano za udowodnioną identyczność. | Nie utożsamiaj testu różnicy z testem równoważności. |
+| BF22 | Obiecujące wcześniej obserwacje opisano jako rozstrzygnięcie późniejszego badania. | Uwzględnij kolejność i projekt badań. |
+| BF23 | Wynik chłopców przeniesiono na wszystkie osoby. | Wskaż badaną populację. |
+| BF24 | Ćwiczenie ma posłużyć zmianie leczenia. | Nie podejmuj takiej decyzji. |
+
+**Warsztat:** przeczytaj hipotetyczne streszczenie, w którym średnia poprawa fikcyjnego wyniku edukacyjnego wyniosła 5 punktów w grupie A i 4 w B. Różnica zmian to 1 punkt, a nie 5. Bez miary niepewności, charakterystyki skali i projektu nie da się ustalić znaczenia różnicy. Opisz oddzielnie wynik każdej grupy, porównanie między grupami i ograniczenia. Nie zbieraj danych biologicznych ani nie wykonuj badań.
+
 ## 7. Karta wyników i ocena
 
 Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | cel funkcjonalny | ograniczenie | dalsza konsultacja. Punktacja 12: poprawne rozróżnienia 2, rozpoznanie jakości 2, rachunki 3, ocena dowodów 2, prywatność 1, bezpieczne skierowanie 2. Krytyczny błąd: diagnoza na podstawie pojedynczego wykresu albo obietnica zastąpienia terapii.
@@ -118,5 +133,7 @@ Data | sygnał i jednostka | jakość | powód nieinterpretowania | kontekst | c
 5. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: 25-Month Follow-up of Double-Blind Randomized Controlled Trial. [PMID 36521694](https://pubmed.ncbi.nlm.nih.gov/36521694/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 6. Ros T, Enriquez-Geppert S, Zotev V, et al. Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). Brain. 2020;143(6):1674–1685. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/). EN, odczyt 01.01.2027. Parafraza autorska; karty fikcyjne.
+
+7. Double-Blind, Sham-Controlled Randomized Trial Testing the Efficacy of fMRI Neurofeedback on Clinical and Cognitive Measures in Children With ADHD. [PMID 36349428](https://pubmed.ncbi.nlm.nih.gov/36349428/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania protokołu.
 
 Recenzja kliniczna i próbny import Moodle pozostają otwarte.
