@@ -149,7 +149,22 @@ Artykuł 27 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [10] określa r�
 
 **Warsztat:** skonstruuj trzy wiersze modelowego rejestru dla abstrakcyjnych plików A, B i C. Oznacz sposób udostępnienia, zakres, odbiorcę, datę i status. W jednym wierszu wyłącznie zaplanowano udostępnienie; nie oznaczaj czynności jako wykonanej. Nie twórz rzeczywistej ewidencji, nie udostępniaj danych i nie rozstrzygaj indywidualnych uprawnień.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM30. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.6. Pracownia I — pierwsze udostępnienie i opłaty
+
+Rzecznik Praw Pacjenta [11] wyjaśnia prawo do nieodpłatnego otrzymania pierwszej kopii dokumentacji w określonym zakresie. Art. 28 ustawy o prawach pacjenta przewiduje zasady pobierania opłat oraz sytuacje, w których opłata nie jest pobierana. Pierwsze udostępnienie określonej dokumentacji i ponowne udostępnienie tych samych materiałów należy odróżniać od wniosku dotyczącego nowego zakresu. Nie wolno uznać samej daty wcześniejszego wniosku za dowód udostępnienia. Uczestnik nie ustala rzeczywistych opłat ani nie decyduje o odmowie dostępu; indywidualne okoliczności wymagają weryfikacji aktualnego prawa przez odpowiedzialny podmiot.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM31 | Pierwszy wniosek nazwano potwierdzonym wydaniem dokumentacji. | Sprawdź status wykonania. |
+| PM32 | Wcześniejszy wniosek dotyczył innego zakresu. | Rozróżnij zakresy. |
+| PM33 | Maksymalną możliwą opłatę opisano jako obowiązkową stawkę. | Sprawdź podstawę i warunki. |
+| PM34 | Zastosowano historyczną stawkę bez daty. | Ustal wersję źródła. |
+| PM35 | Nieznanego odbiorcę uznano za uprawnionego. | Oddziel opłatę od uprawnienia. |
+| PM36 | Do ćwiczenia wprowadzono dane prawdziwego pacjenta. | Użyj wyłącznie fikcyjnych materiałów. |
+
+**Warsztat:** przygotuj trzy modelowe wnioski o abstrakcyjne pliki A–C. W A zachowaj informację o pierwszym wniosku, w B o wcześniejszym udostępnieniu, w C o odmiennym zakresie. Oznacz pytania otwarte do odpowiedzialnego podmiotu, bez podawania stawek. Nie twórz rzeczywistych rachunków ani nie udostępniaj danych.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM36. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -168,5 +183,7 @@ Artykuł 27 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta [10] określa r�
 9. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 13–14, [tekst ujednolicony](https://isap.sejm.gov.pl/isap.Nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=7). Odczyt 31.12.2026. Parafraza autorska; przed zastosowaniem sprawdzić aktualną wersję prawa.
 
 10. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 27 ust. 1–4, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+11. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej); ustawa o prawach pacjenta, art. 28, [tekst ELI](https://eli.gov.pl/api/acts/DU/2024/581/text.html). PL, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję prawa.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
