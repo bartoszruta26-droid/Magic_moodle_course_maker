@@ -278,5 +278,7 @@ flowchart TD
 7. [DermNet – Pemphigoid gestationis](https://dermnetnz.org/topics/pemphigoid-gestationis). Obraz pęcherzowy i diagnostyka.
 8. [DermNet – Melasma](https://dermnetnz.org/topics/melasma). Morfologia i fotoprotekcja.
 9. [NICE – Hypertension in pregnancy: diagnosis and management (NG133)](https://www.nice.org.uk/guidance/ng133). Objawy i ocena zaburzeń nadciśnieniowych w ciąży.
+10. [RCOG – strona wytycznej Green-top nr 43](https://www.rcog.org.uk/gtg43). Oficjalna strona podaje wersję z 2022 r. i termin kolejnego przeglądu w 2026 r.; przed wykorzystaniem klinicznym należy sprawdzić, czy opublikowano aktualizację.
+11. [The Latest on Intrahepatic Cholestasis of Pregnancy – Update 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13287952/). Przegląd aktualizujący zagadnienie ICP; zestawia zalecenia i podkreśla brak pełnej standaryzacji postępowania.
 
-**Uwaga o aktualizacji:** wartości progowe i zalecenia organizacji zagranicznych należy porównać z obowiązującymi w Polsce procedurami oraz lokalnym protokołem oddziału. Materiał nie zastępuje aktualnej decyzji klinicznej.
+**Uwaga o aktualizacji:** wartości progowe w rozdziale są przedstawione jako zalecenia RCOG Green-top nr 43 z 2022 r., a nie jako automatycznie obowiązujący standard polski. Oficjalna strona RCOG wskazuje termin przeglądu wytycznej w 2026 r.; przed wykorzystaniem klinicznym sprawdź, czy została zastąpiona lub uzupełniona. Zawsze stosuj aktualne polskie przepisy, zalecenia towarzystw naukowych i lokalny protokół oddziału. Materiał nie zastępuje decyzji klinicznej.
