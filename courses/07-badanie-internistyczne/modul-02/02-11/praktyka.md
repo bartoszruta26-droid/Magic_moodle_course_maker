@@ -91,6 +91,23 @@ NICE NG222, pkt 1.2.5, omawia potrzebę dostosowania sposobu kontaktu z osobą, 
 
 Źródło: NICE, [NG222, 1.2.5](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=9), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania narzędzi i procedur.
 
+## Stanowisko H. Język niestygmatyzujący i dostęp do pomocy
+
+NICE NG222, pkt 1.1.1–1.1.2, podkreśla potrzebę przeciwdziałania stygmatyzacji oraz przekazywania aktualnych informacji w formie dopasowanej do odbiorcy. W praktyce dokumentacyjnej internista powinien zachować odrębne informacje dotyczące zdrowia somatycznego i psychicznego, bez wartościowania osoby przez pryzmat wcześniejszego rozpoznania. Sam fakt nieodbycia konsultacji nie wyjaśnia przyczyny. W pracowni ćwiczymy neutralne przekazywanie informacji i opisywanie barier; nie prowadzimy rozmów diagnostycznych ani nie ustalamy rodzaju terapii.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP31 | Wcześniejsze rozpoznanie użyto jako etykiety zamiast opisu aktualnej sytuacji. | Zachowaj rzetelną relację i bieżące dane. |
+| ZP32 | Nieobecność przy spotkaniu automatycznie uznano za odmowę pomocy. | Oznacz nieustaloną przyczynę. |
+| ZP33 | Informację o pomocy zapisano jako dowód, że pomoc uzyskano. | Rozróżnij przekaz i wykonanie. |
+| ZP34 | Trudność w zrozumieniu materiału uznano za brak zainteresowania. | Sprawdź bariery. |
+| ZP35 | Publiczna rozmowa ma zastąpić poufny kontakt. | Chroń prywatność. |
+| ZP36 | Zgłoszenie nowego problemu somatycznego pominięto z powodu historii zdrowia psychicznego. | Zachowaj potrzebę odpowiedniej oceny. |
+
+**Warsztat:** przygotuj modelowy opis neutralny i opis stygmatyzujący tej samej fikcyjnej sytuacji organizacyjnej; wskaż, które słowa wprowadzają nieudokumentowany osąd. W 12 kartach osiem zawiera potwierdzony kontakt, siedem preferowaną formę informacji, pięć oba pola. Oba pola ma około 41,7% kart, co najmniej jedno 83,3%. To kompletność dokumentacji, nie wynik zdrowotny. W realnym zagrożeniu nie opóźniaj właściwej pomocy. Nie zbieraj danych uczestników.
+
+Źródło: NICE, [NG222, 1.1.1–1.1.2](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=8), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP30. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP36. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
