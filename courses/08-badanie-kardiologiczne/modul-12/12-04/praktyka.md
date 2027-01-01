@@ -146,11 +146,26 @@ Bazan i wsp. [8] analizowali retrospektywnie 1017 kolejnych rejestracji holterow
 
 **Warsztat:** dwa modelowe rejestry nieklinicznych zapisów A i B obejmują odpowiednio 40 oraz 60 wierszy. Określoną kategorię spełnia 10 i 12 zapisów. Wyniki 25% i 20% opisują udziały w odrębnych grupach; nie pozwalają ustalić czułości bez danych odniesienia. Przygotuj metrykę celu, jednostki, definicji i ograniczenia. Nie wykonuj pomiarów ani nie dobieraj czasu monitorowania.
 
+## Stanowisko J. Powtarzane rejestracje i brak dostępności raportu
+
+Sulfi i wsp. [9] analizowali dokumentację monitorowania holterowskiego w grupie osób kierowanych m.in. z powodu kołatania serca lub zaburzeń świadomości. Z 9729 zapisów dostępnych było 8973 raportów dotyczących 7394 osób. Te trzy liczebności opisują odmienne zbiory. Osoba może mieć więcej niż jeden zapis; brak raportu nie oznacza prawidłowego wyniku. Autorzy ocenili częstość wybranych znalezisk i opisali wyniki w grupach według przyczyny skierowania. Wynik rejestracji nie dowodzi automatycznie, że odnotowane zjawisko wyjaśnia objawy. Analiza historyczna nie określa współczesnej strategii diagnostycznej dla konkretnej osoby.
+
+| Karta | Materiał do oceny | Odpowiedź |
+|---|---|---|
+| DS49 | 9729 zapisów opisano jako 9729 osób. | Rozdziel jednostki. |
+| DS50 | 756 niedostępnych raportów nazwano prawidłowymi. | Zachowaj status braku danych. |
+| DS51 | Znalezisko uznano automatycznie za przyczynę dolegliwości. | Sprawdź związek czasowy i zakres wniosku. |
+| DS52 | Uśredniono wyniki odrębnych grup bez informacji o ich wielkości. | Ustal odpowiednie mianowniki. |
+| DS53 | Badanie historyczne nazwano obowiązującymi wytycznymi. | Określ rodzaj źródła i datę. |
+| DS54 | Na podstawie publikacji wykluczono chorobę u kursanta. | Nie dokonuj diagnozy. |
+
+**Warsztat:** 8973/9729 ≈ 92,2% zapisów miało dostępny raport. Różnica 756 opisuje brak raportów, nie brak zaburzeń. Średnia 8973/7394 ≈ 1,21 dostępnego raportu na osobę nie wyznacza liczby raportów każdej z nich. Sporządź metrykę zapisów, osób, dostępności danych oraz ograniczenia. Nie wykonuj pomiarów i nie interpretuj rzeczywistych zapisów. W nagłym zagrożeniu nie opóźniaj właściwej pomocy.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS48. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS54. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -169,3 +184,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 7. Lubitz SA, McConnell MV, Selvaggi C i wsp. Wearable Irregular Heart Rhythm Detection Recurrences and Electrocardiographic Atrial Fibrillation Confirmation: The Fitbit Heart Study. Circ Arrhythm Electrophysiol. 2025;18(7):e013565. [PMID 40557492](https://pubmed.ncbi.nlm.nih.gov/40557492/), DOI 10.1161/CIRCEP.124.013565. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji czasu monitorowania.
 
 8. Bazan V, Cediel G, Llibre C i wsp. Contemporary Yield of 24-hour Holter Monitoring: Role of Inter-Atrial Block Recognition. J Atr Fibrillation. 2019;12(2):2225. [PMID 32002114](https://pubmed.ncbi.nlm.nih.gov/32002114/), DOI 10.4022/jafib.2225. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
+
+9. Sulfi S, Balami D, Sekhri N i wsp. Limited clinical utility of Holter monitoring in patients with palpitations or altered consciousness: analysis of 8973 recordings in 7394 patients. Ann Noninvasive Electrocardiol. 2008;13(1):39–43. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6932525/), DOI 10.1111/j.1542-474X.2007.00199.x. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
