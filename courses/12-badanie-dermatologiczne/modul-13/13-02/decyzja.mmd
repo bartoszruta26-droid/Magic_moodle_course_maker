@@ -1,0 +1,17 @@
+flowchart TD
+ A["Pytanie kliniczne i badanie całej zmiany"] --> B{"Stan nagły?"}
+ B -->|Tak| C["Natychmiastowa pomoc; nie opóźniaj jej biopsją"]
+ B -->|Nie| D{"Jaki wynik ma zmienić decyzję?"}
+ D -->|Architektura / poziom rozdzielenia| E["H+E: wybierz reprezentatywny aktywny wykwit"]
+ D -->|Złogi immunologiczne| F["DIF: osobna próbka, miejsce wg choroby i pracowni"]
+ D -->|Głęboki proces| G["Zapewnij odpowiednią głębokość materiału"]
+ E --> H["Mapa, oznaczenie, skierowanie"]
+ F --> H
+ G --> H
+ H --> I{"Materiał adekwatny i zgodny?"}
+ I -->|Nie| J["Wstrzymaj; wyjaśnij rozbieżności"]
+ I -->|Tak| K["Transport wg instrukcji laboratorium"]
+ K --> L["Wynik zestaw z obrazem klinicznym"]
+ L --> M{"Wynik wyjaśnia problem?"}
+ M -->|Tak| N["Ustal plan i przekaż wynik"]
+ M -->|Nie| O["Konsultacja preparatów / dalsza diagnostyka"]

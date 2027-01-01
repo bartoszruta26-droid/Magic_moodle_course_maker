@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category"><category><text>$course$/Histopatologia/13.2</text></category></question>
+  <question type="multichoice">
+    <name><text>13.2 H+E i DIF — dobór próbki</text></name>
+    <questiontext format="html"><text><![CDATA[Przy podejrzeniu pemfigoidu pęcherzowego, który zestaw próbek zwykle najlepiej odpowiada dwóm odrębnym pytaniom?]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[H+E ocenia architekturę i poziom rozdzielenia; DIF ocenia wzór złogów immunologicznych. Miejsce i transport należy potwierdzić z pracownią.]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Świeży brzeg pęcherza do H+E oraz nieuszkodzona skóra okołopęcherzowa do DIF, w osobnych pojemnikach zgodnych z instrukcją pracowni.]]></text><feedback format="html"><text><![CDATA[Poprawnie: cel i sposób zabezpieczenia materiału są różne.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Dno starej nadżerki do obu badań w jednym pojemniku z formaliną.]]></text><feedback format="html"><text><![CDATA[Stara nadżerka może nie zachować dachu pęcherza, a formalina nie jest właściwym medium dla DIF.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Dowolna skóra niezmieniona odległa od pęcherza do obu badań.]]></text><feedback format="html"><text><![CDATA[Miejsce musi odpowiadać podejrzewanej jednostce i pytaniu diagnostycznemu.]]></text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>13.2 Adekwatność materiału</text></name>
+    <questiontext format="html"><text><![CDATA[W wycinku podejrzanego guza nie ma granicy skórno-naskórkowej ani podstawy zmiany. Co można wnioskować o naciekaniu?]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Nie można wiarygodnie wykluczyć naciekania; materiał może być niediagnostyczny dla tego pytania.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Brak naciekania został potwierdzony.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wystarczy powtórzyć barwienie H+E bez oceny adekwatności.]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>13.2 Zapalenie naczyń — wiek zmiany</text></name>
+    <questiontext format="html"><text><![CDATA[Przy podejrzeniu zapalenia drobnych naczyń planujesz H+E i DIF. Która zasada jest właściwa?]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Wiek wykwitu ma znaczenie; H+E i DIF mogą wymagać próbek z różnych zmian lub o różnym wieku, zgodnie z zaleceniem pracowni.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Obie próbki zawsze pobiera się ze starego owrzodzenia.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wiek zmiany nie wpływa na wykrywalność zmian naczyniowych ani złogów.]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>13.2 Skierowanie</text></name>
+    <questiontext format="html"><text><![CDATA[Który zestaw danych najlepiej łączy preparat z obrazem klinicznym?]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Strona, dokładna okolica, wymiary, morfologia, wiek wykwitu, wcześniejsze leczenie i konkretne pytanie diagnostyczne.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Samo hasło „wysypka” bez lokalizacji.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wyłącznie wiek osoby badanej.]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>13.2 Błąd utrwalenia DIF</text></name>
+    <questiontext format="html"><text><![CDATA[Próbka przeznaczona do bezpośredniej immunofluorescencji została umieszczona w formalinie. Co należy zrobić?]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Powiadomić pracownię i lekarza; nie zakładać, że materiał nadal nadaje się do DIF, i ustalić dalsze postępowanie.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Przepłukać próbkę wodą i kontynuować bez zgłoszenia.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wykonać DIF bez uwzględniania rodzaju utrwalenia.]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>13.2 Nieswoisty wynik</text></name>
+    <questiontext format="html"><text><![CDATA[Raport po biopsji częściowej jest nieswoisty, a zmiana nadal rośnie. Jaki jest właściwy następny krok?]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Zestawić wynik z aktualnym badaniem, sprawdzić miejsce i adekwatność pobrania oraz omówić konsultację preparatów lub dalszą biopsję z lekarzem.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Uznać zmianę za łagodną, ponieważ raport nie opisuje nowotworu.]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Odstąpić od kontroli, jeśli rana po biopsji się zagoiła.]]></text></answer>
+  </question>
+</quiz>

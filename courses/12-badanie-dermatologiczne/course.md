@@ -328,6 +328,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 13.2.2. Wybór ogniska
 - 13.2.3. Dane dla patomorfologa
 
+[Praktyka OSCE](modul-13/13-02/praktyka.md) · [Quiz Moodle XML](modul-13/13-02/quiz.xml) · [Media](modul-13/13-02/media.md) · [Schemat SVG](modul-13/13-02/schemat.svg) · [Diagram Mermaid](modul-13/13-02/decyzja.mmd)
+
 [Teoria](modul-13/13-02/rozdzial.md)
 
 ### 13.3. Alergologia
