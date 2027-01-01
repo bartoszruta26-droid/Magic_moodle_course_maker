@@ -354,6 +354,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 14.2.2. Świąd bez wykwitów
 - 14.2.3. Konsultacja położnicza
 
+[Teoria](modul-14/14-02/rozdzial.md)
+
 ### 14.3. Senior i pacjent zależny
 
 - 14.3.1. Kruchość skóry
