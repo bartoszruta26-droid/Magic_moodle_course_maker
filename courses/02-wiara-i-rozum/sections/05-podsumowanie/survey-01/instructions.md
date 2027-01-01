@@ -294,6 +294,21 @@ WCAG 2.2, kryterium 2.4.3 [22], dotyczy zachowania sensu i możliwości obsługi
 
 **Warsztat:** rozpisz modelową kolejność fokusu dla dwóch dobrowolnych pytań oraz przycisków nawigacyjnych. Ustal oczekiwany wynik próby klawiaturą i technologią wspomagającą. Nie wprowadzaj prawdziwych odpowiedzi, nie zmieniaj konfiguracji ankiety, ocen ani reguł zaliczenia. Próba techniczna po imporcie pozostaje do wykonania; H5P zachowany.
 
+## 19. Stacja L — widoczność fokusu i nakładające się elementy
+
+WCAG 2.2, kryteria 2.4.7 oraz 2.4.11 [23], rozróżniają widoczne oznaczenie fokusu klawiatury od sytuacji, w której element mający fokus jest całkowicie zasłonięty przez treść stworzoną przez autora. Logiczna kolejność przechodzenia po kontrolkach nie wystarczy, jeżeli użytkownik nie może ustalić, którą właśnie obsługuje. W projekcie ankiety należy uwzględnić również przyklejony nagłówek, stopkę, powiększenie i mały ekran. To plan przyszłej weryfikacji, a nie deklaracja zgodności Moodle z WCAG.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF43 | Fokus istnieje, ale nie ma widocznego oznaczenia. | Zaplanuj widoczny stan klawiatury. |
+| QF44 | Oznaczenie zanika po kilku sekundach. | Powinno pozostawać widoczne w trakcie fokusu. |
+| QF45 | Przyklejona stopka całkowicie zasłania wybraną kontrolkę. | Sprawdź przewijanie i nakładanie elementów. |
+| QF46 | Stan fokusu pokazuje wyłącznie wskaźnik myszy. | Osobno sprawdź obsługę klawiaturą. |
+| QF47 | Test w szerokim oknie uznano za dowód dostępności każdej wersji. | Zaplanuj różne rozmiary i powiększenia. |
+| QF48 | Ukończenie planu nazwano wykonaniem testu. | Rozdziel plan i wynik. |
+
+**Warsztat:** opracuj modelową tabelę odbioru nawigacji z klawiatury: element, oczekiwane oznaczenie, widoczność kontrolki i wynik próby. Przed importem pola wyniku pozostaw niezweryfikowane. Nie przesyłaj prawdziwych odpowiedzi, nie zmieniaj ustawień ankiety, ocen ani reguł zaliczenia. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -329,5 +344,7 @@ WCAG 2.2, kryterium 2.4.3 [22], dotyczy zachowania sensu i możliwości obsługi
 21. W3C WAI. [Understanding SC 4.1.3: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie deklarujemy zgodności bez testu.
 
 22. W3C WAI. [Understanding SC 2.4.3: Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
+
+23. W3C WAI. [Understanding SC 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html), [Understanding SC 2.4.11: Focus Not Obscured (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez deklaracji zgodności.
 
 Źródła sprawdzone 24–30.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
