@@ -90,9 +90,24 @@ Wytyczna NICE NG197 [5], punkty 1.2.9–1.2.14, omawia uczestnictwo osoby w rozm
 
 **Warsztat:** przygotuj modelowy dialog dotyczący wyboru formy następczej rozmowy szkoleniowej. Partner wyraża preferencję i jedną wątpliwość; druga osoba parafrazuje bez wywierania nacisku. Na końcu zapisz, czy forma została ustalona, czy tylko omówiona. Nie pytaj o prywatne problemy, nie wykonuj badań ani nie dobieraj terapii.
 
+## 4.4. Stanowisko G. Zmienna dostępność wsparcia w codziennym otoczeniu
+
+Praktyczny podręcznik ICF WHO, wersja robocza z 2013 r. [6], omawia znaczenie środowiska codziennego, okresu obserwacji i źródła danych przy opisie czynników środowiskowych. Ten sam zasób może ułatwiać wykonywanie różnych czynności tylko w określonym miejscu lub czasie. W dokumentacji psychospołecznej warto odróżnić deklarowaną dostępność od rzeczywistej możliwości skorzystania ze wsparcia. Brak danych nie jest tym samym co brak zasobu, a obecność zasobu nie oznacza, że odpowiada on wszystkim potrzebom. Pracownia nie służy punktowaniu czynników ICF ani pomiarowi sprawności uczestników.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| PS25 | Pomoc dostępna rano została opisana jako całodobowa. | Zachowaj przedział czasu. |
+| PS26 | Zapis o dostępności pomocy nazwano potwierdzeniem jej wykorzystania. | Rozdziel statusy. |
+| PS27 | Warunki w placówce przeniesiono na otoczenie domowe. | Określ środowisko odniesienia. |
+| PS28 | Wypowiedź innego rozmówcy przypisano osobie. | Zachowaj źródło. |
+| PS29 | Obecność rozwiązania uznano za brak wszystkich przeszkód. | Ogranicz zakres wniosku. |
+| PS30 | Opis fikcyjny ma ustalić wynik funkcjonalny konkretnej osoby. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki tego samego zasobu w dwóch miejscach i dwóch porach. Wskaż dostępność, źródło, czas i niewiadomą. Nie polecaj zmiany sprzętu, nie przeprowadzaj prób ruchowych i nie zbieraj prywatnych danych.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS24. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/04_05_cztery_pola_opisu_kontekstu.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PS1–PS30. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
@@ -104,3 +119,5 @@ Wytyczna NICE NG197 [5], punkty 1.2.9–1.2.14, omawia uczestnictwo osoby w rozm
 4. NICE. [NG59, 1.2.1](https://www.nice.org.uk/guidance/ng59/resources/low-back-pain-and-sciatica-in-over-16sassessment-and-management-pdf-1837521693637#page=6). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń terapeutycznych.
 
 5. NICE. [NG197 Shared decision making, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i bez indywidualnych decyzji klinicznych.
+
+6. WHO. [ICF practical manual, draft, s. 60](https://www.who.int/docs/default-source/classification/icf/drafticfpracticalmanual2.pdf#page=64). EN, 2013, odczyt 01.01.2027. Wersja robocza podręcznika, odsyłacz bez reprodukcji kodów; scenariusze syntetyczne.
