@@ -102,7 +102,22 @@ WHO [5] wskazuje, że zdolność korzystania z informacji zdrowotnych zależy za
 
 **Warsztat:** przygotuj dwie formy fikcyjnej informacji o miejscu konsultacji: krótki tekst oraz plakat z opisem alternatywnym. W 24 modelowych kartach 18 zawiera odsyłacz do źródła, 15 kontakt, 12 oba pola. Kompletność obu: 50%; co najmniej jedno: 87,5%. Nie potwierdza to skuteczności klinicznej ani dostępności samej placówki.
 
-[Interaktywna pracownia H5P](h5p/24_01_cztery_pola_opisu_profilaktyki.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PR1–PR6. Pakiet content-only, zależności w manifeście; próbny import i test dostępności otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+## 7.2. Pracownia E — wcześniejsze wykrycie a rzeczywista korzyść
+
+Poradnik WHO o programach przesiewowych [4,6] odróżnia mierniki procesu, wykrywania i efektu zdrowotnego. Wcześniejsze wykrycie może wydłużyć czas liczony od rozpoznania, nawet jeżeli moment końcowy nie ulegnie zmianie. Błąd związany z wyprzedzeniem rozpoznania (lead-time bias) stanowi ważny powód, aby nie utożsamiać dłuższego przeżycia od diagnozy z redukcją umieralności w populacji. Nadrozpoznawalność dotyczy wykrywania zmian, które nie spowodowałyby szkody w ciągu życia osoby, i różni się od wyniku fałszywie dodatniego. Rzeczywista ocena programu wymaga udokumentowanych mierników korzyści i szkód, kontekstu populacji oraz odpowiedniej ścieżki dalszej opieki.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| PR7 | Zwiększoną liczbę wykryć nazwano zmniejszeniem umieralności. | Rozdziel miary. |
+| PR8 | Dłuższy czas od rozpoznania utożsamiono z przesunięciem zdarzenia końcowego. | Sprawdź oś czasu. |
+| PR9 | Nadrozpoznawalność nazwano każdym fałszywie dodatnim wynikiem. | Rozróżnij pojęcia. |
+| PR10 | Rozpowszechnienie programu uznano za dowód jego skuteczności. | Potrzeba właściwych danych wynikowych. |
+| PR11 | Wynik z określonej populacji przeniesiono na każdego odbiorcę. | Zachowaj zakres. |
+| PR12 | Uczestnika zakwalifikowano do badania na podstawie ćwiczenia. | Nie dokonuj kwalifikacji. |
+
+**Warsztat:** rozrysuj dwie abstrakcyjne osie zdarzeń A i B, z identycznym punktem końcowym w roku 10. W A oznaczenie zdarzenia następuje w roku 4, w B w roku 7. Czas od oznaczenia wynosi sześć i trzy lata, lecz moment końcowy jest ten sam. Wyjaśnij różnicę między wskazanymi wielkościami. Nie są to dane rzeczywistych osób; nie dobieraj badań i nie ustalaj indywidualnych zaleceń.
+
+[Interaktywna pracownia H5P](h5p/24_01_cztery_pola_opisu_profilaktyki.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: karty PR1–PR12. Pakiet content-only, zależności w manifeście; próbny import i test dostępności otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Bibliografia (Vancouver)
 
@@ -112,5 +127,7 @@ WHO [5] wskazuje, że zdolność korzystania z informacji zdrowotnych zależy za
 4. WHO Regional Office for Europe. Screening programmes: a short guide. Increase effectiveness, maximize benefits and minimize harm. 2020. https://www.who.int/publications/i/item/9789289054782
 
 5. WHO. [Health literacy](https://www.who.int/news-room/fact-sheets/detail/health-literacy). EN, 22.12.2025; odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukcji fotografii.
+
+6. WHO Regional Office for Europe. [Krótki poradnik na temat badań przesiewowych w kierunku nowotworów złośliwych](https://www.who.int/poland/pl/publications/i/item/9789289057561), PL; [przewodnik ogólny, s. 56](https://iris.who.int/bitstream/handle/10665/330829/9789289054782-eng.pdf#page=56), EN. Odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiałów i bez rekomendacji badań.
 
 Źródła sprawdzono 24.12.2026. Status: opracowanie do niezależnej recenzji merytorycznej oraz importu Moodle; żadnych realnych badań lub działań profilaktycznych nie wykonano.
