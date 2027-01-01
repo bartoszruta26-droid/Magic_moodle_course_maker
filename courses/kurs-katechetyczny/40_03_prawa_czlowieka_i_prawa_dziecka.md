@@ -56,7 +56,7 @@ W przypadku rzeczywistego zagrożenia nie odraczamy kontaktu z odpowiedzialną o
 
 ## 7. H5P i kryteria oceny
 
-[Interaktywna pracownia H5P](h5p/40_03_cztery_pola_opisu_praw_dziecka.h5p) zawiera animowane wprowadzenie i trzy pytania decyzyjne z informacją zwrotną. Alternatywą tekstową są tabele i karty PD1–PD18. Pakiet wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle. Ocena obejmuje poprawność rozróżnienia źródeł, ochronę godności, rozpoznanie zakresu odpowiedzialności i bezpieczne postępowanie. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia H5P](h5p/40_03_cztery_pola_opisu_praw_dziecka.h5p) zawiera animowane wprowadzenie i trzy pytania decyzyjne z informacją zwrotną. Alternatywą tekstową są tabele i karty PD1–PD24. Pakiet wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle. Ocena obejmuje poprawność rozróżnienia źródeł, ochronę godności, rozpoznanie zakresu odpowiedzialności i bezpieczne postępowanie. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Stanowisko D. Prywatność i ochrona przed przemocą
 
@@ -90,6 +90,21 @@ Artykuł 23 Konwencji [6] dotyczy godnego życia dziecka z niepełnosprawności�
 
 **Warsztat:** przygotuj modelowe zadanie ze wspólnym kryterium merytorycznym w trzech postaciach: ustnej, pisemnej i obrazkowej z opisem tekstowym. Sprawdź równoważność celu i możliwość samodzielnego wyboru formy. Nie pytaj o rzeczywiste niepełnosprawności uczestników ani nie zmieniaj ich ocen na podstawie ujawnionych informacji.
 
+## 10. Stanowisko F. Prawo do edukacji i godność w ocenianiu
+
+Artykuły 28–29 Konwencji o prawach dziecka [7] dotyczą dostępu do edukacji, poszanowania godności w dyscyplinie szkolnej i celów wychowania związanych z rozwojem możliwości dziecka, prawami człowieka i pokojowym współżyciem. W katechezie można z tego wyprowadzić praktyczną zasadę: oceniać wykonanie zadania edukacyjnego i rozumienie treści, nie osobistą wartość dziecka, jego sytuację rodzinną lub stopień przeżywanej wiary. Nie wolno używać zadania jako narzędzia zawstydzania. Różne dostępne formy aktywności mogą realizować ten sam cel. Szczegółowe obowiązki organizatora edukacji wymagają odrębnej weryfikacji prawnej i pedagogicznej.
+
+| Karta | Fikcyjna sytuacja | Kierunek reakcji |
+|---|---|---|
+| PD19 | Ocena dotyczy osobistej religijności, a nie treści zadania. | Stosuj jawne kryterium merytoryczne. |
+| PD20 | Błąd odpowiedzi wykorzystano do poniżenia dziecka. | Zapewnij spokojną informację zwrotną. |
+| PD21 | Trudność językową nazwano brakiem chęci do nauki. | Rozpoznaj barierę bez osądu. |
+| PD22 | Wymaga się publicznego opisu sytuacji rodzinnej. | Zaproponuj fikcyjny przypadek. |
+| PD23 | Odmienny sposób realizacji zadania nazwano nierównym traktowaniem. | Porównaj cel i kryteria. |
+| PD24 | Realne zagrożenie ma czekać na zakończenie zajęć. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj zadanie o szacunku dla drugiej osoby z trzema jednakowymi kryteriami oceniania, np. rozpoznanie zasady, uzasadnienie i neutralny przykład. Zaproponuj wariant ustny albo pisemny bez osobistych zwierzeń. Nie odgrywaj przemocy, nie zbieraj danych dzieci i nie wymuszaj deklaracji wiary.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego, 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html). Odczyt 31.12.2026.
@@ -100,5 +115,7 @@ Artykuł 23 Konwencji [6] dotyczy godnego życia dziecka z niepełnosprawności�
 5. ONZ. Convention on the Rights of the Child, art. 16 i 19. [Tekst udostępniony przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależna weryfikacja pedagogiczna i prawna otwarta.
 
 6. ONZ. Convention on the Rights of the Child, art. 23. [Tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Weryfikacja pedagogiczna i prawna otwarta.
+
+7. ONZ. Convention on the Rights of the Child, art. 28–29. [Tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja pedagogiczna i prawna otwarta.
 
 Parafrazy, fikcyjne przypadki i grafika autorskie; bez danych osobowych. Niezależna recenzja i testy Moodle pozostają otwarte.
