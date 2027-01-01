@@ -335,6 +335,21 @@ W *Fides et ratio*, nr 91 [15], Jan Paweł II dostrzega osiągnięcia współcze
 
 **Autokontrola:** przygotuj neutralną metrykę hipotetycznej tezy filozoficznej: termin, definicja, źródło i zakres. Wskaż jedno możliwe nieporozumienie oraz sposób jego wyjaśnienia. Nie zmieniaj limitu 1000 słów, wagi ani rubryki. H5P pozostaje powiązany.
 
+## 21. Pracownia: wspólny problem, odrębne metody
+
+W numerze 92 encykliki *Fides et ratio* [16] Jan Paweł II opisuje zadania teologii wobec współczesnej kultury i potrzebę dialogu z filozofią bez utraty odrębności sposobów poznania. W katolickiej perspektywie dokumentu odnowa metod przekazywania treści wiary nie jest równoznaczna ze zmianą ich sensu. Esej może więc rozwinąć analizę wspólnego pytania, a następnie wskazać, jakie przesłanki i narzędzia należą do refleksji filozoficznej, jakie do teologicznej oraz gdzie autor stawia własną tezę. Współpraca nie oznacza, że wszystkie argumenty mają identyczne podstawy lub jednakową moc dowodową.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A71 | Zmianę sposobu objaśniania nazwano zmianą doktryny. | Rozróżnij treść i formę. |
+| A72 | Współpracę dyscyplin utożsamiono z identycznością metod. | Wskaż odrębne uzasadnienia. |
+| A73 | Zastrzeżenie filozoficzne uznano za ocenę osoby wierzącej. | Oceń argument, nie osobę. |
+| A74 | Własną interpretację nazwano dosłowną tezą dokumentu. | Wprowadź jasną atrybucję. |
+| A75 | Przykład kulturowy uznano za jedyny możliwy sposób objaśnienia. | Zachowaj jego kontekst i granice. |
+| A76 | Wniosek opiera się wyłącznie na autorytecie bez wyjaśnienia roli źródła. | Zaznacz charakter przesłanki w danej dyscyplinie. |
+
+**Autokontrola:** wybierz fikcyjne pytanie o odpowiedzialność za wspólne dobro. Zbuduj dwa krótkie argumenty, jeden filozoficzny i drugi teologiczny, wskazując źródło ich przesłanek oraz jedną wspólną kwestię. Nie oceniaj deklaracji światopoglądowej. Limit eseju 1000 słów, rubryka i waga pozostają bez zmian.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -363,5 +378,7 @@ W *Fides et ratio*, nr 91 [15], Jan Paweł II dostrzega osiągnięcia współcze
 14. Jan Paweł II. [Fides et ratio, nr 90](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 15. Jan Paweł II. [Fides et ratio, nr 91](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
+16. Jan Paweł II. [Fides et ratio, nr 92](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
