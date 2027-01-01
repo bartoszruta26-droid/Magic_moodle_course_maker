@@ -1138,3 +1138,22 @@ Steiner i wsp. [13] analizowali prospektywną kohortę osób w wieku 30–44 lat
 | RJ6 | Wynik grupowy przedstawiono jako osobistą prognozę. | Zachować kontekst i możliwość specjalistycznej konsultacji. |
 
 [H5P: cztery pola opisu rezerwy](h5p/06_07_cztery_pola_opisu_rezerwy.h5p) — klikalna plansza, cztery wybierane etapy, animacja 3,2 s i trzy decyzje z indywidualnym feedbackiem; współdzielony autorski szablon. Alternatywa tekstowa: populacja, marker, punkt końcowy, niepewność. Pakiet do pilotażu, test renderowania i import otwarte. Źródła aktualizowano w tej pracowni 28.12.2026.
+
+## 30. Pracownia: związek statystyczny a zdolność prognozowania
+
+Metaanaliza Lin i wsp. [15] objęła 11 badań z 4388 kobietami, oceniając wartość AMH w przewidywaniu ciąży naturalnej. Pole pod zbiorczą krzywą ROC wynosiło około 0,59, co wskazywało na ograniczoną zdolność rozróżniania wyników w analizowanych danych. Późniejsze badanie kohortowe [16] obejmujące 3150 kobiet raportowało statystyczny związek niższych stężeń AMH z czasem do poczęcia, przy uwzględnieniu współzmiennych. Nie wynika z tego, że oba projekty mierzyły identyczną właściwość. Współczynnik związku z czasem do zdarzenia nie jest polem pod krzywą ROC ani bezwzględnym indywidualnym prawdopodobieństwem. Należy uwzględnić różnice populacji, definicji punktu końcowego, analizy oraz możliwych konfliktów interesów. Wyniki nie uzasadniają samodzielnych prognoz płodności ani decyzji o leczeniu.
+
+| Karta | Materiał do oceny | Klucz |
+|---|---|---|
+| RJ7 | AUC 0,59 nazwano 59% szansą na ciążę. | Rozdziel miarę dyskryminacji i prawdopodobieństwo. |
+| RJ8 | Związek statystyczny nazwano doskonałą prognozą. | Rozróżnij właściwości modelu. |
+| RJ9 | Dwa odmienne punkty końcowe uznano za identyczne. | Sprawdź definicję. |
+| RJ10 | Wyniki starszej metaanalizy uznano za podsumowanie wszystkich późniejszych badań. | Sprawdź datę wyszukiwania. |
+| RJ11 | Dane grupowe potraktowano jako osobiste rokowanie. | Zachowaj granice. |
+| RJ12 | Uczestnika proszono o przedstawienie własnych wyników hormonalnych. | Użyj wyłącznie fikcyjnych danych. |
+
+**Warsztat:** przygotuj dwie abstrakcyjne metryki publikacji: jedna opisuje zdolność rozróżniania kategorii, druga związek ze zdarzeniem w czasie. Określ właściwe pytanie dla każdej i wskaż brakujące dane do porównania. Nie interpretuj własnych badań, nie prognozuj płodności i nie dobieraj leczenia.
+
+15. Lin C, Jing M, Zhu W i wsp. The Value of Anti-Müllerian Hormone in the Prediction of Spontaneous Pregnancy: A Systematic Review and Meta-Analysis. Front Endocrinol (Lausanne). 2021;12:695157. [PMID 34721287](https://pubmed.ncbi.nlm.nih.gov/34721287/), DOI 10.3389/fendo.2021.695157.
+
+16. Antimüllerian hormone levels are associated with time to pregnancy in a cohort study of 3,150 women. [PMID 38964587](https://pubmed.ncbi.nlm.nih.gov/38964587/). EN, odczyt obu 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez prognozowania indywidualnego. Recenzja kliniczna otwarta.
