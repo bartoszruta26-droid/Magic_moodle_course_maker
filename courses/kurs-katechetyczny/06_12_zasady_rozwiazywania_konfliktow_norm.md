@@ -90,7 +90,7 @@ Kan. 24 §1 wyklucza nabycie mocy prawa przez zwyczaj sprzeczny z prawem Bożym.
 
 ### Ćwiczenie interaktywne i omówienie
 
-[Otwórz pakiet H5P: zwyczaj i norma](h5p/06_12_cztery_pola_opisu_zwyczaju.h5p). Trzy pytania sprawdzają rozpoznanie przesłanek, rozróżnienie intencji od regularności i granicę prawa Bożego. Animacja przeprowadza uczestnika przez cztery pola. Alternatywą bez animacji są karty D1–D6 powyżej. Po rozwiązaniu wybierz jedną kartę, uzasadnij odpowiedź numerem kanonu i nazwij brakujące dane. Nie rozstrzygaj w ramach ćwiczenia statusu rzeczywistych wspólnot ani indywidualnych uprawnień.
+[Otwórz pakiet H5P: zwyczaj i norma](h5p/06_12_cztery_pola_opisu_zwyczaju.h5p). Trzy pytania sprawdzają rozpoznanie przesłanek, rozróżnienie intencji od regularności i granicę prawa Bożego. Animacja przeprowadza uczestnika przez cztery pola. Alternatywą bez animacji są karty D1–G6. Po rozwiązaniu wybierz jedną kartę, uzasadnij odpowiedź numerem kanonu i nazwij brakujące dane. Nie rozstrzygaj w ramach ćwiczenia statusu rzeczywistych wspólnot ani indywidualnych uprawnień.
 
 ## 6.1. Laboratorium E: wykładnia autentyczna i rozstrzygnięcie sprawy jednostkowej
 
@@ -122,6 +122,21 @@ Konstytucja apostolska *Praedicate Evangelium* w art. 175–178 [8] opisuje zada
 
 **Warsztat:** opracuj tabelę czterech abstrakcyjnych dokumentów: komentarz, wyjaśnienie, propozycja i akt prawny. Opisz autora, status, zakres i źródło potwierdzenia. Porównaj art. 176–178 z kan. 16 i uzasadnij jedną różnicę w języku dostępnym dla odbiorcy bez przygotowania prawniczego. Nie dokonuj wiążącej wykładni ani nie rozstrzygaj indywidualnych spraw.
 
+## 6.3. Laboratorium G: przygotowanie tekstu, sprawdzenie zgodności i rozstrzygnięcie
+
+Artykuły 179–181 konstytucji *Praedicate Evangelium* [9] rozróżniają formy pomocy prawnej Dykasterii ds. Tekstów Prawnych, sprawdzanie odpowiednich dekretów przedkładanych przez właściwą dykasterię oraz badanie zgodności określonych aktów niższych ustawodawców z prawem powszechnym na prośbę zainteresowanych. Przygotowanie dokumentu i jego ocena prawna są odrębnymi czynnościami od wydania aktu przez właściwą władzę. Nie każdy tekst, który korzysta z języka kanonicznego, ma moc normy. W katechezie nie przypisujemy sobie funkcji dykasterii i nie rozstrzygamy statusu osób lub wspólnot.
+
+| Karta | Materiał fikcyjny | Wzorcowy wynik |
+|---|---|---|
+| G1 | Projekt instrukcji nazwano obowiązującym aktem. | Ustal etap i podstawę. |
+| G2 | Pomoc redakcyjną uznano za kompetencję do wydania dowolnego dekretu. | Rozdziel funkcje. |
+| G3 | Ocenę prawną aktu nazwano pełnym rozstrzygnięciem każdej sprawy jednostkowej. | Zachowaj przedmiot i zakres. |
+| G4 | Niższy akt uznano automatycznie za zgodny z powszechnym. | Sprawdź źródło i właściwą kompetencję. |
+| G5 | Wniosek o sprawdzenie zastąpił wynik sprawdzenia. | Zapisz rzeczywisty status. |
+| G6 | Powołanie się na projekt ma usprawiedliwić krzywdę. | Nie zastępuj ochrony osoby pozorną normą. |
+
+**Warsztat:** opracuj cztery fikcyjne metryki tekstów: projekt, uwagi redakcyjne, wniosek o ocenę zgodności oraz udokumentowany wynik właściwej oceny. W każdej wskaż autora, formę, zakres i niewiadomą. Nie sporządzaj aktów naśladujących rzeczywiste dokumenty kanoniczne i nie dokonuj wiążącej wykładni.
+
 ## 7. Bibliografia
 
 1. Katechizm Kościoła Katolickiego, 1786–1789. [Wybór zgodny z sumieniem](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html).
@@ -135,5 +150,7 @@ Konstytucja apostolska *Praedicate Evangelium* w art. 175–178 [8] opisuje zada
 7. Codex Iuris Canonici. Liber I, can. 16. [Ecclesiastical Laws](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 8. Franciszek. Konstytucja apostolska *Praedicate Evangelium*, 19.03.2022, art. 175–178. [Tekst polski](https://www.vatican.va/content/francesco/pl/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
+
+9. Franciszek. [Praedicate Evangelium, art. 179–181](https://www.vatican.va/content/francesco/pl/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html), PL, 2022; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 Źródła 1–5 sprawdzono 24.12.2026. Materiał wymaga niezależnej recenzji teologicznej i prawnej oraz próby importu Moodle. Kolejny temat: 7.1. Człowiek jako osoba, a nie przedmiot władzy.
