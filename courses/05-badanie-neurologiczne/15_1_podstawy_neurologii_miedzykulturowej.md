@@ -1158,12 +1158,12 @@ Flores i wsp. [38] przeanalizowali nagrane rozmowy podczas 57 wizyt w dwóch ped
 
 | Karta | Modelowy materiał | Odpowiedź wzorcowa |
 |---|---|---|
-| MK1 | 1884 błędy opisano jako 1884 poszkodowane osoby. | Rozdziel jednostki. |
-| MK2 | Potencjalną konsekwencję uznano za udokumentowaną szkodę. | Zachowaj status oceny. |
-| MK3 | Wynik z pediatrii przedstawiono jako osobne badanie wszystkich pacjentów neurologicznych. | Wskaż granicę populacji. |
-| MK4 | Nie rozróżniono relacji tłumacza i wypowiedzi pacjenta. | Zachowaj źródło wiadomości. |
-| MK5 | Barierę językową nazwano zaburzeniem poznawczym. | Nie utożsamiaj komunikacji z rozpoznaniem. |
-| MK6 | W nagłym zagrożeniu oczekuje się na zakończenie ćwiczenia. | Nie opóźniaj właściwej pomocy. |
+| MK7 | 1884 błędy opisano jako 1884 poszkodowane osoby. | Rozdziel jednostki. |
+| MK8 | Potencjalną konsekwencję uznano za udokumentowaną szkodę. | Zachowaj status oceny. |
+| MK9 | Wynik z pediatrii przedstawiono jako osobne badanie wszystkich pacjentów neurologicznych. | Wskaż granicę populacji. |
+| MK10 | Nie rozróżniono relacji tłumacza i wypowiedzi pacjenta. | Zachowaj źródło wiadomości. |
+| MK11 | Barierę językową nazwano zaburzeniem poznawczym. | Nie utożsamiaj komunikacji z rozpoznaniem. |
+| MK12 | W nagłym zagrożeniu oczekuje się na zakończenie ćwiczenia. | Nie opóźniaj właściwej pomocy. |
 
 **Warsztat:** opracuj neutralne fikcyjne wiersze z oznaczeniem liczby rozmów, uwag do przekładu oraz statusu ich weryfikacji. W grupie A 10 rozmów zawiera 20 uwag, w grupie B 15 rozmów zawiera 30. Oba ilorazy wynoszą 2 uwagi na rozmowę; nie opisują proporcji ludzi ze szkodą. Nie nagrywamy rzeczywistych osób, nie przeprowadzamy testów klinicznych ani nie interpretujemy indywidualnych wyników. Oceniana jest poprawność rozróżnienia danych.
 
