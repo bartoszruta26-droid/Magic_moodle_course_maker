@@ -119,9 +119,24 @@ W retrospektywnym badaniu [6] z Pakistanu analizowano 910 przypadków z dostępe
 
 **Warsztat:** dwa zespoły opisują 20 fikcyjnych figur, stosując szeroką kategorię kształtu i bardziej szczegółowy opis. Zgodność kształtu występuje w 18 parach (90%), pełnego opisu w 12 (60%). To nie są wyniki badań klinicznych. Wskaż przedmiot każdej oceny i nie przypisuj rozbieżności automatycznie błędowi jednostki. Nie fotografuj ludzi ani nie ustalaj leczenia.
 
+## Stanowisko I. Mała podgrupa i czynniki związane ze zgodnością
+
+Sindi i Aljohani [7] oceniali zgodność zapisów klinicznych i histopatologicznych zmian jamy ustnej oraz okolicy szczękowo-twarzowej na podstawie dokumentacji z jednego ośrodka w Arabii Saudyjskiej. Ogólny odsetek zgodności wyniósł 44,1%. W pewnych małych podgrupach lokalizacyjnych wysokie odsetki dotyczyły niewielkiej liczby przypadków (np. pięciu zgodnych opisów spośród siedmiu). W badaniu analizowano również związki z właściwościami dokumentowanych zmian i cechami osób kierujących. Zależność statystyczna po uwzględnieniu części zmiennych nie dowodzi przyczynowości ani nie stanowi oceny kompetencji konkretnego lekarza. Wynik dotyczy wybranej dokumentacji z określonej placówki.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU37 | Wysoki odsetek z małej podgrupy uznano za równie precyzyjny jak wynik dużej grupy. | Sprawdź liczebność i niepewność. |
+| JU38 | Opis zgodności nazwano miarą występowania zmian. | Rozdziel przedmiot pomiaru. |
+| JU39 | Związek z cechą kierującego uznano za udowodnioną przyczynę. | Oceń ograniczenia obserwacyjnego projektu. |
+| JU40 | Wynik jednego ośrodka rozszerzono na wszystkie przypadki. | Zachowaj dobór próby. |
+| JU41 | Brak raportu uznano za potwierdzenie zgodności. | Oznacz brak danych. |
+| JU42 | Karta szkoleniowa ma przesądzić o rozpoznaniu. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** porównaj dwa fikcyjne zbiory neutralnych symboli: zgodność 5/7 ≈ 71,4% oraz 50/70 ≈ 71,4%. Odsetki są jednakowe, ale wielkości prób różne. Przygotuj metrykę przedmiotu, licznika, mianownika i ograniczenia. Nie wykonuj oględzin, zdjęć ludzi ani nie kwalifikuj do badania.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU36. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU42. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -136,5 +151,7 @@ W retrospektywnym badaniu [6] z Pakistanu analizowano 910 przypadków z dostępe
 5. Keshwar S, Jain N, Raut T i wsp. A Retrospective Analysis of Concordance Between Clinical and Histopathologic Diagnoses and Completeness of Oral Biopsy Forms at a Tertiary Dental Hospital in Eastern Nepal. Int J Dent. 2024;2024:2528353. [PMID 39391532](https://pubmed.ncbi.nlm.nih.gov/39391532/), DOI 10.1155/2024/2528353. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularzy.
 
 6. Analysis of Discrepancy Index between Clinical and Histopathological Diagnosis of Oral Lesions. [PMID 37774073](https://pubmed.ncbi.nlm.nih.gov/37774073/), DOI 10.31557/APJCP.2023.24.9.3207. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
+
+7. Sindi AM, Aljohani K. Agreement Between Clinical and Histopathological Diagnoses of Oral and Maxillofacial Lesions and Influencing Factors: A Five-Year Retrospective Study. Clin Cosmet Investig Dent. 2024;16:273–282. [PMID 39220270](https://pubmed.ncbi.nlm.nih.gov/39220270/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11366236/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
