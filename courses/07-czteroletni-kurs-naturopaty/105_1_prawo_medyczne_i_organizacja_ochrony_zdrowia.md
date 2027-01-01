@@ -164,7 +164,22 @@ Rzecznik Praw Pacjenta [11] wyjaśnia prawo do nieodpłatnego otrzymania pierwsz
 
 **Warsztat:** przygotuj trzy modelowe wnioski o abstrakcyjne pliki A–C. W A zachowaj informację o pierwszym wniosku, w B o wcześniejszym udostępnieniu, w C o odmiennym zakresie. Oznacz pytania otwarte do odpowiedzialnego podmiotu, bez podawania stawek. Nie twórz rzeczywistych rachunków ani nie udostępniaj danych.
 
-[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM36. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
+## 8.7. Pracownia J — okres przechowywania a bezpieczeństwo dokumentacji
+
+Art. 29 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta oraz objaśnienia RPP [12] określają podstawową regułę przechowywania dokumentacji medycznej przez 20 lat, liczonych od końca roku ostatniego wpisu, i wskazują wyjątki dla określonych kategorii. Zasady te nie są jednak automatycznie regułami dla każdego pliku biurowego. Należy odróżniać ostatni wpis od daty eksportu pliku, ustalić charakter dokumentacji i właściwą podstawę. Upływ wyliczonego okresu nie stanowi samodzielnego polecenia usunięcia dokumentu; rzeczywiste działania wymagają sprawdzenia aktualnych przepisów, wyjątków, zasad odbioru dokumentacji i kompetencji. W pracowni nie przetwarzamy danych pacjentów i nie usuwamy dokumentów.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| PM37 | Datę ostatniego eksportu nazwano datą ostatniego wpisu. | Rozdziel rodzaje dat. |
+| PM38 | Jedną regułę rozszerzono na każdą kategorię. | Sprawdź wyjątki i zakres. |
+| PM39 | Brak daty zastąpiono domysłem. | Oznacz niewiadomą. |
+| PM40 | Kopię uznano za dowód zachowania dostępności archiwum. | Sprawdź odrębnie status i dostęp. |
+| PM41 | Zmianę miejsca przechowywania nazwano ustaniem odpowiedzialności. | Zachowaj właściwą rolę podmiotu. |
+| PM42 | Uczestnika proszono o realne usunięcie dokumentu. | Poprzestań na abstrakcyjnej karcie. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze z kategorią, datą odniesienia, statusem i pytaniem do odpowiedzialnego podmiotu. Jeżeli w abstrakcyjnym przykładzie stosuje się okres 20 lat od końca roku 2026, kończy się on z końcem 2046 r. To ćwiczenie rachunkowe, a nie dyspozycja zniszczenia rzeczywistych dokumentów. Wskaż, jakie dane i wyjątki należałoby jeszcze zweryfikować.
+
+[H5P — cztery pola informacji](h5p/105_01_cztery_pola_opisu_uprawnien.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana. Alternatywa tekstowa: karty PM1–PM42. Pakiet content-only wymaga bibliotek z manifestu, import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowa praktyki.
 
 ## 9. Źródła
 
@@ -185,5 +200,7 @@ Rzecznik Praw Pacjenta [11] wyjaśnia prawo do nieodpłatnego otrzymania pierwsz
 10. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 27 ust. 1–4, [Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 11. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej); ustawa o prawach pacjenta, art. 28, [tekst ELI](https://eli.gov.pl/api/acts/DU/2024/581/text.html). PL, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję prawa.
+
+12. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, art. 29, [tekst jednolity](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240000581/U/D20240581Lj.pdf#page=19); RPP, [warunki przechowywania dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-pacjenta-do-dokumentacji-medycznej--w-jakich-warunkach-powinna-byc-przechowywana-dokumentacja-medyczna-pacjentow-przez-podmioty-udzielajace-swiadczen-zdrowotnych). PL, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Weryfikacja aktualnego prawa wymagana.
 
 Przed publikacją konieczne sprawdzenie aktualności przepisów, recenzja prawna i walidacja importu Moodle.
