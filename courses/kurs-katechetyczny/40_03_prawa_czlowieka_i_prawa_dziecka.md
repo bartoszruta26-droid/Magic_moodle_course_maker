@@ -56,7 +56,7 @@ W przypadku rzeczywistego zagrożenia nie odraczamy kontaktu z odpowiedzialną o
 
 ## 7. H5P i kryteria oceny
 
-[Interaktywna pracownia H5P](h5p/40_03_cztery_pola_opisu_praw_dziecka.h5p) zawiera animowane wprowadzenie i trzy pytania decyzyjne z informacją zwrotną. Alternatywą tekstową są tabele i karty powyżej. Pakiet wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle. Ocena obejmuje poprawność rozróżnienia źródeł, ochronę godności, rozpoznanie zakresu odpowiedzialności i bezpieczne postępowanie. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia H5P](h5p/40_03_cztery_pola_opisu_praw_dziecka.h5p) zawiera animowane wprowadzenie i trzy pytania decyzyjne z informacją zwrotną. Alternatywą tekstową są tabele i karty PD1–PD18. Pakiet wymaga testu importu, obsługi klawiaturą i dostępności w docelowym Moodle. Ocena obejmuje poprawność rozróżnienia źródeł, ochronę godności, rozpoznanie zakresu odpowiedzialności i bezpieczne postępowanie. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 8. Stanowisko D. Prywatność i ochrona przed przemocą
 
@@ -75,6 +75,21 @@ Artykuły 16 i 19 Konwencji o prawach dziecka [5] obejmują odpowiednio ochronę
 
 **Warsztat:** przygotuj trzy modelowe komunikaty dorosłego: potwierdzenie wysłuchania, wyjaśnienie możliwości uzyskania pomocy i wskazanie ochrony prywatności. Nie odgrywaj przemocy, nie zbieraj historii dzieci i nie obiecuj absolutnej tajemnicy. [Wersja Konwencji dla dzieci przygotowana przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) może służyć jako uzupełniająca lektura. Oceniaj znajomość zasad i bezpieczny sposób komunikacji, nie osobiste przeżycia lub deklaracje wiary.
 
+## 9. Stanowisko E. Dostępność i pełny udział w życiu wspólnoty
+
+Artykuł 23 Konwencji [6] dotyczy godnego życia dziecka z niepełnosprawnością oraz warunków wspierających jego samodzielność i udział we wspólnocie. Wskazuje również na pomoc i dostęp do odpowiednich usług, w określonym w traktacie zakresie. W katechezie można tę zasadę przełożyć na pytanie o warunki udziału, a nie o to, czy dziecko musi zasłużyć na przyjęcie. Wspólny cel zajęć nie wymaga od wszystkich identycznej metody pracy. Nie zakładamy z góry konkretnych potrzeb na podstawie wyglądu lub rozpoznania. Rozwiązanie uzgadniamy z zainteresowaną osobą i odpowiedzialnymi dorosłymi w granicach właściwych procedur.
+
+| Karta | Fikcyjna sytuacja | Kierunek reakcji |
+|---|---|---|
+| PD13 | Film bez napisów jest jedynym źródłem zadania. | Zaproponuj równoważny tekst. |
+| PD14 | Osoba potrzebuje dodatkowego czasu, a grupa uznaje to za przywilej. | Rozróżnij dostępność i ocenę celu. |
+| PD15 | Organizator domaga się publicznego ujawnienia diagnozy. | Chroń prywatność. |
+| PD16 | Pomoc zaplanowano bez wysłuchania dziecka. | Zapewnij dostępną formę wyrażenia potrzeb. |
+| PD17 | Uczestnika wykluczono z zadania z powodu trudności w komunikacji. | Rozważ alternatywną, równoważną formę udziału. |
+| PD18 | Brak odpowiedzi na ankietę uznano za brak potrzeb. | Zachowaj status niewiadomy. |
+
+**Warsztat:** przygotuj modelowe zadanie ze wspólnym kryterium merytorycznym w trzech postaciach: ustnej, pisemnej i obrazkowej z opisem tekstowym. Sprawdź równoważność celu i możliwość samodzielnego wyboru formy. Nie pytaj o rzeczywiste niepełnosprawności uczestników ani nie zmieniaj ich ocen na podstawie ujawnionych informacji.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego, 1929–1933. [Respect for the human person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html). Odczyt 31.12.2026.
@@ -83,5 +98,7 @@ Artykuły 16 i 19 Konwencji o prawach dziecka [5] obejmują odpowiednio ochronę
 4. Rzecznik Praw Dziecka. [Zmiany w telefonie zaufania](https://brpd.gov.pl/2024/04/02/zmiany-w-telefonie-zaufania-numer-800-12-12-12-teraz-tylko-dla-dzieci-i-nastolatkow/). Odczyt 31.12.2026.
 
 5. ONZ. Convention on the Rights of the Child, art. 16 i 19. [Tekst udostępniony przez UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależna weryfikacja pedagogiczna i prawna otwarta.
+
+6. ONZ. Convention on the Rights of the Child, art. 23. [Tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Weryfikacja pedagogiczna i prawna otwarta.
 
 Parafrazy, fikcyjne przypadki i grafika autorskie; bez danych osobowych. Niezależna recenzja i testy Moodle pozostają otwarte.
