@@ -169,9 +169,24 @@ Art. 32 ustawy o dozorze technicznym [10] przewiduje możliwość odmowy wykonan
 
 **Warsztat:** przygotuj cztery fikcyjne etapy: warunki, status czynności, status dokumentu i status odbioru. Zaznacz różnicę między brakiem potwierdzenia a odmową. Nie twórz wzorów urzędowych, nie przeprowadzaj kontroli i nie uruchamiaj urządzeń.
 
+## 5H. Stanowisko K — zadania UDT a granice odpowiedzialności pracownika
+
+Art. 37 ustawy o dozorze technicznym [11] określa zakres działania Urzędu Dozoru Technicznego. Obejmuje on m.in. nadzorowanie przestrzegania przepisów, podejmowanie rozstrzygnięć w sprawach dozoru, prowadzenie ewidencji, analizę przyczyn uszkodzeń oraz inicjowanie działań służących bezpieczeństwu. To różne kategorie aktywności instytucji. Pracownik gabinetu nie przejmuje jej kompetencji na podstawie przeczytania informacji o urządzeniu, udziału w zajęciach ani wypełnienia listy kontrolnej. Zakres dozoru konkretnego urządzenia wymaga ustalenia aktualnych przepisów i danych technicznych przez właściwe osoby.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD49 | Materiał informacyjny UDT nazwano decyzją dla każdego urządzenia. | Oddziel informację ogólną od rozstrzygnięcia konkretnej sprawy. |
+| UD50 | Zapis ewidencyjny uznano za dowód aktualnego stanu technicznego. | Zachowaj odrębne znaczenie dokumentów. |
+| UD51 | Analizę przyczyn uszkodzeń pomylono z zezwoleniem na pracę. | Rozpoznaj cel opracowania. |
+| UD52 | Wynik ćwiczenia nazwano uprawnieniem inspektora. | Nie przypisuj uczestnikowi kompetencji urzędowych. |
+| UD53 | Nieustalony zakres dozoru opisano jako brak obowiązku. | Zachowaj niewiadomą i potrzebę właściwego ustalenia. |
+| UD54 | Kursant otrzymuje polecenie wykonania rzeczywistej próby. | Zastosuj wyłącznie fikcyjną analizę zapisu. |
+
+**Warsztat:** rozdziel sześć abstrakcyjnych kart na trzy grupy: informacja, czynność nadzoru, dokument rozstrzygający. Jeżeli karta nie pozwala określić rodzaju, przenieś ją do grupy „nieustalone” i dopisz pytanie o źródło. Nie twórz urzędowych formularzy ani nie podejmuj czynności przy urządzeniach.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD48. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD54. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -194,6 +209,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 9. Ustawa o dozorze technicznym, art. 26, 29–31. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 10. Ustawa o dozorze technicznym, art. 32–33. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+11. Ustawa o dozorze technicznym, art. 37. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=21), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
