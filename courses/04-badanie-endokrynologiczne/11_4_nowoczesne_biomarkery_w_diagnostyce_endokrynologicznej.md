@@ -158,6 +158,21 @@ Steward i wsp. [9] w prospektywnym, zaślepionym badaniu przeprowadzonym w dzies
 
 **Warsztat:** 257/286 ≈ 89,9% opisów molekularnych było informatywnych w odpowiednio dobranej grupie. Pozostałe 29 opisów, czyli około 10,1%, nie należą automatycznie do kategorii ujemnej. Uczestnik sporządza metrykę etapu kwalifikacji, jednostki obserwacji, kompletności i niepewności. Nie pobiera próbek, nie interpretuje rzeczywistych danych genomowych i nie podejmuje decyzji klinicznych.
 
+## 9. Stacja I. Utrata obserwacji i różne metody potwierdzania wyniku
+
+Kim i wsp. [10] przeprowadzili prospektywną obserwację po wcześniejszym randomizowanym badaniu porównującym dwie metody molekularne. Spośród 176 guzków z wynikiem ujemnym lub opisanym jako łagodny 14 poddano od razu leczeniu operacyjnemu, a 162 objęto obserwacją. Autorzy zgłosili utratę dalszej obserwacji 44 osób. Nie każda obserwowana zmiana miała histologiczną weryfikację, dlatego nie należy traktować nieodnotowania zdarzenia jako bezpośredniego potwierdzenia jego braku we wszystkich przypadkach. Liczba osób utraconych z obserwacji i liczba guzków są odrębnymi jednostkami. Wynik nie stanowi gwarancji dla żadnej osoby ani zalecenia postępowania.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| MH7 | Brak dalszego kontaktu uznano za potwierdzenie prawidłowego wyniku. | Oznacz brak obserwacji. |
+| MH8 | Liczbę utraconych osób odjęto wprost od liczby guzków. | Rozdziel jednostki. |
+| MH9 | Obserwację obrazową nazwano histologiczną weryfikacją. | Zachowaj metodę odniesienia. |
+| MH10 | Wyniki jednego ośrodka przypisano każdej populacji. | Wskaż ograniczenie doboru. |
+| MH11 | Wcześniejszą próbę i dalszą obserwację zsumowano jako niezależne kohorty. | Sprawdź wspólne pochodzenie. |
+| MH12 | Wynik publikacji wykorzystano do decyzji o leczeniu kursanta. | Nie podejmuj takiej decyzji. |
+
+**Warsztat:** 14/176 ≈ 8,0% oraz 162/176 ≈ 92,0% oznaczają udziały guzków według dwóch etapów opisanych w badaniu. Nie są miarą trafności testu ani indywidualnym prawdopodobieństwem. Przygotuj metrykę etapu, jednostki, odniesienia i ograniczenia. Nie wykonuj badań, nie pobieraj próbek ani nie ustalaj postępowania.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -173,5 +188,7 @@ Steward i wsp. [9] w prospektywnym, zaślepionym badaniu przeprowadzonym w dzies
 8. Effectiveness of Molecular Testing Techniques for Diagnosis of Indeterminate Thyroid Nodules: A Randomized Clinical Trial. [PMID 33300952](https://pubmed.ncbi.nlm.nih.gov/33300952/), EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji testu.
 
 9. Steward DL, Carty SE, Sippel RS i wsp. Performance of a Multigene Genomic Classifier in Thyroid Nodules With Indeterminate Cytology: A Prospective Blinded Multicenter Study. JAMA Oncol. 2019;5(2):204–212. [PMID 30419129](https://pubmed.ncbi.nlm.nih.gov/30419129/), DOI 10.1001/jamaoncol.2018.4616. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendowania testu.
+
+10. Kim NE, Raghunathan RS, Hughes EG i wsp. Bethesda III and IV Thyroid Nodules Managed Nonoperatively After Molecular Testing With Afirma GSC or Thyroseq v3. J Clin Endocrinol Metab. 2023;108(9):e698–e703. [PMID 36995878](https://pubmed.ncbi.nlm.nih.gov/36995878/), DOI 10.1210/clinem/dgad181. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji postępowania.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
