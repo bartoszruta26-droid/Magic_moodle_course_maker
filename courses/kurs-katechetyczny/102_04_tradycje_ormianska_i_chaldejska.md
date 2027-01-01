@@ -126,9 +126,24 @@ CCEO, kan. 39–41 [11], ujmuje obrządki Kościołów wschodnich jako dziedzict
 
 **Warsztat:** przygotuj trzy noty do fikcyjnego szkolenia: dla osoby prowadzącej zajęcia, dla osoby odpowiedzialnej za materiały i dla uczestnika. W każdej wskaż właściwy zakres informacji i kwestię do przekazania kompetentnej osobie. Zachowaj dobrowolność i prywatność. Nie odtwarzaj obrzędów ani nie ustanawiaj norm.
 
+## 4.6. Pracownia G — opieka duszpasterska a przynależność do Kościoła sui iuris
+
+CCEO, kan. 38 [12], rozróżnia powierzenie wiernych Kościoła wschodniego opiece hierarchy lub proboszcza innego Kościoła sui iuris od ich przynależności do własnego Kościoła. Powierzenie opieki nie powoduje samo przez się przeniesienia przynależności. Kan. 31 zakazuje nakłaniania wiernego do przejścia do innego Kościoła sui iuris. W praktyce edukacyjnej poznawanie liturgii, korzystanie z duszpasterskiej pomocy i status kanoniczny to odrębne kwestie. Nie można ustalać przynależności osoby wyłącznie na podstawie języka, miejsca zamieszkania lub uczestnictwa w wydarzeniu. Szczególne sytuacje wymagają oceny kompetentnej władzy kościelnej według aktualnego prawa.
+
+| Karta | Materiał modelowy | Rozwiązanie |
+|---|---|---|
+| OT37 | Powierzenie opieki nazwano automatyczną zmianą przynależności. | Rozdziel porządki. |
+| OT38 | Miejsce zamieszkania uznano za dowód przynależności. | Sprawdź zakres informacji. |
+| OT39 | Znajomość obrządku ma oznaczać zmianę statusu. | Rozróżnij wiedzę i sytuację kanoniczną. |
+| OT40 | Udział w zajęciach uzależniono od deklaracji przejścia. | Nie nakłaniaj; uszanuj dobrowolność. |
+| OT41 | Niejasny status wpisano jako potwierdzony. | Zapisz niewiadomą. |
+| OT42 | Kursant ma rozstrzygać rzeczywistą sprawę przynależności. | Wskaż kompetentną osobę, nie wydawaj decyzji. |
+
+**Warsztat:** opracuj modelowy opis wydarzenia edukacyjnego dla wiernych różnych tradycji. Zapisz osobno charakter wydarzenia, zakres opieki i kwestie kanoniczne do ewentualnego wyjaśnienia. Unikaj danych osób, nacisku na zmianę przynależności oraz odtwarzania obrzędów.
+
 ## 5. H5P i samoocena
 
-[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT36. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
+[H5P — cztery pola tradycji](h5p/102_04_cztery_pola_tradycji.h5p): trzy interaktywne pytania z objaśnieniami i animacja czterech numerowanych etapów. Alternatywa tekstowa: tabela pojęć i karty OT1–OT42. Pakiet content-only wymaga bibliotek z manifestu; próba importu, renderowania oraz dostępności w Moodle otwarte.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła i zachowanie granic interpretacji. Ocenia się argumentację, nie przynależność wyznaniową. Cel 2500–3500 słów, minimum połowa praktyki; niezależna recenzja teologiczna i kanoniczna.
 
@@ -150,5 +165,7 @@ Po dwa punkty za poprawną nazwę, rozróżnienie tradycji, wskazanie źródła 
 10. Sobór Watykański II. *Orientalium Ecclesiarum*, 2–4, 21.11.1964. [EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html). Odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Recenzja kanoniczna otwarta.
 
 11. Jan Paweł II. CCEO, kan. 39–41. [Tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualne normy i recenzję kanonisty.
+
+12. Jan Paweł II. CCEO, kan. 31 i 38. [Tekst łaciński](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Wymagana recenzja kanonisty.
 
 LA/EN/IT, odczyt 31.12.2026. Parafrazy, scenariusze i grafiki autorskie; bez reprodukcji dokumentów lub tekstów liturgicznych.
