@@ -134,9 +134,24 @@ Sindi i Aljohani [7] oceniali zgodność zapisów klinicznych i histopatologiczn
 
 **Warsztat:** porównaj dwa fikcyjne zbiory neutralnych symboli: zgodność 5/7 ≈ 71,4% oraz 50/70 ≈ 71,4%. Odsetki są jednakowe, ale wielkości prób różne. Przygotuj metrykę przedmiotu, licznika, mianownika i ograniczenia. Nie wykonuj oględzin, zdjęć ludzi ani nie kwalifikuj do badania.
 
+## Stanowisko J. Długie okno obserwacji i zmieniające się klasyfikacje
+
+Shamloo i wsp. [8] analizowali retrospektywnie 7901 przypadków zmian tkanek miękkich jamy ustnej skierowanych do zakładu patologii irańskiej uczelni stomatologicznej w latach 1996–2022. Dane pochodziły z archiwum. W tak długim przedziale czasowym narzędzia opisu i zasady klasyfikacji mogą się zmieniać. Nie oznacza to, że autorzy wykazali konkretną zmianę praktyki w każdym roku. Aby porównać dwa okresy, trzeba ustalić definicję przypadku, zakres dostępnej dokumentacji, sposób skierowania oraz kryteria zgodności. Duża liczebność nie usuwa ograniczeń doboru przypadków ani nie gwarantuje porównywalności kategorii.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| JU43 | Wszystkie wpisy archiwalne opisano jako obserwacje prospektywne. | Zachowaj typ badania. |
+| JU44 | 7901 przypadków uznano za reprezentatywny przekrój populacji. | Rozpoznaj dobór dokumentacji skierowanej. |
+| JU45 | Zmianę klasyfikacji nazwano zmianą częstości choroby. | Najpierw porównaj definicje. |
+| JU46 | Wybrany rok porównano z pełnym okresem bez denominacji. | Ujednolić jednostki, okres i mianownik. |
+| JU47 | Brak wpisu w archiwum uznano za wynik ujemny. | Oznaczyć brak danych. |
+| JU48 | Wnioski z publikacji mają zastąpić badanie uczestnika. | Nie dokonuj indywidualnej oceny. |
+
+**Warsztat:** dwa modelowe archiwa neutralnych figur: 80/100 zgodnych w okresie A i 180/300 w B. Łącznie 260/400 = 65%, a średnia prostego uśrednienia (80% + 60%)/2 = 70%. Wyjaśnij różnicę w ważeniu i wskaż, dlaczego nawet poprawne obliczenie nie uzasadnia połączenia nieporównywalnych kategorii. Pracuj wyłącznie na fikcyjnych danych, bez oględzin i fotografowania ludzi.
+
 ## H5P
 
-[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU42. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[Interaktywna pracownia](cztery_pola_opisu_jamy_ustnej.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabele i karty JU1–JU48. Pakiet wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -153,5 +168,7 @@ Sindi i Aljohani [7] oceniali zgodność zapisów klinicznych i histopatologiczn
 6. Analysis of Discrepancy Index between Clinical and Histopathological Diagnosis of Oral Lesions. [PMID 37774073](https://pubmed.ncbi.nlm.nih.gov/37774073/), DOI 10.31557/APJCP.2023.24.9.3207. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
 
 7. Sindi AM, Aljohani K. Agreement Between Clinical and Histopathological Diagnoses of Oral and Maxillofacial Lesions and Influencing Factors: A Five-Year Retrospective Study. Clin Cosmet Investig Dent. 2024;16:273–282. [PMID 39220270](https://pubmed.ncbi.nlm.nih.gov/39220270/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11366236/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
+
+8. Shamloo N, Afzali Z, Rezaeianjam M, Khanlari Goodarzi M. Evaluating the Harmony Between Clinical Observations and Pathological Findings in Oral Soft Tissue Lesions: A Two-Decade Retrospective Study of Diagnostic Consistency. J Maxillofac Oral Surg. 2025;24:24–29. [PMID 39902451](https://pubmed.ncbi.nlm.nih.gov/39902451/), DOI 10.1007/s12663-025-02447-x. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania tabel.
 
 Oryginalny rozdział i pliki głównej gałęzi zachowano. Grafika i przypadki autorskie; recenzja kliniczna pozostaje otwarta.
