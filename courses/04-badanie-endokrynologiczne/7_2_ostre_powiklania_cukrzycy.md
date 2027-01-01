@@ -1274,3 +1274,20 @@ W 30 fikcyjnych kartach 21 zawiera opis zgłoszonej bariery, 18 status dalszego 
 
 [H5P: cztery pola opisu](h5p/07_02_cztery_pola_opisu_ostrych_powiklan_cukrzycy.h5p) — hotspoty, etapy, GIF 3,2 s bez zapętlenia, trzy decyzje z informacją zwrotną. Alternatywa: źródło, chronologia, bariery i potwierdzenie. Pakiet content-only; recenzja kliniczna, renderowanie i dostępność Moodle pozostają otwarte.
 
+
+## 30. Pracownia: osoby, epizody i ponowne przyjęcia
+
+Konsensus międzynarodowy dotyczący przełomów hiperglikemicznych u dorosłych z 2024 r. [1], część 7, omawia zapobieganie nawrotom oraz różne okresy obserwacji po wypisie. Porównując dane o ponownych hospitalizacjach, trzeba rozróżnić osoby, zdarzenia i długość obserwacji. Źródło: [pełny tekst konsensusu](https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/), dostęp 01.01.2027, odsyłacz bez reprodukcji rycin. Warsztat wykorzystuje wyłącznie wymyślone zestawienia; nie jest narzędziem oceny indywidualnego ryzyka.
+
+| Karta | Problem analityczny | Rozwiązanie modelowe |
+|---|---|---|
+| OC7 | 20 osób, 5 przyjęć powtórnych u 3 osób. | Odsetek osób z powtórnym przyjęciem wynosi 3/20, nie 5/20. |
+| OC8 | Raport A dotyczy 30 dni, B całego roku. | Nie porównywać bez ujednolicenia okna obserwacji. |
+| OC9 | Jedna osoba wróciła dwukrotnie. | W zestawieniu osób liczyć raz, w zestawieniu epizodów dwa razy. |
+| OC10 | Powód ponownego przyjęcia nieznany. | Nie nazywać go nawrotem DKA bez potwierdzenia. |
+| OC11 | Utrata obserwacji u czterech osób. | Wyodrębnić brak danych; nie zakładać braku ponownej hospitalizacji. |
+| OC12 | Edukacja zaplanowana, brak potwierdzenia jej odbycia. | Rozdzielić plan, wykonanie i ocenę zrozumienia. |
+
+**Ćwiczenie obliczeniowe:** w modelowych 40 kartach 32 mają pełną obserwację, osiem niepełną; w pierwszej grupie sześć osób miało łącznie dziewięć ponownych przyjęć. 6/32 = 18,75% osób z udokumentowanym zdarzeniem w grupie obserwowanej; 9/32 to liczba zdarzeń na osobę, nie odsetek osób. Nie przypisujemy ośmiu pozostałym żadnego wyniku. Na plakacie zbiorczym trzeba podać oba mianowniki, okres oraz brakujące dane. 
+
+**Zadanie końcowe:** przygotuj jednozdaniowy opis wyniku bez słów „sukces leczenia” i „nieprzestrzeganie zaleceń”. Prawidłowa odpowiedź opisuje wyłącznie zarejestrowane zdarzenia i ograniczenia danych. Recenzja kliniczna pozostaje konieczna.
