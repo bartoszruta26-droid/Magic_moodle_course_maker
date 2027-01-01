@@ -131,11 +131,26 @@ W kolejnej analizie Fitbit Heart Study [7] uwzględniono 1057 uczestników z pow
 
 **Warsztat:** przygotuj dwie fikcyjne metryki dotyczące abstrakcyjnego zdarzenia X: w zbiorze A odnotowano 12 spośród 40 zdarzeń oczekiwanych w modelowym rejestrze, w zbiorze B model przewiduje 45%. Wynik 30% z A i estymacja 45% z B nie są automatycznie porównaniem skuteczności. Zapisz rodzaj danych, mianownik, cel i ograniczenie. Nie wykorzystuj realnych zapisów EKG ani nie ustalaj czasu monitorowania. W przypadku rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
 
+## Stanowisko I. Wskazanie do badania a odsetek udokumentowanych wyników
+
+Bazan i wsp. [8] analizowali retrospektywnie 1017 kolejnych rejestracji holterowskich w hiszpańskiej placówce, wykorzystując określoną definicję diagnostycznego wyniku. Raportowany odsetek takich wyników różnił się według powodu skierowania. Ogólny odsetek uzyskania wyniku spełniającego definicję nie jest czułością metody względem niezależnego punktu odniesienia ani proporcją wszystkich osób z arytmią. W analizie trzeba rozdzielić cel skierowania, jednostkę rejestracji, przyjętą definicję oraz ewentualne czynniki związane z doborem uczestników. Nie wyprowadzamy z danych indywidualnych zaleceń dotyczących monitorowania.
+
+| Karta | Materiał do oceny | Odpowiedź |
+|---|---|---|
+| DS43 | 1017 zapisów nazwano 1017 niezależnymi osobami. | Sprawdź jednostkę analizy. |
+| DS44 | Odsetek wyników nazwano czułością. | Ustal punkt odniesienia. |
+| DS45 | Różne cele skierowania uznano za jednakowe. | Zachowaj podgrupy. |
+| DS46 | Związek z cechą kliniczną uznano za dowód przyczynowości. | Sprawdź projekt badania. |
+| DS47 | Wynik jednej placówki uogólniono na wszystkie ośrodki. | Wskaż ograniczenie. |
+| DS48 | Obliczenie ma zastąpić ocenę pacjenta. | Nie dokonuj diagnozy ani wyboru metody. |
+
+**Warsztat:** dwa modelowe rejestry nieklinicznych zapisów A i B obejmują odpowiednio 40 oraz 60 wierszy. Określoną kategorię spełnia 10 i 12 zapisów. Wyniki 25% i 20% opisują udziały w odrębnych grupach; nie pozwalają ustalić czułości bez danych odniesienia. Przygotuj metrykę celu, jednostki, definicji i ograniczenia. Nie wykonuj pomiarów ani nie dobieraj czasu monitorowania.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS42. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS48. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -152,3 +167,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 6. Wasserlauf J i wsp. Accuracy of the Apple watch for detection of AF: A multicenter experience. J Cardiovasc Electrophysiol. 2023;34:1103–1107. [PMID 36942773](https://pubmed.ncbi.nlm.nih.gov/36942773/), DOI 10.1111/jce.15892. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Recenzja kliniczna otwarta.
 
 7. Lubitz SA, McConnell MV, Selvaggi C i wsp. Wearable Irregular Heart Rhythm Detection Recurrences and Electrocardiographic Atrial Fibrillation Confirmation: The Fitbit Heart Study. Circ Arrhythm Electrophysiol. 2025;18(7):e013565. [PMID 40557492](https://pubmed.ncbi.nlm.nih.gov/40557492/), DOI 10.1161/CIRCEP.124.013565. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji czasu monitorowania.
+
+8. Bazan V, Cediel G, Llibre C i wsp. Contemporary Yield of 24-hour Holter Monitoring: Role of Inter-Atrial Block Recognition. J Atr Fibrillation. 2019;12(2):2225. [PMID 32002114](https://pubmed.ncbi.nlm.nih.gov/32002114/), DOI 10.4022/jafib.2225. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
