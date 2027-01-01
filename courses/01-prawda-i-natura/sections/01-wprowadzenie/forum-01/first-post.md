@@ -149,6 +149,21 @@ We *Fratelli tutti* 218–219 [8] Franciszek wskazuje, że uznanie drugiego czł
 
 **Próba odpowiedzi:** wybierz abstrakcyjne zadanie forum i napisz je w dwóch wersjach językowych: specjalistycznej i przystępnej, bez zmiany tezy. Porównaj znaczenie przesłanek i dodaj pytanie sprawdzające zrozumienie. Nie wymagamy osobistych deklaracji ani nie zmieniamy warunków zaliczenia.
 
+## Pracownia VIII: wielość perspektyw i wspólne dobro
+
+W *Fratelli tutti* 220–221 [9] Franciszek podejmuje sprawę poszanowania różnorodności kulturowej i gotowości do kompromisu w dążeniu do wspólnego dobra. Odróżnia autentyczne uznanie odmienności od tolerancji pozornej oraz narzucania własnego interesu kosztem praw innych. W modelowym forum oznacza to potrzebę rzetelnej rekonstrukcji stanowiska przed jego krytyką. Nie każda propozycja kompromisu jest sprawiedliwa, szczególnie gdy dotyczy rezygnacji z czyjejś ochrony lub fundamentalnych praw. W ćwiczeniu nie prowadzimy realnego rozjemstwa ani nie żądamy osobistych deklaracji.
+
+| Karta | Fikcyjna sytuacja | Kierunek analizy |
+|---|---|---|
+| PD43 | Odrębną tradycję uznano za przeszkodę w każdej współpracy. | Rozpoznaj rzeczywiste pytanie. |
+| PD44 | Jeden sposób realizacji celu nazwano jedynym możliwym. | Porównaj przesłanki i alternatywy. |
+| PD45 | Wspólne dobro utożsamiono z wygodą większości. | Uwzględnij prawa i potrzeby innych. |
+| PD46 | Kompromis wymaga zrzeczenia się ochrony przed krzywdą. | Nie zastępuj ochrony porozumieniem. |
+| PD47 | Przypuszczenie o poglądach rozmówcy przedstawiono jako fakt. | Zachowaj źródło i niewiadomą. |
+| PD48 | Udział uzależniono od deklaracji osobistej. | Zapewnij równoważne fikcyjne zadanie. |
+
+**Próba odpowiedzi:** zaproponuj dwa równoważne sposoby wykonania fikcyjnego zadania grupowego. Opisz wspólny cel, różnice, koszt organizacyjny i warunek zachowania praw uczestników. Wskaż kwestię jeszcze nierozstrzygniętą. Nie zmieniamy terminów, minimum słów ani liczby komentarzy.
+
 ## Źródła
 
 1. KKK 2488–2492, [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), EN, odczyt 30.12.2026.
@@ -165,6 +180,8 @@ We *Fratelli tutti* 218–219 [8] Franciszek wskazuje, że uznanie drugiego czł
 7. Franciszek. [Fratelli tutti, 215–217](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne.
 
 8. Franciszek. [Fratelli tutti, 218–219](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne.
+
+9. Franciszek. [Fratelli tutti, 220–221](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne.
 
 Karty autorskie; nie zmieniono terminów, minimum słów ani liczby komentarzy. Recenzja teologiczna i pedagogiczna oraz test Moodle pozostają otwarte.
 
