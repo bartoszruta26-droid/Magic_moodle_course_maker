@@ -98,7 +98,7 @@ NICE NG211, pkt 1.3.1–1.3.3, wskazuje na wspólne ustalanie oraz regularny prz
 
 **Warsztat:** w 12 fikcyjnych kartach dziesięć zawiera opis priorytetu, osiem potwierdzony termin przeglądu, siedem oba pola. Kompletność obu: 7/12 ≈ 58,3%; co najmniej jedno: 11/12 ≈ 91,7%. To wskaźnik dokumentacji, nie skuteczności rehabilitacji. Przygotuj krótkie neutralne przekazanie do fikcyjnego zespołu. Nie wykonuj prób funkcjonalnych, nie modyfikuj leczenia.
 
-[Interaktywne H5P](h5p/58_01_cztery_pola_opisu_funkcjonowania.h5p): animowane cztery pola oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: OF1–OF12. Pakiet content-only, import i renderowanie w Moodle otwarte; cel 2500–3500 słów.
+[Interaktywne H5P](h5p/58_01_cztery_pola_opisu_funkcjonowania.h5p): animowane cztery pola oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: OF1–OF18. Pakiet content-only, import i renderowanie w Moodle otwarte; cel 2500–3500 słów.
 
 ## 6.1. Pracownia E — plan rehabilitacji i ciągłość informacji
 
@@ -115,6 +115,21 @@ NICE NG211, pkt 1.4.1–1.4.2 [8], wiąże opracowanie planu rehabilitacji po ur
 
 **Warsztat:** przygotuj cztery fikcyjne metryki, zawierające cel, stan dokumentacji, potwierdzony kontakt i ograniczenie. W 15 modelowych kartach dziesięć wskazuje kontakt, osiem termin przeglądu, sześć oba pola. Oba ma 40%, co najmniej jedno 12/15 = 80%. To miara kompletności informacji, nie skuteczności opieki. Opracuj zrozumiały komunikat o niewiadomej bez obietnicy, że plan jest bezpieczny lub rzeczywiście wdrożony. Nie przeprowadzaj prób funkcjonalnych, nie modyfikuj zaleceń i nie zbieraj danych uczestników.
 
+## 6.2. Pracownia F — monitorowanie postępu z odrębnymi źródłami informacji
+
+NICE NG211, pkt 1.5.10–1.5.11 [9], omawia monitorowanie rehabilitacji po urazie z uwzględnieniem odpowiednich miar zgłaszanych przez osobę i ocen specjalistów, a także informacji przekazywanych przez dzieci lub opiekunów stosownie do sytuacji. Dziennik osoby może wspierać rozmowę o postępie, lecz jego wpis nie zastępuje oceny klinicznej ani nie uprawnia do zmiany obciążeń. Przy porównywaniu informacji należy uwzględnić, kto dokonał zapisu, czego dotyczył wynik, kiedy powstał i czy zmienił się sposób gromadzenia danych. Ćwiczenie nie obejmuje wykonywania pomiarów funkcjonalnych.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| OF13 | Wypowiedź osoby nazwano wynikiem pomiaru specjalisty. | Zachowaj źródło. |
+| OF14 | Zmianę sposobu dokumentowania nazwano poprawą funkcji. | Sprawdź porównywalność. |
+| OF15 | Wpis opiekuna zastąpił wypowiedź dziecka. | Rozdziel relacje. |
+| OF16 | Brak wpisu w dzienniku uznano za brak trudności. | Zapisz niewiadomą. |
+| OF17 | Odnotowany postęp potraktowano jako zgodę na zmianę zaleceń. | Pozostaw decyzję właściwemu zespołowi. |
+| OF18 | Nagłe pogorszenie ma czekać na kolejny przegląd. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** w fikcyjnych rejestrach 18 kart dziesięć zawiera datę, dziewięć wyraźne źródło, sześć oba pola. Oba ma jedna trzecia kart, co najmniej jedno 13/18 ≈ 72,2%. Nie jest to miara poprawy klinicznej. Przygotuj neutralne przekazanie braków dotyczących daty i źródła, nie zbierając danych uczestników ani nie zmieniając terapii.
+
 ## Piśmiennictwo
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
@@ -127,5 +142,7 @@ NICE NG211, pkt 1.4.1–1.4.2 [8], wiąże opracowanie planu rehabilitacji po ur
 7. NICE. [NG211, 1.3 Setting rehabilitation goals](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=21), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur.
 
 8. NICE. [NG211, 1.4 Developing a rehabilitation plan and making referrals](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=23), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur.
+
+9. NICE. [NG211, 1.5.10–1.5.11](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=30), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania narzędzi.
 
 **Status:** opracowanie praktyczne do niezależnej recenzji i testu importu Moodle.
