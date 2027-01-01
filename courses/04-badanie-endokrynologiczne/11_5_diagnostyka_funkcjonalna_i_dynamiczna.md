@@ -63,6 +63,25 @@ Personalizacja oznacza wybór właściwej ścieżki przez uprawnioną osobę z u
 
 Ocena po 5 punktów za każdą stację. Kryteria: zgodność metody, dokumentowanie odstępstwa, poprawność rachunków i rozpoznanie pilności. Błąd dotyczący nieautoryzowanej prowokacji lub opóźnienia pomocy wymaga powtórzenia.
 
+## 5. Stacja interpretacji porównywalności metod
+
+Konsensus dotyczący akromegalii [3,6] wskazuje na znaczenie stosowania zwalidowanej metody oznaczenia IGF-I przy wyjaśnianiu niejednoznacznych wyników i potrzebę interpretacji w kontekście klinicznym. Oznaczenia wykonane innymi metodami, z odmiennymi zakresami odniesienia, nie stają się porównywalne tylko przez zapisanie ich w tych samych jednostkach. Wynik może mieć inny cel w rozpoznawaniu, monitorowaniu i ocenie przebiegu choroby. W ćwiczeniu nie wykonujemy testów, nie stosujemy progów diagnostycznych ani nie ustalamy decyzji o leczeniu.
+
+![Cztery pola porównywalności raportu](media/11_05_cztery_pola_opisu_testu_dynamicznego.svg)
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| DD1 | Dwie metody opisano jako identyczne wyłącznie na podstawie jednostki. | Sprawdź metryki metody. |
+| DD2 | Wynik bez zakresu odniesienia uznano za rozstrzygający. | Oznacz brak. |
+| DD3 | Zmieniono oznaczenie próbki bez śladu korekty. | Zachowaj historię dokumentacji. |
+| DD4 | Wynik monitorowania nazwano wynikiem rozpoznania. | Określ cel pomiaru. |
+| DD5 | Niejednoznaczny wynik uznano za dowód braku problemu. | Zachowaj niepewność. |
+| DD6 | Uczestnik ma wykonać samodzielny test dynamiczny. | Nie wykonuj rzeczywistych badań. |
+
+**Warsztat:** dwa modelowe raporty neutralnej wielkości X podają po 120 jednostek. W pierwszym zakres odniesienia modelu wynosi 50–150, w drugim 20–100. Nie wnioskuj o biologicznej zmianie; opisz metodę, jednostkę, zakres i czas. Przygotuj pytanie do osoby właściwej do oceny metody. Nie stosuj tych liczb do interpretacji hormonów.
+
+[Interaktywne H5P](h5p/11_05_cztery_pola_opisu_testu_dynamicznego.h5p): trzy pytania decyzyjne z objaśnieniami oraz wspólna animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: tabela i opis. Pakiet content-only do pilotażu w Moodle.
+
 ## Bibliografia
 
 1. Endocrine Society. [Primary Adrenal Insufficiency](https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency).
@@ -70,5 +89,7 @@ Ocena po 5 punktów za każdą stację. Kryteria: zgodność metody, dokumentowa
 3. [Consensus on criteria for acromegaly diagnosis and remission](https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/). 2024.
 4. Endocrine Society. [Primary Aldosteronism, 2025](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2).
 5. Endocrine Society. [Hormone Replacement in Hypopituitarism](https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism).
+
+6. Consensus on criteria for acromegaly diagnosis and remission. [Pełny tekst, interpretacja wyników niejednoznacznych](https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kryteriów i protokołów.
 
 Dostęp 25.12.2026. Do niezależnej recenzji klinicznej i próby importu Moodle.
