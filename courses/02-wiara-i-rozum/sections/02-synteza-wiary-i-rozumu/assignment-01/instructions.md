@@ -320,6 +320,21 @@ W *Fides et ratio*, nr 90 [14], Jan Paweł II przedstawia krytykę nihilizmu, wi
 
 **Autokontrola:** przygotuj trzy zdania o fikcyjnym sporze filozoficznym: definicję tezy, parafrazę uzasadnienia i własne zastrzeżenie. Sprawdź, czy żadne zdanie nie przypisuje rozmówcy poglądu, którego nie wyraził. Nie zmieniamy limitu 1000 słów, wagi ani rubryki. H5P pozostaje powiązany.
 
+## 20. Pracownia: opis nurtu i ocena konkretnej tezy
+
+W *Fides et ratio*, nr 91 [15], Jan Paweł II dostrzega osiągnięcia współczesnej filozofii w wielu dziedzinach, a zarazem zwraca uwagę na niejednoznaczność określenia postmodernizm oraz pytania o możliwości rozumu. Przy rekonstrukcji argumentu nazwa nurtu nie może zastępować dokładnego rozpoznania twierdzenia autora. Różne stanowiska bywają opisywane wspólnym terminem, choć mają odmienny zakres. W eseju warto wskazać konkretny fragment, zdefiniować używane pojęcie i dopiero potem ocenić przesłanki. Nie należy przypisywać każdej osobie identycznego stanowiska tylko dlatego, że używa określonej nazwy.
+
+| Karta | Modelowy zapis w eseju | Korekta |
+|---|---|---|
+| A65 | Nazwę epoki uznano za wyjaśnienie każdego argumentu. | Wskaż konkretną tezę. |
+| A66 | Dwie odmienne definicje terminu potraktowano jako tożsame. | Ustal kontekst użycia. |
+| A67 | Krytykę jednego nurtu przedstawiono jako odrzucenie całej współczesnej filozofii. | Zachowaj przedmiot krytyki. |
+| A68 | Własną ocenę przypisano autorowi encykliki. | Oddziel parafrazę i interpretację. |
+| A69 | Popularność etykiety zastępuje ocenę przesłanek. | Sprawdź uzasadnienie. |
+| A70 | Wymuszono deklarację światopoglądu. | Oceniaj argumentację i źródła. |
+
+**Autokontrola:** przygotuj neutralną metrykę hipotetycznej tezy filozoficznej: termin, definicja, źródło i zakres. Wskaż jedno możliwe nieporozumienie oraz sposób jego wyjaśnienia. Nie zmieniaj limitu 1000 słów, wagi ani rubryki. H5P pozostaje powiązany.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -346,5 +361,7 @@ W *Fides et ratio*, nr 90 [14], Jan Paweł II przedstawia krytykę nihilizmu, wi
 13. Jan Paweł II. [Fides et ratio, nr 89](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 31.12.2026. Parafraza autorska; scenariusz syntetyczny.
 
 14. Jan Paweł II. [Fides et ratio, nr 90](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
+15. Jan Paweł II. [Fides et ratio, nr 91](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), PL, 14.09.1998, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
