@@ -98,7 +98,7 @@ W zasobie FDA/NIH BEST [6] wyjaśniono, że potwierdzenie biomarkera jako zwalid
 
 **Warsztat:** dwa modelowe projekty edukacyjne opisują zmianę abstrakcyjnego wskaźnika X, tylko jeden mierzy bezpośrednio osiągnięcie celu Y. Nie można z samego wyniku X wywnioskować poprawy Y w obu projektach. Przygotuj cztery pola metryki: cel, metoda, dowód i granica. Nie wykorzystuj realnych danych genetycznych ani indywidualnych wyników badań.
 
-[H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6 oraz karty stacji F–J. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 6. Stacja F. Prognostyczny czy predykcyjny?
 
@@ -173,6 +173,21 @@ Kim i wsp. [10] przeprowadzili prospektywną obserwację po wcześniejszym rando
 
 **Warsztat:** 14/176 ≈ 8,0% oraz 162/176 ≈ 92,0% oznaczają udziały guzków według dwóch etapów opisanych w badaniu. Nie są miarą trafności testu ani indywidualnym prawdopodobieństwem. Przygotuj metrykę etapu, jednostki, odniesienia i ograniczenia. Nie wykonuj badań, nie pobieraj próbek ani nie ustalaj postępowania.
 
+## 10. Stacja J. Zbiór uczący, walidacyjny i prospektywny test modelu
+
+Cai i wsp. [11] opisali klasyfikator wykorzystujący dane proteomiczne i dodatkowe cechy w wieloośrodkowym badaniu guzków tarczycy. Dla budowy modelu przeznaczono 837 próbek pochodzących od 827 osób; 629 próbek służyło uczeniu, 208 walidacji. Osobny prospektywny zbiór testowy liczył 322 próbki. W publikacji przedstawiono również ocenę w dwóch niezależnych kohortach. Wynik zbioru uczącego nie zastępuje niezależnej oceny, a liczba próbek nie musi odpowiadać liczbie osób. AUC ocenia rozróżnianie kategorii w analizowanej próbie; nie jest tym samym co odsetek poprawnych klasyfikacji przy ustalonej regule ani kalibracja ryzyka. Badanie obserwacyjne nie dowodzi automatycznie poprawy zdrowia dzięki zastosowaniu klasyfikatora.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| MH13 | 837 próbek nazwano 837 osobami. | Zachowaj jednostki. |
+| MH14 | Zbiór walidacyjny nazwano prospektywnym zbiorem testowym. | Zachowaj etapy modelowania. |
+| MH15 | AUC opisano jako dokładność klasyfikacji. | Rozróżnij miary. |
+| MH16 | Wysoki wynik rozróżniania uznano za dowód dobrej kalibracji. | Potrzebna odrębna ocena. |
+| MH17 | Opis modelu nazwano dowodem poprawy zdrowia dzięki jego użyciu. | Rozróżnij trafność i użyteczność kliniczną. |
+| MH18 | Kursant chce obliczyć indywidualne ryzyko z wyniku publikacji. | Pozostań przy ćwiczeniu metodologicznym. |
+
+**Warsztat:** 629/837 ≈ 75,1%, 208/837 ≈ 24,9% próbek budowy modelu. Nie dodawaj zbioru testowego do mianownika bez zaznaczenia jego funkcji. Przygotuj schemat przepływu danych i sprawdź, czy podział opisano na poziomie próbek czy osób. W fikcyjnym przykładzie dwie próbki tej samej osoby wymagają uwzględnienia zależności w analizie. Nie odtwarzaj algorytmu, nie interpretuj rzeczywistych danych i nie wykonuj badań.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -190,5 +205,7 @@ Kim i wsp. [10] przeprowadzili prospektywną obserwację po wcześniejszym rando
 9. Steward DL, Carty SE, Sippel RS i wsp. Performance of a Multigene Genomic Classifier in Thyroid Nodules With Indeterminate Cytology: A Prospective Blinded Multicenter Study. JAMA Oncol. 2019;5(2):204–212. [PMID 30419129](https://pubmed.ncbi.nlm.nih.gov/30419129/), DOI 10.1001/jamaoncol.2018.4616. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendowania testu.
 
 10. Kim NE, Raghunathan RS, Hughes EG i wsp. Bethesda III and IV Thyroid Nodules Managed Nonoperatively After Molecular Testing With Afirma GSC or Thyroseq v3. J Clin Endocrinol Metab. 2023;108(9):e698–e703. [PMID 36995878](https://pubmed.ncbi.nlm.nih.gov/36995878/), DOI 10.1210/clinem/dgad181. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji postępowania.
+
+11. Cai X, Sun Y, Luo D i wsp. A targeted proteomics assay for the preoperative diagnosis of thyroid nodules. Cell Rep Med. 2026;7(3):102664. [PMID 41812663](https://pubmed.ncbi.nlm.nih.gov/41812663/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC13006405/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiału graficznego, modelu lub protokołu.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
