@@ -87,7 +87,7 @@ W randomizowanej próbie NAVIGATOR [8], obejmującej 1061 uczestników z ciężk
 
 **Warsztat:** dla dwóch fikcyjnych rejestrów zdarzeń neutralnych oblicz częstości: A = 12 zdarzeń na 24 jednostki czasu, B = 9 na 18. Obie wynoszą 0,5 na jednostkę czasu, mimo różnych liczników. Nie są to dane medyczne ani prognozy. Zapisz cztery pola metryki i omów, jak można wyjaśnić znaczenie miary bez składania obietnic pacjentowi.
 
-[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabele TC1–TC18. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
+[Interaktywny H5P](h5p/09_04_cztery_pola_opisu_terapii.h5p): trzy pytania decyzyjne z objaśnieniami, animowana sekwencja czterech pól. Alternatywa tekstowa: tabele TC1–TC24. Pakiet content-only do testu importu, renderowania oraz dostępności w Moodle. Cel redakcyjny 2500–3500 słów, niezależna recenzja kliniczna otwarta.
 
 ## 6B. Pracownia F: przedłużone badanie i osobolata
 
@@ -119,6 +119,21 @@ Brightling i wsp. [10] opisali dodatkową obserwację po zakończeniu dwuletnieg
 
 **Warsztat:** 426/569 ≈ 74,9% włączonych do dodatkowej obserwacji uwzględniono w analizie. W jej obrębie 289 + 137 = 426. Te liczby opisują udział i strukturę grup, nie skuteczność ani bezpieczeństwo leczenia. Przygotuj cztery pola metryki: etap, czas, rodzaj wyniku i ograniczenie. Nie wykorzystuj indywidualnych danych i nie dobieraj leczenia.
 
+## 6D. Pracownia H: odpowiedź kliniczna a remisja podczas leczenia
+
+Wechsler i wsp. [11] analizowali wyniki badań NAVIGATOR i DESTINATION, rozróżniając poprawę względem stanu wyjściowego oraz utrzymywanie się określonej kontroli choroby w czasie leczenia. Kryteria odpowiedzi i remisji były w tej analizie odmiennymi złożonymi miarami. Przy porównywaniu publikacji należy sprawdzić, czy oceniano zmianę, osiągnięcie określonego stanu, okres jego utrzymywania oraz czy leczenie kontynuowano. Remisja podczas terapii nie oznacza udowodnionej remisji bez terapii ani trwałego wyleczenia. Wyniki badań finansowanych przez producentów należy oceniać również pod względem projektu i ograniczeń analizy.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| TC19 | Poprawę jednego wskaźnika nazwano pełną remisją. | Sprawdź, jaki punkt końcowy oceniano. |
+| TC20 | Zmianę względem początku utożsamiono z osiągnięciem określonego stanu. | Rozdziel miary. |
+| TC21 | Pominięto okres utrzymywania wyniku. | Odtwórz horyzont oceny. |
+| TC22 | Remisję podczas leczenia uznano za dowód remisji bez leczenia. | Zachowaj kontekst terapii. |
+| TC23 | Różne definicje w publikacjach uznano za wymienne. | Ustal wersję i zakres kryteriów. |
+| TC24 | Wynik publikacji wykorzystano do decyzji o odstawieniu leków. | Nie dokonuj zmiany terapii. |
+
+**Warsztat:** fikcyjna grupa A poprawia neutralny wynik o sześć punktów, grupa B o dwa. Nie wiadomo, czy obie osiągają poziom określonego celu i utrzymują go w następnym okresie. Zapisz osobno zmianę, poziom osiągnięty, czas i status obserwacji. Nie odtwarzaj kryteriów klinicznych ani nie interpretuj realnych danych. W razie rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
+
 ## 7. Ocena
 
 Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka, ocena możliwych działań niepożądanych oraz przekaz do zespołu. Próg 8/10, niebezpieczna decyzja wymaga powtórzenia stacji. Nie sprawdzamy rzeczywistego podawania leków. Raport obejmuje także datę kolejnego przeglądu wyznaczoną przez lekarza.
@@ -138,5 +153,7 @@ Kryteria po 0–2: rozróżnienie klas i ról, kompletność danych, arytmetyka,
 9. Long-term safety and efficacy of tezepelumab in people with severe, uncontrolled asthma (DESTINATION): a randomised, placebo-controlled extension study. [PMID 36702146](https://pubmed.ncbi.nlm.nih.gov/36702146/), 2023. EN, odczyt 31.12.2026. Parafraza autorska; scenariusze syntetyczne. Nie stanowi rekomendacji terapii.
 
 10. Brightling CE, Caminati M, Llanos JP i wsp. Biomarkers and clinical outcomes after tezepelumab cessation: Extended follow-up from the 2-year DESTINATION study. Ann Allergy Asthma Immunol. 2024;133(3):310–317.e4. [PMID 38697286](https://pubmed.ncbi.nlm.nih.gov/38697286/), DOI 10.1016/j.anai.2024.04.031. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji zmiany leczenia.
+
+11. Wechsler ME i wsp. Clinical response and on-treatment clinical remission with tezepelumab in a broad population of patients with severe, uncontrolled asthma: results over 2 years from the NAVIGATOR and DESTINATION studies. Eur Respir J. 2024;64(6). [PMID 39326921](https://pubmed.ncbi.nlm.nih.gov/39326921/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11618813/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kryteriów i rekomendacji terapii.
 
 Dostęp: 24.12.2026. Do niezależnej recenzji pulmonologicznej i próby importu Moodle.
