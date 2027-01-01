@@ -167,9 +167,24 @@ W retrospektywnym badaniu Akpek i wsp. [10] uwzględniono 163 osoby oceniane w o
 
 **Warsztat:** zestaw 12/22 ≈ 54,5% i 12/163 ≈ 7,4%. Pierwszy wynik dotyczy podgrupy, drugi udziału wyodrębnionej kategorii względem całej kohorty. Opisz oba w pełnych zdaniach, zachowując moment odniesienia. Nie wykonuj rzeczywistych badań oczu, nie ustalaj rozpoznania lub terapii.
 
+## 4.9. Stacja L. Wynik w podgrupie a iloraz szans
+
+Chen i wsp. [11] analizowali 934 osoby z pierwotnym zespołem Sjögrena w chińskim ośrodku specjalistycznym, spośród których 299 miało ujemne wyniki obu ocenianych przeciwciał. W analizie związku określonych cech ze statusem serologicznym autorzy zastosowali regresję logistyczną i raportowali ilorazy szans. Iloraz szans nie jest automatycznie ilorazem ryzyk, szczególnie gdy zdarzenie nie jest rzadkie. Kierunek modelowanego związku ma znaczenie: należy sprawdzić, która zmienna jest wynikiem w modelu. Żaden z tych wyników nie pozwala ustalić rozpoznania z pojedynczego wyniku ani przewidywać indywidualnej przyszłości osoby.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM55 | 299/934 nazwano częstością choroby w Chinach. | Zachowaj dobór kohorty. |
+| SM56 | Iloraz szans przedstawiono jako iloraz ryzyk. | Odróżnij miary. |
+| SM57 | Odwrócono wynik i czynnik objaśniający modelu. | Sprawdź kierunek analizy. |
+| SM58 | Ujemny wynik nazwano brakiem wszystkich możliwych cech. | Zachowaj zakres badania. |
+| SM59 | Związek obserwacyjny przedstawiono jako przyczynę. | Uwzględnij projekt i niepewność. |
+| SM60 | Kursant ma ustalić rozpoznanie na podstawie publikacji. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** dwie fikcyjne grupy po 100 kart neutralnych symboli mają odpowiednio 60 i 30 kart z cechą X. Iloraz proporcji to 0,60/0,30 = 2, a iloraz szans (60/40)/(30/70) = 3,5. Wskaż różnicę w mianownikach i nie traktuj przykładu jako danych medycznych. Bez rzeczywistych badań lub decyzji terapeutycznych.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM54. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM60. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -192,3 +207,5 @@ W retrospektywnym badaniu Akpek i wsp. [10] uwzględniono 163 osoby oceniane w o
 9. Ter Borg EJ, Kelder JC. Development of new extra-glandular manifestations or associated auto-immune diseases after establishing the diagnosis of primary Sjögren's syndrome. Rheumatol Int. 2017;37(7):1153–1158. [PMID 28424927](https://pubmed.ncbi.nlm.nih.gov/28424927/), DOI 10.1007/s00296-017-3715-4. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń klinicznych.
 
 10. Akpek EK, Mathews P, Hahn S i wsp. Ocular and systemic morbidity in a longitudinal cohort of Sjögren's syndrome. Ophthalmology. 2015;122(1):56–61. [PMID 25178806](https://pubmed.ncbi.nlm.nih.gov/25178806/), DOI 10.1016/j.ophtha.2014.07.026. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
+
+11. Chen J, He Q, Yang J i wsp. Anti-SSA/SSB-negative primary Sjögren's syndrome showing different clinical phenotypes: a retrospective study of 934 cases. Adv Rheumatol. 2023;63:21. [PMID 37189182](https://pubmed.ncbi.nlm.nih.gov/37189182/), DOI 10.1186/s42358-023-00304-4. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania kryteriów i procedur.
