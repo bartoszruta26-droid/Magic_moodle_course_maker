@@ -76,6 +76,25 @@ Przykład reklamy nieprawidłowej: „nasza metoda zawsze leczy przewlekłą cho
 
 Ocena 0–4 pkt w pięciu obszarach: zakres usługi, bezpieczeństwo, rzetelność budżetu, ochrona danych i organizacja działań społecznych. Próg 16/20 bez błędu krytycznego. Przekroczenie kompetencji, nieuprawnione ujawnienie danych oraz opóźnienie pomocy to błędy krytyczne. Wnioski pozostają oznaczone jako symulacja; żadne działania rejestracyjne ani finansowe nie są wykonywane.
 
+## 8.1. Pracownia D — wolontariat, zakres czynności i odpowiedzialność
+
+Art. 42–45 ustawy o działalności pożytku publicznego i o wolontariacie [7] rozróżniają m.in. dopuszczalne podmioty i zakres ich działalności, wymogi kwalifikacyjne, porozumienie oraz obowiązki w zakresie bezpieczeństwa. Samo określenie osoby jako wolontariusza nie rozszerza jej kompetencji ani nie pozwala zastąpić wymaganych uprawnień. Organizator musi ustalić faktyczną rolę, odpowiedzialność i zakres dostępu do informacji. Praktyczne ćwiczenie polega na porównywaniu fikcyjnych ról, nie na przygotowywaniu prawnie skutecznych dokumentów lub zatrudnianiu osób. W zastosowaniu rzeczywistym trzeba sprawdzić aktualną wersję prawa, w tym nowelizacje.
+
+![Cztery pola organizacji wolontariatu](media/106_01_cztery_pola_opisu_wolontariatu.svg)
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| GW1 | Udział w akcji społecznej opisano jako uprawnienie do świadczeń medycznych. | Rozdziel rolę i kwalifikacje. |
+| GW2 | Zapowiedź szkolenia uznano za ukończone szkolenie. | Zachowaj status. |
+| GW3 | Brak uzgodnienia odpowiedzialności pominięto w opisie. | Oznacz niewiadomą. |
+| GW4 | Dobrowolny udział ma oznaczać dowolny dostęp do danych zdrowotnych. | Zachowaj podstawę, cel i zakres. |
+| GW5 | Zadanie organizacyjne przeniesiono na działalność gospodarczą bez weryfikacji. | Sprawdź kategorię podmiotu i czynności. |
+| GW6 | W razie zagrożenia oczekuje się na zgodę organizatora. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki ról obejmujące zakres, podstawę, odpowiedzialność i niewiadomą. W 12 kartach osiem ma wyrażony zakres, siedem odpowiedzialność, pięć oba pola; kompletność obu pól 41,7%, co najmniej jednego 83,3%. To wskaźnik dokumentacji, nie zgodność prawna.
+
+[Interaktywne H5P](h5p/106_01_cztery_pola_opisu_wolontariatu.h5p): trzy pytania decyzyjne z objaśnieniami oraz wspólna animowana sekwencja czterech pól. Dostępny odpowiednik tekstowy: karta i tabela. Pakiet content-only do pilotażu w Moodle.
+
 ## 9. Bibliografia (Vancouver)
 
 1. Ustawa o działalności leczniczej. Tekst jednolity Dz.U. 2026 poz. 156; sprawdź akty zmieniające, w tym Dz.U. 2026 poz. 972 i 1607. https://eli.gov.pl/eli/DU/2026/156/ogl ; https://eli.gov.pl/eli/DU/2026/972 ; https://eli.gov.pl/eli/DU/2026/1607
@@ -84,5 +103,7 @@ Ocena 0–4 pkt w pięciu obszarach: zakres usługi, bezpieczeństwo, rzetelnoś
 4. Ustawa zmieniająca z 19.06.2026. Dz.U. 2026 poz. 1040. https://eli.gov.pl/eli/DU/2026/1040/ogl
 5. Rozporządzenie (UE) 2016/679, szczególnie art. 5, 6, 9 i 32. https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679
 6. Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym. Dz.U. 2023 poz. 845 oraz nowelizacja Dz.U. 2026 poz. 1353. https://eli.gov.pl/eli/DU/2023/845/ogl ; https://eli.gov.pl/eli/DU/2026/1353
+
+7. Ustawa o działalności pożytku publicznego i o wolontariacie, art. 42–45. [Dz.U. 2025 poz. 1338, s. 33–34](https://eli.gov.pl/api/acts/DU/2025/1338/text/O/D20251338.pdf#page=33). Odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Sprawdzić nowelizacje przed zastosowaniem.
 
 Materiał do recenzji prawnej i organizacyjnej oraz próby importu Moodle. Nie wykonano rzeczywistej rejestracji, świadczenia ani publikacji.
