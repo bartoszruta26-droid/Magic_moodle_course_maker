@@ -195,6 +195,21 @@ W *Fratelli tutti* 242–243 [11] Franciszek przeciwstawia budowanie relacji opa
 
 **Warsztat:** przygotuj modelowy opis zwykłej pomyłki organizacyjnej. Zapisz ustalony fakt, proporcjonalne działanie naprawcze, jego odpowiedzialnego wykonawcę i sposób sprawdzenia rezultatu. Porównaj z komunikatem zawierającym nieuzasadnione oskarżenie. Nie prowadź realnej mediacji, nie inscenizuj krzywdy i nie żądaj deklaracji przebaczenia. H5P pozostaje powiązany.
 
+## 15. Stacja M — przynależność do wspólnoty bez przymusu jednolitości
+
+W *Fratelli tutti* 230 [12] Franciszek ukazuje budowanie pokoju społecznego jako proces przezwyciężania podziałów przy poszanowaniu tożsamości osób. Przywołuje obraz rodziny, w której wzajemna troska nie wymaga pozbawiania nikogo jego odrębności. W wychowaniu nie należy z tego obrazu wyprowadzać obowiązku przebywania w środowisku krzywdzącym ani uczynienia pojednania warunkiem uzyskania pomocy. W sytuacji zwykłej różnicy organizacyjnej można szukać rozwiązania sprzyjającego wspólnemu dobru bez wymagania, by każdy uczestnik zadeklarował tę samą preferencję. W przypadku krzywdy pierwszeństwo ma bezpieczeństwo.
+
+| Karta | Modelowa sytuacja | Rozwiązanie |
+|---|---|---|
+| KF67 | Odmienny pomysł wyklucza osobę z grupy. | Zachowaj możliwość uczestnictwa. |
+| KF68 | Jedność utożsamiono z identycznymi poglądami. | Rozróżnij więź i różnorodność. |
+| KF69 | Zgłoszenie problemu nazwano brakiem lojalności. | Oddziel fakt i osąd. |
+| KF70 | Opiekę uzależniono od deklaracji pojednania. | Nie stawiaj takiego warunku. |
+| KF71 | Rozwiązanie ma być korzystne wyłącznie dla najgłośniejszych. | Uwzględnij mniej słyszalne potrzeby. |
+| KF72 | W realnym zagrożeniu oczekuje się na zgodę wspólnoty. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj trzy fikcyjne propozycje organizacji spotkania, uwzględniające odmienne możliwości uczestnictwa. Wskaż wspólny cel, potrzeby, kompromis organizacyjny i nierozstrzygnięte kwestie. Nie inscenizuj krzywdy, nie wymagaj osobistych zwierzeń ani zgody na realną mediację.
+
 ## Źródła
 
 1. Franciszek. *Fratelli tutti*, 226–229. 2020. [Tekst polski](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), odczyt 30.12.2026. Parafraza autorska; scenariusze, diagram i animacja własne.
@@ -218,3 +233,5 @@ W *Fratelli tutti* 242–243 [11] Franciszek przeciwstawia budowanie relacji opa
 10. Franciszek. [Fratelli tutti, 240](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne, recenzja teologiczna i pedagogiczna otwarta.
 
 11. Franciszek. [Fratelli tutti, 242–243](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
+
+12. Franciszek. [Fratelli tutti, 230](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL, 2020; odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja teologiczna i pedagogiczna otwarta.
