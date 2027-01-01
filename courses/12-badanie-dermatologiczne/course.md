@@ -364,6 +364,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 14.3.2. Miejsca ucisku
 - 14.3.3. Wielolekowość
 
+[Teoria](modul-14/14-03/rozdzial.md)
+
 ## Moduł 15. Stany nagłe
 
 ### 15.1. Reakcje polekowe
