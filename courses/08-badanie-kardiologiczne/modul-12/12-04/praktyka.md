@@ -176,11 +176,26 @@ Kühne i wsp. [10] w retrospektywnej analizie spośród 4877 badań holterowskic
 
 **Warsztat:** 826/4877 ≈ 16,9% opisuje udział badań dotyczących omdleń, a 71/826 ≈ 8,6% wyniki spełniające definicję z publikacji w tej podgrupie. Zapisz odrębne liczniki, mianowniki i pytania. Nie wykonuj badań, nie interpretuj rzeczywistego EKG i nie dobieraj leczenia. W sytuacji nagłego zagrożenia nie odraczaj właściwej pomocy.
 
+## Stanowisko L. Zróżnicowanie badań w przeglądzie systematycznym
+
+Benabbas i wsp. [11] uwzględnili 41 badań z 21 557 uczestnikami w przeglądzie narzędzi stosowanych w ocenie osób zgłaszających się z omdleniem do oddziałów ratunkowych. Zmienność między badaniami uniemożliwiła przeprowadzenie planowanej metaanalizy; autorzy przedstawili zakresy wyników zamiast jednej wspólnej estymacji. Porównując dane z monitorowania ambulatoryjnego, należy sprawdzić, jakie populacje włączano, co uznano za wynik diagnostyczny i w jakim okresie obserwacji. Rozrzut odsetków nie jest przedziałem ufności wspólnego wyniku ani cechą określonego urządzenia. Publikacja nie zastępuje indywidualnej oceny i nie pozwala na samodzielny dobór badania.
+
+| Karta | Materiał do oceny | Odpowiedź |
+|---|---|---|
+| DS61 | Zakres wyników badań nazwano przedziałem ufności. | Rozróżnij miary. |
+| DS62 | Średnią z krańców zakresu nazwano wynikiem metaanalizy. | Nie twórz nieuprawnionej estymacji. |
+| DS63 | Całą liczbę uczestników odniesiono do każdej metody osobno. | Sprawdź podzbiory. |
+| DS64 | Różnice definicji wyników pominięto przy porównaniu. | Oceń porównywalność. |
+| DS65 | Brak wspólnej estymacji uznano za brak dowodów. | Odróżnij ograniczenie syntezy od dostępności badań. |
+| DS66 | Ćwiczenie ma wyznaczać decyzję dla osoby z omdleniem. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** dwa modelowe badania neutralnych kart raportują zakres zgodności 20–80%, ale stosują inne definicje. Nie określaj wartości 50% jako wspólnego wyniku. Sporządź metrykę przedmiotu pomiaru, populacji, czasu i ograniczeń syntezy. W razie rzeczywistego nagłego zagrożenia nie odraczaj właściwej pomocy.
+
 ## Warsztat podsumowujący
 
 W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz kompletność obu pól (37,5%) i liczbę kart z przynajmniej jednym polem (12). Nie jest to miara trafności klinicznej ani wynik badania pacjentów. Przygotuj notę dla fikcyjnego zespołu zawierającą pytanie, źródło, wynik i ograniczenie. Nie wykorzystuj prawdziwych danych medycznych, genetycznych ani rodzinnych.
 
-[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS60. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
+[Pobierz interaktywne H5P](cztery_pola_opisu.h5p): trzy pytania decyzyjne z objaśnieniami oraz animowana sekwencja czterech pól. Alternatywa tekstowa: tabela i karty DS1–DS66. Import i renderowanie w Moodle otwarte; cel dalszej rozbudowy 2500–3500 słów.
 
 ## Źródła
 
@@ -203,3 +218,5 @@ W 16 modelowych kartach 10 podaje metodę, 8 datę, a 6 oba pola. Oblicz komplet
 9. Sulfi S, Balami D, Sekhri N i wsp. Limited clinical utility of Holter monitoring in patients with palpitations or altered consciousness: analysis of 8973 recordings in 7394 patients. Ann Noninvasive Electrocardiol. 2008;13(1):39–43. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6932525/), DOI 10.1111/j.1542-474X.2007.00199.x. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
 
 10. Kühne M, Schaer B, Moulay N, Sticherling C, Osswald S. Holter monitoring for syncope: diagnostic yield in different patient groups and impact on device implantation. QJM. 2007;100(12):771–777. [PMID 18089543](https://pubmed.ncbi.nlm.nih.gov/18089543/), DOI 10.1093/qjmed/hcm104. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
+
+11. Benabbas R, Zehtabchi S, Wakai A i wsp. Cardiac Biomarkers, Echocardiography, and Outpatient Cardiac Monitoring for Evaluation of Emergency Department Patients With Syncope: A Systematic Review and Analysis of Direct Evidence for SAEM GRACE. Acad Emerg Med. 2026;33(2):e70175. [PMID 41201260](https://pubmed.ncbi.nlm.nih.gov/41201260/), DOI 10.1111/acem.70175. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń diagnostycznych.
