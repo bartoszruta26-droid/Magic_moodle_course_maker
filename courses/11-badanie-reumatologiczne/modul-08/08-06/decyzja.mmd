@@ -1,0 +1,12 @@
+flowchart TD
+ A["Objawy i badanie przedmiotowe"] --> B["Sformułuj hipotezę kliniczną"]
+ B --> C{"Czy prawdopodobieństwo przedtestowe uzasadnia test?"}
+ C -->|Nie| D["Nie zlecaj szerokiego panelu; rozważ inne przyczyny"]
+ C -->|Tak| E["Dobierz test i sprawdź metodę"]
+ E --> F["Oceń jednostki, zakres, próbkę i interferencje"]
+ F --> G{"Czy wynik pasuje do fenotypu i zajęcia narządów?"}
+ G -->|Nie| H["Zweryfikuj wynik, metodę i rozpoznania alternatywne"]
+ G -->|Tak| I["Zintegruj dane; rozważ obrazowanie lub biopsję"]
+ H --> I
+ I --> J["Zapisz rozpoznanie robocze, ograniczenia i plan"]
+ J --> K["Pilne objawy narządowe: działaj bez czekania na serologię"]

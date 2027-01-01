@@ -114,6 +114,8 @@
 
 ### 8.6. Interpretacja i błędy
 
+Materiały: [rozdział 8.6](modul-08/08-06/interpretacja.md) · [H5P](modul-08/08-06/interpretacja.h5p) · [źródła](modul-08/08-06/media.md)
+
 ## Moduł 9. Obrazowanie
 
 ### 9.1. RTG

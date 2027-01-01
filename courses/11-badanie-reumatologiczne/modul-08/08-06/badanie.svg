@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<rect width="1000" height="640" fill="#f7f9fc"/>
+<text x="500" y="48" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#16324f">Interpretacja badań reumatologicznych</text>
+<g font-family="Arial" font-size="19" text-anchor="middle">
+<rect x="280" y="90" width="440" height="66" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="500" y="130" fill="#16324f">1. Fenotyp kliniczny i zajęte narządy</text>
+<path d="M500 156 V190 M490 181 L500 193 L510 181" stroke="#52677a" stroke-width="3" fill="none"/>
+<rect x="280" y="198" width="440" height="66" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/><text x="500" y="238" fill="#16324f">2. Prawdopodobieństwo przedtestowe</text>
+<path d="M500 264 V298 M490 289 L500 301 L510 289" stroke="#52677a" stroke-width="3" fill="none"/>
+<rect x="280" y="306" width="440" height="66" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="500" y="346" fill="#713f12">3. Metoda, próbka, leki i zakres</text>
+<path d="M500 372 V406 M490 397 L500 409 L510 397" stroke="#52677a" stroke-width="3" fill="none"/>
+<rect x="280" y="414" width="440" height="66" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="500" y="454" fill="#14532d">4. Korelacja kliniczno-laboratoryjna</text>
+<path d="M500 480 V514 M490 505 L500 517 L510 505" stroke="#52677a" stroke-width="3" fill="none"/>
+<rect x="280" y="522" width="440" height="66" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/><text x="500" y="562" fill="#4c1d95">5. Plan, dokumentacja, kontrola</text>
+</g>
+<rect x="20" y="220" width="230" height="140" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/><text x="135" y="252" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#7f1d1d">Czerwone flagi</text><text x="38" y="285" font-family="Arial" font-size="14" fill="#7f1d1d">• krwawienie pęcherzykowe</text><text x="38" y="312" font-family="Arial" font-size="14" fill="#7f1d1d">• szybko postępujące AKI</text><text x="38" y="339" font-family="Arial" font-size="14" fill="#7f1d1d">• zakrzepica / niedokrwienie</text>
+<rect x="750" y="220" width="230" height="140" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/><text x="865" y="252" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#7c2d12">Nie utożsamiaj</text><text x="768" y="285" font-family="Arial" font-size="14" fill="#7c2d12">• ANA z rozpoznaniem SLE</text><text x="768" y="312" font-family="Arial" font-size="14" fill="#7c2d12">• ANCA z rozpoznaniem AAV</text><text x="768" y="339" font-family="Arial" font-size="14" fill="#7c2d12">• aPL z rozpoznaniem APS</text>
+<text x="500" y="620" text-anchor="middle" font-family="Arial" font-size="13" fill="#52677a">Materiał dydaktyczny — nie zastępuje oceny klinicznej ani procedur laboratorium</text></svg>
