@@ -173,9 +173,26 @@ W angielskim *past simple* służy między innymi do opisu zdarzeń umieszczonyc
 
 **Ćwiczenie B – przekazanie niepełnego zapisu.** Zapytaj partnera *Have we received confirmation yet?* Następnie ustal *When was the order sent?* Oceń odpowiedzi oddzielnie za poprawność czasu, zachowanie źródła i zgodność z osią czasu. Nie wykonujemy rzeczywistej inwentaryzacji ani kontroli wyposażenia.
 
+## 6F. Pracownia językowa: warunki i ograniczenia — if, unless, only if
+
+W angielskim *if* wprowadza warunek, natomiast *unless* może wyrażać wyjątek lub znaczenie zbliżone do *if ... not* [10]. Konstrukcja *only if* wskazuje warunek konieczny. W dokumentacji wyposażenia różnica jest istotna: warunek nie oznacza potwierdzonego zdarzenia. W fikcyjnym zadaniu *If the pack count is confirmed, we will update the worksheet* mówi o planowanej aktualizacji zależnej od potwierdzenia, nie o już dokonanym zapisie. W rzeczywistej pracy warunki działania muszą wynikać z zasad i instrukcji właściwych dla stanowiska, nie z przykładu gramatycznego.
+
+| Karta | Modelowy komunikat | Znaczenie |
+|---|---|---|
+| C1 | If the label is available, we can read its description. | Jeżeli etykieta jest dostępna, można odczytać opis. |
+| C2 | Unless the date is confirmed, the entry remains incomplete. | Wpis pozostaje niepełny, jeśli data nie jest potwierdzona. |
+| C3 | We will update the worksheet only if the tutor confirms the figure. | Aktualizacja nastąpi tylko pod warunkiem potwierdzenia liczby. |
+| C4 | If the record is missing, we will mark it as unknown. | Przy braku zapisu oznaczymy niewiadomą. |
+| C5 | Unless the source changes, the reference stays the same. | Odsyłacz pozostaje ten sam, chyba że zmieni się źródło. |
+| C6 | If the two lists differ, we will compare their dates. | Porównamy daty, jeżeli listy się różnią. |
+
+**Ćwiczenie A – parafraza.** Zmień C2 na zdanie z *if ... not*. Nie dodawaj drugiego przeczenia po *unless*. Ustal, czy w C3 potwierdzenie już nastąpiło. Odpowiedź: zdanie nie potwierdza jego zajścia.
+
+**Ćwiczenie B – przekazanie braków.** W fikcyjnej karcie zamówienia brakuje daty i opisu jednostki. Ułóż dwa zdania warunkowe oraz jedno zdanie opisujące stan aktualny. Porównaj znaczenie z partnerem, nie zamieniając możliwości w zapewnienie. Nie wykonuj rzeczywistych kontroli sanitarnych ani nie potwierdzaj przydatności wyrobów.
+
 ## 7. H5P i samoocena
 
-[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6, M1–M6, R1–R6 i T1–T6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
+[Otwórz interaktywny H5P](07_02_04_cztery_pola_opisu_podkladu.h5p): trzy pytania w języku angielskim z wyjaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: słowniczek, tabele A–C oraz karty DP1–DP6, Q1–Q6, P1–P6, M1–M6, R1–R6, T1–T6 i C1–C6. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności w Moodle otwarta.
 
 Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty stan, przejrzyste pytanie i neutralny komunikat. Nie przeprowadzamy rzeczywistych kontroli sanitarnych i nie potwierdzamy przydatności wyrobów. Cel 2500–3500 słów; dalsza rozbudowa i niezależna recenzja pozostają otwarte. Ukończenie prywatnego kursu nie zastępuje państwowej kwalifikacji MED.10.
 
@@ -195,6 +212,8 @@ Po dwa punkty za poprawną nazwę, rozróżnienie właściwości, rzeczywisty st
 8. Cambridge English Grammar Today. [Reported speech: indirect speech](https://dictionary.cambridge.org/grammar/british-grammar/reported-speech-indirect-speech), [If or whether?](https://dictionary.cambridge.org/grammar/british-grammar/if-or-whether), EN, odczyt 31.12.2026. Parafraza autorska; przykłady własne.
 
 9. Cambridge English Grammar Today. [Past simple or present perfect?](https://dictionary.cambridge.org/pl/grammar/british-grammar/past-simple-present-perfect), EN, odczyt 01.01.2027. Parafraza autorska; przykłady własne.
+
+10. Cambridge English Grammar Today. [Conditionals: other expressions](https://dictionary.cambridge.org/grammar/british-grammar/conditionals-other), EN, odczyt 01.01.2027. Parafraza autorska; przykłady własne.
 
 Parafrazy, przykłady, karty i grafika autorskie; bez reprodukcji definicji lub etykiet producentów. Źródła CDC dotyczą kontekstu amerykańskiego i nie stanowią wykładni polskich przepisów.
 
