@@ -124,9 +124,24 @@ Art. 15a ustawy o dozorze technicznym [7] przewiduje przejście wynikających z 
 
 **Warsztat:** opracuj modelową metrykę przekazania fikcyjnego przedmiotu X: identyfikacja, źródło dokumentu, status informacji o zmianie i odpowiedzialny odbiorca. Gdy w jednym polu brakuje potwierdzenia, zapisz niewiadomą zamiast rozstrzygnięcia. Nie uruchamiaj urządzeń, nie sporządzaj dokumentów naśladujących decyzje urzędowe i nie oceniaj rzeczywistych uprawnień.
 
+## 5E. Stanowisko H — uzgodnienie naprawy lub modernizacji a status eksploatacji
+
+Art. 17 ustawy o dozorze technicznym [8] wskazuje, z uwzględnieniem wyłączenia odnoszącego się do art. 15 ust. 1, potrzebę uprzedniego uzgodnienia naprawy lub modernizacji z właściwym organem dozoru. Modernizacja jest związana z odpowiednią dokumentacją techniczną, z zastrzeżeniem przepisów szczególnych. Nie należy utożsamiać planu naprawy, uzgodnienia, wykonania czynności i decyzji dotyczącej dalszej eksploatacji. Każdy etap ma innego możliwego autora, zakres oraz status. W konkretnym przypadku właściwe wymagania ustalają osoby i organy uprawnione. W kursie nie przeprowadzamy żadnych czynności technicznych i nie ustalamy statusu rzeczywistych urządzeń.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD31 | Plan modernizacji nazwano ukończoną naprawą. | Rozdziel plan i wykonanie. |
+| UD32 | Zgłoszenie zamiaru uznano za potwierdzone uzgodnienie. | Zachowaj status. |
+| UD33 | Dokumentacja dla innego modelu zastępuje właściwy dokument. | Sprawdź identyfikację i zakres. |
+| UD34 | Pominięto możliwość ustawowego wyłączenia. | Wyjaśnij zakres z właściwą osobą. |
+| UD35 | Notatkę o ukończeniu pracy nazwano decyzją urzędu. | Rozróżnij autorstwo i skutki. |
+| UD36 | Uczestnika proszono o rzeczywistą próbę urządzenia. | Pozostań przy fikcyjnej karcie. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze archiwum: zamiar, uzgodnienie, informacja o wykonaniu i odrębne ustalenie statusu. Wskaż, które informacje są potwierdzone, a czego nie można ustalić. Nie wystawiaj dokumentów urzędowych, nie dokonuj napraw, modernizacji ani prób uruchomienia. W razie rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD30. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD36. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -143,6 +158,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 6. Ustawa o dozorze technicznym, art. 19 ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 31.12.2026. Parafraza autorska; scenariusze fikcyjne. Niezależny przegląd prawny i BHP otwarty.
 
 7. Ustawa o dozorze technicznym, art. 15a ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+8. Ustawa o dozorze technicznym, art. 17. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
