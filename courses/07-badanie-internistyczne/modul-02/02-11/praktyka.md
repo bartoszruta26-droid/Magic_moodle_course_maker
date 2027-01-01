@@ -125,6 +125,23 @@ NICE NG222, pkt 1.16.1, opisuje organizację opieki nad osobami dorosłymi z dep
 
 Źródło: NICE, [NG222, 1.16.1](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=77), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
 
+## Stanowisko J. Bariery organizacyjne i nierówny dostęp do świadczeń
+
+NICE NG222, punkty 1.16.4–1.16.5, wskazuje na potrzebę organizowania dostępnych usług, uwzględniając m.in. porę świadczeń, formę komunikacji i trudności w korzystaniu z pomocy. Wymienia grupy mogące doświadczać szczególnych barier lub stygmatyzacji. W dokumentacji należy odróżniać indywidualnie zgłoszoną potrzebę od ogólnego opisu grupy; przynależność do grupy nie pozwala zgadywać potrzeb danej osoby ani ustalać jej stanu psychicznego. Brytyjskie zalecenia organizacyjne nie zastępują miejscowych procedur. Pracownia analizuje fikcyjny przebieg kontaktu.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| ZP43 | Dostępność wyłącznie w godzinach pracy nazwano dostępnością dla wszystkich. | Sprawdź bariery czasowe. |
+| ZP44 | Zgłoszenie trudności językowej uznano za odmowę odpowiedzi. | Zachowaj neutralny opis. |
+| ZP45 | Przynależność do grupy posłużyła do przypisania problemu zdrowotnego. | Nie dokonuj takiej interpretacji. |
+| ZP46 | Plan dostosowania zapisano jako wykonany. | Sprawdź status. |
+| ZP47 | Niewiadomą w dokumentacji zastąpiono domysłem o zasobach osoby. | Oznacz brak. |
+| ZP48 | Nagłe zagrożenie ma czekać na zmianę terminu. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne wiersze z opisem formy kontaktu, dostępnego terminu, zgłoszonej bariery i jej statusu. Wskaż jedną możliwą rozbieżność między ofertą a dostępem. Nie zbieraj danych osobowych ani nie oceniaj stanu zdrowia uczestników.
+
+Źródło: NICE, [NG222, 1.16.4–1.16.5](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=79), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne.
+
 ## Powtórzenie i ocena
 
-[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP42. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
+[H5P: cztery pola](zdrowie_psychiczne.h5p) – animacja i trzy pytania decyzyjne z objaśnieniami. Alternatywa: karty ZP1–ZP48. Pakiet content-only, zależności w manifeście, render i dostępność w Moodle niezweryfikowane. Po 2 punkty za zachowanie źródła, chronologii, konkretnego wpływu na funkcjonowanie, granicy wniosku i bezpiecznego przekazania. Punktacja ocenia wykonanie ćwiczenia, nie zdrowie osoby. Bez prób na ludziach, danych własnych i osobistych historii. Cel 2500–3500 słów w temacie; dalsze uzupełnienie oraz recenzja kliniczna otwarte.
