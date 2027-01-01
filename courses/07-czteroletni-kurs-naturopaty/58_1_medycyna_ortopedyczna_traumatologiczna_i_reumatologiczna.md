@@ -81,6 +81,25 @@ W podsumowaniu grupy wymieniają się kartami i odgrywają przekazanie informacj
 
 Ocena: prawidłowy odczyt planu, rozpoznanie alarmów, neutralny opis funkcji, prawidłowe obliczenia i granice kompetencji (każdy obszar 0–4). Próg 16/20; jakakolwiek sugestia nastawiania urazu lub eksperymentalnego obciążania przy niejasnych zaleceniach wymaga ponownego ćwiczenia.
 
+## 6. Pracownia D — cele znaczące dla osoby i status planu
+
+NICE NG211, pkt 1.3.1–1.3.3, wskazuje na wspólne ustalanie oraz regularny przegląd celów rehabilitacji, uwzględniające osobiste priorytety, otoczenie i czynności ważne dla danej osoby. Małe etapy mogą ułatwiać rozmowę o postępie, lecz należy zachować odrębność celu, planu, obserwacji i wyniku. Nie oznacza to uprawnienia osoby bez kwalifikacji do wyznaczania obciążeń, terapii ani samodzielnych prób. Jeśli priorytet się zmieni, odnotuj zgłoszoną zmianę oraz potrzebę omówienia jej z odpowiednim zespołem.
+
+![Cztery pola: potrzeba, plan, obserwacja, ograniczenie](media/58_01_cztery_pola_opisu_funkcjonowania.svg)
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| OF1 | Cel osoby zastąpiono preferencją prowadzącego. | Zachowaj zgłoszony priorytet. |
+| OF2 | Zaplanowaną czynność nazwano zrealizowaną. | Rozdziel plan i wynik. |
+| OF3 | Nieuwzględnioną barierę nazwano brakiem motywacji. | Sprawdź kontekst i źródło. |
+| OF4 | Zmianę celu uznano za automatyczną zmianę ograniczeń klinicznych. | Pozostaw decyzję właściwemu zespołowi. |
+| OF5 | Brak wpisu uznano za brak trudności. | Zapisz niewiadomą. |
+| OF6 | Pilna sytuacja ma czekać na przegląd dokumentacji. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** w 12 fikcyjnych kartach dziesięć zawiera opis priorytetu, osiem potwierdzony termin przeglądu, siedem oba pola. Kompletność obu: 7/12 ≈ 58,3%; co najmniej jedno: 11/12 ≈ 91,7%. To wskaźnik dokumentacji, nie skuteczności rehabilitacji. Przygotuj krótkie neutralne przekazanie do fikcyjnego zespołu. Nie wykonuj prób funkcjonalnych, nie modyfikuj leczenia.
+
+[Interaktywne H5P](h5p/58_01_cztery_pola_opisu_funkcjonowania.h5p): animowane cztery pola oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: OF1–OF6. Pakiet content-only, import i renderowanie w Moodle otwarte; cel 2500–3500 słów.
+
 ## Piśmiennictwo
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng226/chapter/Recommendations
@@ -89,5 +108,7 @@ Ocena: prawidłowy odczyt planu, rozpoznanie alarmów, neutralny opis funkcji, p
 4. NICE. Rehabilitation after traumatic injury. NG211 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/NG211/chapter/recommendations
 5. NICE. Suspected neurological conditions: recognition and referral. NG127, recommendations for adults aged over 16 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16
 6. NICE. Low back pain and sciatica in over 16s: assessment and management. NG59 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/NG59/chapter/Recommendations
+
+7. NICE. [NG211, 1.3 Setting rehabilitation goals](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117#page=21), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania zaleceń i procedur.
 
 **Status:** opracowanie praktyczne do niezależnej recenzji i testu importu Moodle.
