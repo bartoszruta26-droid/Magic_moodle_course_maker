@@ -45,13 +45,30 @@ W opisach barwy pamiętaj o różnorodności naturalnego zabarwienia skóry. Der
 
 Wśród 15 fikcyjnych kart dziesięć zawiera lokalizację, dziewięć datę, sześć oba pola. Co najmniej jedno pole ma 13 kart (86,7%), oba sześć (40%), oba nieobecne dwie (13,3%). Te proporcje mierzą dokumentację, nie częstość alergii ani jakość diagnostyki. Uczestnik przekazuje fikcyjnemu odbiorcy krótki komunikat: „Podano lokalizację i wygląd; czas początku oraz inne objawy pozostają nieustalone”. Zachowuje źródło, nie usuwa pierwotnego opisu i nie dopisuje brakujących faktów. Prowadzący przyznaje punkty za kompletność, rozróżnienie obserwacji od wniosku oraz właściwą komunikację niewiadomych.
 
+## 4.1. Stanowisko D. Fotografia, reprezentacja i cel wykorzystania materiału
+
+Przegląd zakresowy dotyczący fotografii dermatologicznej [3] obejmował 33 badania i poruszał między innymi reprezentację odmiennych odcieni skóry, preferencje pacjentów oraz zasady poufności i zgody. Zdjęcie wykonane w celu dokumentacji klinicznej nie jest automatycznie materiałem przeznaczonym do publicznego nauczania lub trenowania modelu. Również w edukacji należy odróżniać ilustrację schematyczną od zweryfikowanego obrazu klinicznego. Różnice warunków obrazowania mogą zmieniać wygląd barwy i powierzchni. W pracowni nie próbujemy oceniać tych zmian na zdjęciach ludzi ani nie ustalamy rozpoznań.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SK7 | Rysunek szkoleniowy nazwano zdjęciem rzeczywistej zmiany. | Zachowaj prawdziwe pochodzenie. |
+| SK8 | Zgoda na dokumentację ma oznaczać zgodę na publikację. | Rozdziel cele. |
+| SK9 | Różne warunki obrazu nazwano dowodem zmiany klinicznej. | Oznacz ograniczenie porównania. |
+| SK10 | Materiał z jedną grupą odcieni skóry nazwano reprezentatywnym dla wszystkich. | Sprawdź zakres. |
+| SK11 | Preferencję pacjenta utożsamiono z zezwoleniem na dowolne użycie danych. | Zachowaj podstawę i granicę. |
+| SK12 | Ilustracja ma zastąpić ocenę w przypadku zagrożenia. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** przygotuj cztery fikcyjne metryki abstrakcyjnych grafik, ze wskazaniem autorstwa, celu, warunków i statusu praw do użycia. Dwie przedstawiają ten sam geometryczny kształt przy różnych ustawieniach barwy. Porównaj opisy i wskaż, dlaczego sama różnica wyglądu nie dowodzi zmiany obiektu. Nie fotografuj ludzi ani nie przetwarzaj danych klinicznych.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK6. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK12. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
 1. DermNet. [Terminology in dermatology](https://dermnetnz.org/topics/terminology). EN, odczyt 01.01.2027.
 2. DermNet. [Ethnic dermatology](https://dermnetnz.org/topics/ethnic-dermatology). EN, odczyt 01.01.2027.
+
+3. Photography in dermatology – a scoping review: Practices, skin of color, patient preferences, and medical-legal considerations. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), DOI 10.1111/ddg.15129. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania fotografii.
 
 Odsyłacze do źródeł, bez kopiowania zdjęć klinicznych. Parafraza autorska; scenariusze i grafika autorskie. Recenzja kliniczna otwarta.
