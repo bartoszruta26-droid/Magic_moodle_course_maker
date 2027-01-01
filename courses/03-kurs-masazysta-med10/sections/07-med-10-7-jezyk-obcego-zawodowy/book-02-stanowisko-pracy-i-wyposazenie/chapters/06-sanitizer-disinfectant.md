@@ -1,55 +1,79 @@
 # 7.2.5. Sanitizer, disinfectant
 
-*Rozdział szczegółowy (podrozdział) tematu 7.2 — Stanowisko pracy i wyposażenie*
+*Język obcy zawodowy — stanowisko pracy i wyposażenie. Materiał do recenzji językowej i BHP; nie zastępuje instrukcji producenta, procedur placówki ani formalnego kształcenia do kwalifikacji MED.10. Ćwiczenia wykonujemy wyłącznie na makietowych etykietach i kartach, bez środków chemicznych i kontaktu z klientami.*
 
-## Dlaczego to ważne
+## 1. Cele praktyczne
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Uczestnik odróżnia słowa *cleaner*, *hand sanitizer* i *surface disinfectant*, rozpoznaje przeznaczenie produktu w anglojęzycznej instrukcji oraz potrafi poprosić o brakujące informacje. Umie przekazać współpracownikowi czytelny status stanowiska i oddzielić to, co odczytał z dokumentu, od tego, co sam zaobserwował. Nie dobiera preparatu wyłącznie na podstawie nazwy handlowej, koloru pojemnika ani zapachu.
 
-## Istota zagadnienia — ujęcie systematyczne
+## 2. Słownik sytuacyjny
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Angielski | Polski | Przykład roboczy |
+|---|---|---|
+| cleaner | środek czyszczący | This is a cleaner, not a disinfectant. |
+| hand sanitizer | preparat do higienicznej dezynfekcji rąk (zależnie od etykiety) | Please check the intended use. |
+| surface disinfectant | środek do dezynfekcji powierzchni | Is this suitable for the table material? |
+| intended use | przeznaczenie | The intended use is not clear. |
+| contact time | wymagany czas kontaktu | The label specifies the contact time. |
+| safety data sheet (SDS) | karta charakterystyki | Where can I find the safety data sheet? |
+| warning | ostrzeżenie | Read the warning before use. |
+| expiry date | termin ważności | The expiry date is illegible. |
+| ready for use | gotowy do użycia | The station is not ready for use. |
+| manufacturer instructions | instrukcje producenta | I need the manufacturer's instructions. |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+W amerykańskich materiałach opisujących higienę środowiska *sanitizing* i *disinfecting* nie są pojęciami tożsamymi [1]. Pierwsze odnosi się do ograniczenia liczby drobnoustrojów do określonego poziomu; drugie do ich unieszkodliwiania w zakresie określonym dla produktu. To objaśnienie słownictwa, nie europejska klasyfikacja prawna. Słowo *sanitizer* bez dodatkowego określenia może być niejednoznaczne. ECHA [2] rozróżnia m.in. grupę PT1, dotyczącą higieny ludzi, oraz PT2, obejmującą zastosowania dezynfekcyjne bez bezpośredniego stosowania na ludziach albo zwierzętach. Nie wynika z tego dopuszczenie konkretnego preparatu do dowolnego celu. W rzeczywistej pracy obowiązują przeznaczenie, właściwa dokumentacja i zasady placówki.
 
-## Metodyka postępowania — krok po kroku
+## 3. Pracownia I — cztery pola opisu
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+![Cztery pola odczytu etykiety](07_02_05_cztery_pola_opisu_higieny.svg)
 
-## Scenariusz sytuacyjny (studium przypadku)
+Na kartach A–D wpisz: nazwa i źródło dokumentu, deklarowane przeznaczenie, ograniczenie, następny krok komunikacyjny. Brak danych oznacza się jako „not stated” albo „not verified”, nie jako „safe”. Przykład: „Card C describes a surface product. Compatibility with the table is not stated. I cannot confirm that it is suitable.”
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Karta | Fikcyjna informacja | Odpowiedź wzorcowa |
+|---|---|---|
+| SD1 | Hand sanitizer, nie podano zastosowania do powierzchni. | Its surface use is not stated. |
+| SD2 | Surface disinfectant, brak informacji o skórze. | This is not a hand hygiene product. Do not assume skin use. |
+| SD3 | Cleaner, bez deklaracji biobójczej. | Cleaning and disinfection are different tasks. |
+| SD4 | Etykieta uszkodzona, zdjęcie dawnej wersji na telefonie. | We need the current label. |
+| SD5 | Dwie instrukcje różnią się identyfikatorem produktu. | These are not confirmed to describe the same product. |
+| SD6 | Nieznana zgodność z materiałem wyposażenia. | Please verify compatibility before use. |
 
-## Najczęstsze błędy początkujących
+**Zadanie porównawcze:** W dokumentacji szkoleniowej jest osiem kart; pięć ma czytelne przeznaczenie, trzy nie. Udział kart z czytelnym przeznaczeniem to 5/8 = 62,5%. Nie jest to skuteczność dezynfekcji ani udział bezpiecznych preparatów. Uczestnik zapisuje mianownik po angielsku: „Five of eight sample labels state the intended use.” Nazwij osobno to, co pozostaje nieznane.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+## 4. Pracownia II — dialog i przekazanie stanowiska
 
-## Pytania utrwalające
+Pracownik: „Is the table ready for the next appointment?”
 
-1. Omów mechanizmy leżące u podstaw: Sanitizer, disinfectant. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+Osoba odpowiedzialna: „Not yet. The product label is unclear.”
 
-## Słowniczek minimalny
+Pracownik: „Which information is missing?”
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+Osoba odpowiedzialna: „The intended use and compatibility. I will check the official instructions before confirming the status.”
 
----
+W parach zamień role: jedna osoba podaje wyłącznie dane karty, druga zadaje dwa pytania doprecyzowujące. Nie odgrywaj rzeczywistej dezynfekcji. Oceniaj konkretność komunikatu i zachowanie wątpliwości, nie płynność za wszelką cenę. Jeśli partner twierdzi „everything is safe”, poproś o wskazanie dokumentu i zakresu potwierdzenia.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+**Przydatne konstrukcje:** „Could you show me…?” jest uprzejmą prośbą; „It must be checked” wskazuje konieczność weryfikacji; „It has not been verified yet” informuje o braku potwierdzenia. Rozróżnij *not ready* (niegotowe) i *not known* (nie wiadomo). Nie zamieniaj ich na *ready* pod presją czasu.
 
-<!-- subch-v2 -->
+```mermaid
+flowchart TD
+ A["Odczytaj nazwę i źródło"] --> B["Zgodność przeznaczenia?"]
+ B -->|Brak informacji| C["Poproś o dokument"]
+ B -->|Opis dostępny| D["Sprawdź ograniczenia"]
+ D --> E["Przekaż status i niewiadome"]
+ C --> E
+```
+
+Schemat dotyczy komunikacji i odczytu dokumentu, a nie wykonywania procedury higienicznej.
+
+[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD6. Pakiet content-only do pilotażu Moodle.
+
+## 5. Ocena i informacja zwrotna
+
+Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnienie przeznaczenia, 2 za odczyt brakujących informacji, 2 za czytelne pytania, 2 za bezpieczną komunikację statusu. Błąd krytyczny: zalecenie stosowania środka na skórze wyłącznie dlatego, że ma nazwę *sanitizer* lub *disinfectant*, wbrew nieznanemu przeznaczeniu. Powtórz zadanie z inną makietą etykiety.
+
+## 6. Źródła
+
+1. CDC. Cleaning and Disinfecting. [WASH](https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html). EN, zakres higieny środowiskowej, odczyt 01.01.2027.
+2. ECHA. Product-types. [EN](https://echa.europa.eu/en/regulations/biocidal-products-regulation/product-types), [PL](https://echa.europa.eu/pl/regulations/biocidal-products-regulation/product-types). Odczyt 01.01.2027.
+
+Materiały są parafrazą, dialogi i karty są autorskie. Cel 2500–3500 słów; recenzja BHP, językowa i test Moodle pozostają otwarte.
