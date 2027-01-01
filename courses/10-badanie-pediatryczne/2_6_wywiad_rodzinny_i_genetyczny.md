@@ -52,7 +52,7 @@ Opis alternatywny: zapis źródła, rodzaju relacji, zdarzenia, czasu i statusu 
 
 **Stanowisko C – rachunek kompletności.** W 16 modelowych kartach dziesięć zawiera oznaczone źródło, dziewięć czas, a sześć oba pola. Co najmniej jedno: 13/16 = 81,25%; oba: 6/16 = 37,5%; żadne: 3/16 = 18,75%. Nie są to dane medyczne ani miary występowania choroby. Wyjaśnij różnicę między jakością zapisu a prawdziwością i przydatnością kliniczną informacji.
 
-[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele RG1–RG24 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
+[Interaktywne H5P](h5p/02_06_cztery_pola_opisu_wywiadu_rodzinnego.h5p) – animowana sekwencja i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele RG1–RG30 i cztery pola. Pakiet content-only, zależności w manifeście, import i renderowanie otwarte. Oceniaj kompletność, rozróżnienie źródła i statusu, zachowanie prywatności oraz poprawność rachunku, nie historię zdrowia uczestników. W razie rzeczywistego nagłego zagrożenia nie opóźniać właściwej pomocy. Cel 2500–3500 słów, niezależna recenzja pediatryczna i genetyczna konieczna.
 
 ## 2.6.4. Stanowisko D — wynik genetyczny a zakres jego znaczenia
 
@@ -99,6 +99,21 @@ MedlinePlus Genetics [6] rozróżnia badania przesiewowe, które mogą wskazać 
 
 **Warsztat:** przygotuj cztery fikcyjne wiersze z odrębnymi statusami: wynik modelowego przesiewu, plan dalszej konsultacji, brak raportu i opis rozstrzygnięcia przez właściwy zespół. Nie przypisuj im wspólnego statusu. Oceniaj jedynie zachowanie chronologii i źródła. Nie pobieraj próbek ani nie wykorzystuj prawdziwych danych rodzinnych.
 
+## 2.6.7. Stanowisko G — informacja o badaniu a status świadomej zgody
+
+MedlinePlus Genetics [7] opisuje świadomą zgodę jako połączenie zrozumienia informacji o badaniu i dobrowolnej decyzji. Obejmuje to rozmowę o celu, ograniczeniach, możliwych konsekwencjach wyniku oraz zasadach jego udostępniania. W pediatrii trzeba uwzględnić odrębne zasady dotyczące zgody przedstawiciela ustawowego oraz udziału dziecka adekwatnego do jego wieku i rozumienia sytuacji. Amerykański materiał nie jest rozstrzygnięciem obowiązującego prawa polskiego; konkretne decyzje należą do kompetentnego zespołu. W pracowni nie zbieramy podpisów ani nie symulujemy prawnie skutecznej zgody.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| RG25 | Przekazanie materiału informacyjnego nazwano zgodą. | Rozdziel informację i decyzję. |
+| RG26 | Zgoda na konsultację ma oznaczać zgodę na dowolne badanie. | Zachowaj określony zakres. |
+| RG27 | Nieustalony status zgody wpisano jako potwierdzony. | Zapisz niewiadomą. |
+| RG28 | Informację o wyniku krewnego przekazano bez ustalenia odbiorcy. | Uwzględnij poufność i uprawniony zakres. |
+| RG29 | Dziecku odmówiono zrozumiałego objaśnienia. | Wskaż potrzebę dostosowanej informacji. |
+| RG30 | Karta szkoleniowa ma przesądzić o rzeczywistej zgodzie prawnej. | Nie dokonuj takiej kwalifikacji. |
+
+**Warsztat:** opracuj modelową metrykę zawierającą cel informacji, odbiorcę, etap rozmowy i niewiadomą. W 12 kartach osiem zawiera cel rozmowy, siedem status decyzji, pięć oba pola. Oba ma 41,7%, co najmniej jedno 10/12 ≈ 83,3%. To kompletność fikcyjnych zapisów, nie wskaźnik ważności zgody. Nie pobieraj próbek ani danych rodzinnych.
+
 ## Źródła
 
 1. MedlinePlus Genetics. [Why is it important to know my family health history?](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/), EN, odczyt 31.12.2026.
@@ -110,5 +125,7 @@ MedlinePlus Genetics [6] rozróżnia badania przesiewowe, które mogą wskazać 
 5. MedlinePlus Genetics. [What happens during a genetic consultation?](https://medlineplus.gov/genetics/understanding/consult/expectations/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury. Niezależna recenzja genetyczna otwarta.
 
 6. MedlinePlus Genetics. [How are genetic screening tests different from genetic diagnostic tests?](https://medlineplus.gov/genetics/understanding/testing/differenttests/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji wykonywania badań.
+
+7. MedlinePlus Genetics. [What is informed consent?](https://medlineplus.gov/genetics/understanding/testing/informedconsent/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania formularza i bez oceny prawnej.
 
 Parafrazy, fikcyjne dane, grafika i ćwiczenia autorskie; bez reprodukcji formularzy. Materiał do recenzji klinicznej i pilotażu Moodle.
