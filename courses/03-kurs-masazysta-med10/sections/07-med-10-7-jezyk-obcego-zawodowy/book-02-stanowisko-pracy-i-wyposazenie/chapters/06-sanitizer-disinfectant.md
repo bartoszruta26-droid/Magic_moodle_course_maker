@@ -65,7 +65,7 @@ flowchart TD
 
 Schemat dotyczy komunikacji i odczytu dokumentu, a nie wykonywania procedury higienicznej.
 
-[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD18. Pakiet content-only do pilotażu Moodle.
+[Interaktywny H5P](07_02_05_cztery_pola_opisu_higieny.h5p): trzy pytania decyzyjne z objaśnieniami i animowaną sekwencją; tekstowy odpowiednik SD1–SD24. Pakiet content-only do pilotażu Moodle.
 
 ## 4.1. Pracownia III — odczyt obowiązku, zakazu i braku konieczności
 
@@ -101,6 +101,23 @@ W stronie biernej przedmiot działania staje się tematem zdania; wykonawcę mo�
 
 **Dialog:** „Has the revised document been received?” — „Not yet. The request was sent this morning, but receipt has not been confirmed.” Wskaż plan, faktycznie wysłane zapytanie i niewiadomą. Nie wykorzystuj realnych danych, kart charakterystyki ani preparatów.
 
+## 4.3. Pracownia V — zalecenie, oczekiwanie i potwierdzony fakt
+
+Angielskie *should* może wyrażać poradę, pożądaną czynność lub przewidywanie, że coś nastąpi [7]. W notatce o dokumentacji trzeba rozpoznawać sens zależnie od kontekstu. Zdanie „The updated file should arrive tomorrow” nie jest potwierdzeniem dostawy. Z kolei stwierdzenie „You should include the version number” jest radą dotyczącą zapisu, dopóki źródło nie ustanawia odrębnego obowiązku. Nie należy samodzielnie osłabiać rzeczywistych wymagań bezpieczeństwa poprzez zamianę *must* na *should*. Ćwiczenie dotyczy fikcyjnego obiegu dokumentów, bez instrukcji stosowania preparatów.
+
+| Karta | Modelowe zdanie | Przekład i uwaga |
+|---|---|---|
+| SD19 | The revised sheet should arrive today. | Zmieniony arkusz powinien dotrzeć dziś; przewidywanie. |
+| SD20 | The version should be easy to identify. | Wersja powinna być łatwa do rozpoznania; pożądana cecha. |
+| SD21 | We should ask for clarification. | Powinniśmy poprosić o wyjaśnienie; sugestia. |
+| SD22 | The document must be reviewed. | Dokument musi zostać sprawdzony; obowiązek. |
+| SD23 | The document has been reviewed. | Dokument został sprawdzony; zapis o wykonaniu. |
+| SD24 | We cannot confirm receipt yet. | Jeszcze nie możemy potwierdzić odbioru. |
+
+**Warsztat:** przygotuj trzy zdania o fikcyjnym pliku: przewidywanie dostawy, obowiązek sprawdzenia i potwierdzone wykonanie. Partner podaje ich znaczenie po polsku, zaznacza rodzaj informacji i proponuje jedno pytanie uzupełniające.
+
+**Dialog:** „The new instructions should arrive this afternoon.” — „Thank you. Please let me know when they have actually arrived.” Rozpoznaj przewidywanie i prośbę o potwierdzenie. Nie wykorzystuj realnych preparatów, nie odtwarzaj instrukcji bezpieczeństwa z domysłu.
+
 ## 5. Ocena i informacja zwrotna
 
 Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnienie przeznaczenia, 2 za odczyt brakujących informacji, 2 za czytelne pytania, 2 za bezpieczną komunikację statusu. Błąd krytyczny: zalecenie stosowania środka na skórze wyłącznie dlatego, że ma nazwę *sanitizer* lub *disinfectant*, wbrew nieznanemu przeznaczeniu. Powtórz zadanie z inną makietą etykiety.
@@ -115,5 +132,7 @@ Przyznaj maksymalnie 12 punktów: 3 za słownictwo, 3 za właściwe rozróżnien
 
 5. Cambridge Dictionary, English Grammar Today. [Passives with and without an agent](https://dictionary.cambridge.org/grammar/british-grammar/passives), EN, odczyt 01.01.2027. Autorskie przykłady.
 6. Cambridge Dictionary, English Grammar Today. [Passive: forms](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms), EN, odczyt 01.01.2027. Autorskie przykłady.
+
+7. Cambridge Dictionary, English Grammar Today. [Should](https://dictionary.cambridge.org/grammar/british-grammar/should), EN, odczyt 01.01.2027. Autorskie przykłady.
 
 Materiały są parafrazą, dialogi i karty są autorskie. Cel 2500–3500 słów; recenzja BHP, językowa i test Moodle pozostają otwarte.
