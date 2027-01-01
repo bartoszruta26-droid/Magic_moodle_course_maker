@@ -98,7 +98,7 @@ W zasobie FDA/NIH BEST [6] wyjaśniono, że potwierdzenie biomarkera jako zwalid
 
 **Warsztat:** dwa modelowe projekty edukacyjne opisują zmianę abstrakcyjnego wskaźnika X, tylko jeden mierzy bezpośrednio osiągnięcie celu Y. Nie można z samego wyniku X wywnioskować poprawy Y w obu projektach. Przygotuj cztery pola metryki: cel, metoda, dowód i granica. Nie wykorzystuj realnych danych genetycznych ani indywidualnych wyników badań.
 
-[H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6 oraz karty stacji F–J. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
+[H5P: cztery pola biomarkera](h5p/11_04_cztery_pola_opisu_biomarkera.h5p) — trzy pytania decyzyjne z objaśnieniami i animacja czterech etapów. Odpowiednik tekstowy: BM1–BM6 oraz karty stacji F–K. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Cel dalszej rozbudowy 2500–3500 słów.
 
 ## 6. Stacja F. Prognostyczny czy predykcyjny?
 
@@ -188,6 +188,21 @@ Cai i wsp. [11] opisali klasyfikator wykorzystujący dane proteomiczne i dodatko
 
 **Warsztat:** 629/837 ≈ 75,1%, 208/837 ≈ 24,9% próbek budowy modelu. Nie dodawaj zbioru testowego do mianownika bez zaznaczenia jego funkcji. Przygotuj schemat przepływu danych i sprawdź, czy podział opisano na poziomie próbek czy osób. W fikcyjnym przykładzie dwie próbki tej samej osoby wymagają uwzględnienia zależności w analizie. Nie odtwarzaj algorytmu, nie interpretuj rzeczywistych danych i nie wykonuj badań.
 
+## 11. Stacja K. Przejrzystość raportowania modelu predykcyjnego
+
+TRIPOD+AI [12] zawiera uzgodnione zalecenia dotyczące przejrzystego opisywania badań modeli predykcyjnych wykorzystujących zarówno metody regresyjne, jak i uczenie maszynowe. Autorzy rozróżniają opracowanie modelu od oceny jego działania; dane oceny powinny być odrębne od danych stosowanych podczas opracowywania. W raportach należy ustalić między innymi cel modelu, populację, sposób definiowania przewidywanego wyniku i miary oceny. Wytyczna raportowania nie jest narzędziem automatycznej oceny ryzyka błędu ani certyfikatem dopuszczenia klinicznego. Nie odtwarzamy listy kontrolnej i nie budujemy klasyfikatora medycznego.
+
+| Karta | Materiał do oceny | Odpowiedź wzorcowa |
+|---|---|---|
+| MH19 | Model przewiduje bieżącą kategorię, ale opisano go jako model przyszłego przebiegu choroby. | Rozróżnij cele i czas. |
+| MH20 | Dane uczestników występują w zbiorze opracowania i niezależnej oceny. | Sprawdź rzeczywistą niezależność. |
+| MH21 | Odsetek poprawnych klasyfikacji zastąpił informację o kalibracji. | Rozdziel miary. |
+| MH22 | Brak danych o podgrupie uznano za potwierdzenie równego działania. | Oznacz niewiadomą. |
+| MH23 | Kompletność publikacji nazwano dowodem niskiego ryzyka błędu. | Rozróżnij raportowanie i ocenę jakości. |
+| MH24 | Model badawczy uznano za dopuszczony do oceny każdego pacjenta. | Sprawdź status i zakres; nie stosuj go. |
+
+**Warsztat:** dwa fikcyjne streszczenia modelu identyfikują abstrakcyjne kategorie bez danych klinicznych. A podaje wyłącznie wskaźnik poprawności; B opisuje także niezależność zbioru i ograniczenia. Sporządź metrykę przedmiotu, populacji, sposobu oceny i niewiadomej. Nie uszeregowuj skuteczności modeli na podstawie samej kompletności tekstu. W 12 kartach osiem zawiera cel, siedem opis zbioru oceny, pięć oba pola; kompletność obu wynosi około 41,7%. To audyt raportu, a nie trafność modelu. Nie pobieraj próbek ani nie przetwarzaj rzeczywistych danych zdrowotnych.
+
 ## Bibliografia
 
 1. FDA/NIH Biomarker Working Group. [BEST: Validation](https://www.ncbi.nlm.nih.gov/books/NBK464453/).
@@ -207,5 +222,7 @@ Cai i wsp. [11] opisali klasyfikator wykorzystujący dane proteomiczne i dodatko
 10. Kim NE, Raghunathan RS, Hughes EG i wsp. Bethesda III and IV Thyroid Nodules Managed Nonoperatively After Molecular Testing With Afirma GSC or Thyroseq v3. J Clin Endocrinol Metab. 2023;108(9):e698–e703. [PMID 36995878](https://pubmed.ncbi.nlm.nih.gov/36995878/), DOI 10.1210/clinem/dgad181. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez rekomendacji postępowania.
 
 11. Cai X, Sun Y, Luo D i wsp. A targeted proteomics assay for the preoperative diagnosis of thyroid nodules. Cell Rep Med. 2026;7(3):102664. [PMID 41812663](https://pubmed.ncbi.nlm.nih.gov/41812663/), [pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC13006405/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiału graficznego, modelu lub protokołu.
+
+12. Collins GS i wsp. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. [Publikacja](https://www.bmj.com/content/385/bmj-2023-078378), DOI 10.1136/bmj-2023-078378. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania listy kontrolnej.
 
 Dostęp 25.12.2026. Do recenzji klinicznej i próby importu Moodle.
