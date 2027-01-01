@@ -60,9 +60,24 @@ Przegląd zakresowy dotyczący fotografii dermatologicznej [3] obejmował 33 bad
 
 **Warsztat:** przygotuj cztery fikcyjne metryki abstrakcyjnych grafik, ze wskazaniem autorstwa, celu, warunków i statusu praw do użycia. Dwie przedstawiają ten sam geometryczny kształt przy różnych ustawieniach barwy. Porównaj opisy i wskaż, dlaczego sama różnica wyglądu nie dowodzi zmiany obiektu. Nie fotografuj ludzi ani nie przetwarzaj danych klinicznych.
 
+## 4.2. Stanowisko E. Wynik ogólny a zróżnicowanie między podgrupami
+
+Groh i wsp. [4] przeprowadzili cyfrową symulację teledermatologiczną, w której 389 dermatologów i 459 lekarzy podstawowej opieki zdrowotnej oceniało zestaw 364 obrazów. Badanie wykazało różnice trafności ocen związane z odcieniem skóry; w warunkach eksperymentu wsparcie oparte na uczeniu maszynowym poprawiało wynik ogólny, ale nie usuwało każdej różnicy między podgrupami. W porównaniu jakości materiałów trzeba zatem oddzielić średnią trafność, jej rozkład i reprezentację danych. Nie jest to dowód, że określony wynik symulacji można przenieść do realnego gabinetu albo do rozpoznawania alergii.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SK13 | 364 obrazy nazwano 364 osobami badanymi klinicznie. | Rozdziel jednostki i projekt. |
+| SK14 | Poprawa średniej ma dowodzić poprawy we wszystkich podgrupach. | Sprawdź każdy raportowany zakres. |
+| SK15 | Symulację nazwano walidacją rzeczywistej opieki. | Zachowaj kontekst eksperymentu. |
+| SK16 | Brak danych o grupie opisano jako brak różnic. | Oznacz niewiadomą. |
+| SK17 | Wynik algorytmu uznano za rozstrzygnięcie dla każdej osoby. | Nie dokonuj takiej oceny. |
+| SK18 | Uczestników poproszono o ocenę własnych zdjęć. | Stosuj wyłącznie abstrakcyjne karty. |
+
+**Warsztat:** dwa modelowe zestawy kart z figurami mają wyniki 90/100 i 60/100, po zmianie sposobu prezentacji 95/100 i 62/100. Wynik ogólny rośnie z 75% do 78,5%, ale różnica zwiększa się z 30 do 33 punktów procentowych. To przykład matematyczny bez danych medycznych. Nie wykonuj oględzin, zdjęć osób ani klasyfikacji klinicznych.
+
 ## 5. H5P
 
-[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK12. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
+[Interaktywna pracownia](h5p/03_03_cztery_pola_opisu_skory_i_sluzowek.h5p): trzy pytania decyzyjne z objaśnieniami oraz sekwencja animowana. Równoważnik tekstowy: SK1–SK18. Pakiet content-only; import, renderowanie i dostępność w Moodle otwarte. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
 ## Źródła
 
@@ -70,5 +85,7 @@ Przegląd zakresowy dotyczący fotografii dermatologicznej [3] obejmował 33 bad
 2. DermNet. [Ethnic dermatology](https://dermnetnz.org/topics/ethnic-dermatology). EN, odczyt 01.01.2027.
 
 3. Photography in dermatology – a scoping review: Practices, skin of color, patient preferences, and medical-legal considerations. [PMID 37515311](https://pubmed.ncbi.nlm.nih.gov/37515311/), DOI 10.1111/ddg.15129. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania fotografii.
+
+4. Groh M, Badri O, Daneshjou R i wsp. Deep learning-aided decision support for diagnosis of skin disease across skin tones. Nat Med. 2024;30(2):573–583. [PMID 38317019](https://pubmed.ncbi.nlm.nih.gov/38317019/), DOI 10.1038/s41591-023-02728-3. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania materiału badawczego.
 
 Odsyłacze do źródeł, bez kopiowania zdjęć klinicznych. Parafraza autorska; scenariusze i grafika autorskie. Recenzja kliniczna otwarta.
