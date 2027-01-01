@@ -139,9 +139,24 @@ Art. 17 ustawy o dozorze technicznym [8] wskazuje, z uwzględnieniem wyłączeni
 
 **Warsztat:** przygotuj cztery fikcyjne wiersze archiwum: zamiar, uzgodnienie, informacja o wykonaniu i odrębne ustalenie statusu. Wskaż, które informacje są potwierdzone, a czego nie można ustalić. Nie wystawiaj dokumentów urzędowych, nie dokonuj napraw, modernizacji ani prób uruchomienia. W razie rzeczywistego zagrożenia nie opóźniaj właściwej pomocy.
 
+## 5F. Stanowisko I — organizacja warunków bezpiecznej kontroli
+
+Artykuły 26, 29–31 ustawy o dozorze technicznym [9] rozróżniają obowiązki przedsiębiorcy w zakresie zapewnienia warunków do czynności dozoru od obowiązków i kompetencji inspektora. W szczególności czynności odbywają się przy zapewnieniu właściwej obecności ze strony przedsiębiorcy i bezpiecznego dostępu. Przygotowanie dokumentacji i odpowiednich warunków organizacyjnych nie jest równoznaczne z przeprowadzeniem badania technicznego lub wydaniem decyzji. W szkoleniu nie wchodzimy w rolę inspektora, nie dokumentujemy fikcyjnej kontroli jako rzeczywistej i nie podejmujemy czynności przy urządzeniach.
+
+| Karta | Materiał modelowy | Odpowiedź wzorcowa |
+|---|---|---|
+| UD37 | Przygotowanie dokumentacji nazwano wykonaniem kontroli. | Rozdziel etapy. |
+| UD38 | Obecność pracownika nazwano kompetencją inspektora. | Zachowaj odrębne role. |
+| UD39 | Zapowiedź bezpiecznego dostępu uznano za potwierdzenie warunków. | Sprawdź status ustalenia. |
+| UD40 | Wykaz dokumentów uznano za decyzję dotyczącą urządzenia. | Rozróżnij rodzaje dokumentów. |
+| UD41 | Brakuje informacji o odpowiedzialnym odbiorcy. | Oznacz niewiadomą. |
+| UD42 | Ktoś ma wykonać rzeczywistą próbę w ramach zajęć. | Pozostań przy modelowej analizie. |
+
+**Warsztat:** opracuj cztery fikcyjne wiersze organizacyjne dotyczące przygotowania dokumentów, osoby odpowiedzialnej, potwierdzenia warunków i statusu kontroli. Rozdziel plan od wykonania, bez tworzenia dokumentów naśladujących urzędowe. Nie wykonuj prób urządzeń ani nie dokonuj kontroli technicznej. W faktycznym zagrożeniu nie opóźniaj właściwej pomocy.
+
 ## 6. H5P i samoocena
 
-[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD36. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
+[Otwórz pakiet H5P](01_03_04_cztery_pola_opisu_udt.h5p): trzy interaktywne pytania z objaśnieniami i animowaną sekwencją czterech pól. Dostępny odpowiednik tekstowy: tabele i karty UD1–UD42. Pakiet content-only wymaga bibliotek z manifestu; próba importu i dostępności Moodle otwarta.
 
 Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz odpowiedzialnego odbiorcy przyznaj po dwa punkty. Wynik ćwiczenia nie uprawnia do obsługi ani napraw urządzeń i nie zastępuje państwowej kwalifikacji MED.10. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna.
 
@@ -160,6 +175,8 @@ Za poprawne rozpoznanie zakresu, źródła, rodzaju dokumentu, niepewności oraz
 7. Ustawa o dozorze technicznym, art. 15a ust. 1–2. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 8. Ustawa o dozorze technicznym, art. 17. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text/U/D20241194Lj.pdf#page=11), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
+
+9. Ustawa o dozorze technicznym, art. 26, 29–31. [Tekst ujednolicony ELI](https://eli.gov.pl/api/acts/DU/2024/1194/text.html), odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Przed zastosowaniem sprawdzić aktualną wersję przepisów.
 
 Parafrazy, karty, diagram i grafika autorskie; przed publikacją wymagana recenzja BHP i prawna.
 
