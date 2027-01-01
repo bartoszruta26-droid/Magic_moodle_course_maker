@@ -53,9 +53,24 @@ Opis alternatywny: rozpoznaj formę imienia, określ cel, zapytaj bez presji, ni
 
 W każdej sytuacji przygotuj zdanie, które nie osądza osoby i nie składa nieuprawnionej obietnicy. W karcie IM3 zaproponuj: „To różne kwestie; sprawdźmy, do czego służy dany zapis”. W IM4: „Nie musisz opowiadać o rodzinie; użyjmy przykładowego imienia”. W IM6: „Nie znam tej tradycji, więc nie będę wyciągać z imienia wniosków o człowieku”.
 
+## 5.1. Warsztat C. Głos dziecka i prywatność przy zapisie imienia
+
+Artykuły 12 i 16 Konwencji o prawach dziecka [4] łączą w praktyce potrzebę uwzględniania głosu dziecka, odpowiednio do jego wieku i dojrzałości, z ochroną prywatności. W zajęciach katechetycznych szacunek dla imienia nie wymaga publicznego powtarzania wszystkich danych urzędowych ani ujawniania historii rodzinnej. Dziecko może okazać, że nie chce mówić o danym doświadczeniu. Dorosły powinien zapewnić równoważne zadanie, na przykład pracę z kartą fikcyjną. Ochrony prywatności nie wolno wykorzystywać jako pretekstu do blokowania właściwej pomocy w razie krzywdy. Nie rozstrzygamy indywidualnych spraw urzędowych ani nie zbieramy danych dzieci.
+
+| Karta | Modelowa sytuacja | Kierunek odpowiedzi |
+|---|---|---|
+| IM7 | Dorosły żąda ujawnienia pełnych danych przed całą grupą. | Ogranicz ćwiczenie do fikcyjnego imienia. |
+| IM8 | Dziecko nie chce wyjaśniać pochodzenia imienia. | Uszanuj odmowę; zaproponuj alternatywę. |
+| IM9 | Komentarz nauczyciela zastępuje wypowiedź dziecka. | Rozróżnij źródła. |
+| IM10 | Pomyłkę wymowy przedstawiono jako winę dziecka. | Przyjmij korektę bez zawstydzania. |
+| IM11 | Podobne imiona posłużyły do połączenia dwóch osób. | Nie dokonuj powiązania bez podstawy. |
+| IM12 | Poufność wykorzystano, aby utrudnić zgłoszenie krzywdy. | Nie blokuj właściwej ochrony. |
+
+**Warsztat:** przygotuj trzy warianty ćwiczenia: pracę z wymyślonym imieniem, neutralną kartą oznaczoną literą i zadanie słuchowe. Wszystkie mają ten sam cel formacyjny. Partner ocenia, czy można odmówić osobistej wypowiedzi, zachowując możliwość uczestnictwa. Nie przetwarzaj danych dzieci i nie oceniaj ich religijności.
+
 ## 6. Samoocena i ćwiczenie H5P
 
-[Interaktywne H5P: cztery pola opisu imienia](h5p/29_05_cztery_pola_opisu_imienia.h5p) zawiera sekwencję animowaną i trzy pytania decyzyjne z odpowiedziami wyjaśniającymi. Alternatywa tekstowa: tabela porządków i karty IM1–IM6. Wersja content-only, zależności w manifeście; import i dostępność na urządzeniach mobilnych do sprawdzenia.
+[Interaktywne H5P: cztery pola opisu imienia](h5p/29_05_cztery_pola_opisu_imienia.h5p) zawiera sekwencję animowaną i trzy pytania decyzyjne z odpowiedziami wyjaśniającymi. Alternatywa tekstowa: tabela porządków i karty IM1–IM12. Wersja content-only, zależności w manifeście; import i dostępność na urządzeniach mobilnych do sprawdzenia.
 
 Po zakończeniu uczestnik powinien umieć podać neutralne pytanie o wymowę, odróżnić wymiar cywilny od religijnego i udzielić odpowiedzi, która chroni godność dziecka. Kryterium zaliczenia: cztery poprawne rozróżnienia i sześć neutralnych komunikatów. Nie ocenia się stopnia religijności, rodzinnej historii ani autentyczności przeżyć dziecka.
 
@@ -64,5 +79,7 @@ Po zakończeniu uczestnik powinien umieć podać neutralne pytanie o wymowę, od
 1. Katechizm Kościoła Katolickiego. [III. The Christian Name, 2156–2158](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_2/iii_the_christian_name.html). EN; [wersja hiszpańska](https://www.vatican.va/archive/catechism_sp/p3s2c1a2_sp.html). Odczyt 31.12.2026.
 2. United Nations. [Convention on the Rights of the Child, art. 7–8](https://www.ohchr.org/sites/default/files/crc.pdf#page=3). EN, odczyt 31.12.2026.
 3. Codex Iuris Canonici. [Liber IV, can. 855](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html). LA; [wersja rosyjska](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_ru.html). Odczyt 31.12.2026.
+
+4. United Nations. [Convention on the Rights of the Child, art. 12 i 16](https://www.ohchr.org/sites/default/files/crc.pdf#page=4), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Recenzja pedagogiczna i prawna otwarta.
 
 Parafrazy, grafika, animacja szablonowa oraz pytania autorskie; teksty źródłowe jako odsyłacze. Docelowo 2500–3500 słów, co najmniej połowa materiału praktycznego. Niezależna recenzja i pilotaż Moodle otwarte.
