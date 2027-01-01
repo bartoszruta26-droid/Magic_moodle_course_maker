@@ -137,9 +137,24 @@ W międzynarodowym rejestrze Big Data Sjögren [8] informacja o objawach poza za
 
 **Warsztat:** 1641/6331 ≈ 25,9% wśród osób z dostępnymi informacjami. Nie sumuj liczb zgłaszanych cech jako liczby różnych osób, ponieważ jedna osoba może mieć kilka cech. W fikcyjnym zestawie sporządź dwa odrębne pola: „ujęto w źródłowym wskaźniku” oraz „udokumentowano w opisie”. Brak wskazania zaznacz osobno. Nie odtwarzaj skali i nie oceniaj stanu zdrowia uczestników.
 
+## 4.7. Stacja J. Nowa cecha w czasie obserwacji i złożony punkt końcowy
+
+Ter Borg i Kelder [9] przeanalizowali retrospektywnie 140 osób w kohorcie ambulatoryjnej z pierwotnym zespołem Sjögrena. Zbadali rozwój nowych objawów pozagruczołowych lub współistniejących chorób autoimmunologicznych począwszy od roku po rozpoznaniu. Raportowana skumulowana częstość wystąpienia takiego złożonego wyniku po dziesięciu latach wynosiła 30,7%. Nie jest to odsetek zmian skórnych w pojedynczej wizycie, roczna częstość zdarzeń ani indywidualna prognoza. Złożony punkt końcowy obejmuje różne zdarzenia; nie wolno przypisać jego całej wartości dowolnej składowej.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| SM43 | Skumulowany wynik po dziesięciu latach nazwano wynikiem rocznym. | Zachowaj horyzont i miarę. |
+| SM44 | Wynik złożony przypisano wyłącznie objawom skórnym. | Rozdziel składowe. |
+| SM45 | Początek obserwacji pominięto w opisie. | Sprawdź oś czasu. |
+| SM46 | Brak odnotowania cechy utożsamiono z pewnym jej brakiem. | Uwzględnij dostępność obserwacji. |
+| SM47 | Wynik kohorty uznano za prognozę dla każdej osoby. | Wskaż ograniczenia. |
+| SM48 | Danych użyto do decyzji o leczeniu uczestnika. | Nie dokonuj takiej oceny. |
+
+**Warsztat:** zestaw dwa abstrakcyjne rejestry: A podaje odsetek kart z cechą X w ustalonym momencie, B oszacowanie wystąpienia X lub Y w okresie dziesięciu lat. Wyjaśnij różnicę w liczniku, czasie i populacji odniesienia. Bez danych źródłowych nie odtwarzaj liczby zdarzeń przez mnożenie estymacji czasowej przez całą kohortę. Nie wykonuj badań i nie ustalaj leczenia.
+
 ## 5. H5P i samoocena
 
-[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM42. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
+[Otwórz pakiet H5P](h5p/07_01_cztery_pola_opisu_skory_i_blony_sluzowej.h5p): trzy interaktywne pytania z objaśnieniami oraz sekwencja animowana czterech pól. Dostępny odpowiednik tekstowy: tabele i karty SM1–SM48. Import i działanie w Moodle pozostają do sprawdzenia. Cel dalszej rozbudowy 2500–3500 słów, minimum połowę stanowi praktyka dokumentacyjna. Recenzja reumatologiczna i dermatologiczna otwarta.
 
 ## Źródła
 
@@ -158,3 +173,5 @@ W międzynarodowym rejestrze Big Data Sjögren [8] informacja o objawach poza za
 7. Seronegative primary Sjögren's syndrome, a distinct subtype of primary Sjögren's syndrome in Chinese patients. [PMID 38627838](https://pubmed.ncbi.nlm.nih.gov/38627838/). EN, odczyt 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania kryteriów, recenzja kliniczna otwarta.
 
 8. Systemic manifestations of primary Sjögren's syndrome out of the ESSDAI classification: prevalence and clinical relevance in a large international, multi-ethnic cohort of patients. [PMID 31464664](https://pubmed.ncbi.nlm.nih.gov/31464664/). EN, odczyt 01.01.2027. Parafraza autorska; scenariusze fikcyjne. Bez odtwarzania skali.
+
+9. Ter Borg EJ, Kelder JC. Development of new extra-glandular manifestations or associated auto-immune diseases after establishing the diagnosis of primary Sjögren's syndrome. Rheumatol Int. 2017;37(7):1153–1158. [PMID 28424927](https://pubmed.ncbi.nlm.nih.gov/28424927/), DOI 10.1007/s00296-017-3715-4. EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez zaleceń klinicznych.
