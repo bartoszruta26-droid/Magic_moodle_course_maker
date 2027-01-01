@@ -1384,3 +1384,22 @@ W badaniu randomizowanym nad publicznym piętnowaniem osób z padaczką (PMID 43
 1191/1260 ≈ 94,5% zrekrutowanych objęto randomizacją. Nie jest to odsetek osób, których postawa się poprawiła. Uczestnik wskazuje populację, miarę, czas i granicę wniosku. Nie ocenia realnych osób, nie zbiera danych ani nie prowadzi interwencji.
 
 [H5P cztery pola oceny przekazu](h5p/15_02_cztery_pola_stygmatyzacji.h5p): klikalne pola, cztery wybierane etapy, krótka animacja i trzy pytania. Alternatywa: populacja → rodzaj miary → czas → ograniczenie. Renderowanie i import otwarte.
+
+## 30. Pracownia porównawcza: narzędzie pomiarowe a skuteczność działania
+
+W przeglądach zespołu ILAE [39,40] rozróżniono działania ukierunkowane na ograniczanie stygmatyzacji osób żyjących z padaczką, właściwości narzędzi oceny postaw oraz badania doświadczanej lub ujawniającej się w działaniu dyskryminacji. Pierwszy przegląd wyłonił z 4234 abstraktów 38 prac dotyczących opracowania narzędzi oraz 30 prac interwencyjnych, wskazując ograniczenia walidacji językowej i kulturowej. Drugi opisywał zróżnicowanie wyników pomiędzy regionami. Żadna z tych obserwacji nie uprawnia do przypisywania określonych postaw człowiekowi na podstawie jego języka, kraju lub wyznania. Trzeba odróżniać wynik narzędzia pomiarowego, skuteczność interwencji i indywidualne doświadczenie osoby.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| KN7 | 38 publikacji o narzędziach nazwano 38 skutecznymi interwencjami. | Rozdziel przedmiot badań. |
+| KN8 | Tłumaczenie formularza uznano za pełną walidację. | Sprawdź dowody stosowalności. |
+| KN9 | Wynik regionalny przypisano każdemu mieszkańcowi regionu. | Unikaj stereotypizacji. |
+| KN10 | Deklarowaną postawę utożsamiono z obserwowanym zachowaniem. | Rozróżnij rodzaje danych. |
+| KN11 | Dwa przeglądy o podobnym wyszukiwaniu zsumowano jako niezależne badania. | Sprawdź nakładanie się źródeł. |
+| KN12 | Uczestnika proszono o ujawnienie historii stygmatyzacji. | Zapewnij fikcyjny scenariusz i dobrowolność. |
+
+**Warsztat:** przygotuj trzy modelowe metryki: dokument opracowania narzędzia, ocenę fikcyjnej aktywności edukacyjnej i relację o doświadczeniu. Wskaż przedmiot, źródło, czas i granicę wniosku. Nie stosuj realnych skal, nie oceniaj przekonań kursantów ani nie organizuj interwencji na ludziach.
+
+39. Epilepsy-related stigma and attitudes: Systematic review of screening instruments and interventions - Report by the International League Against Epilepsy Task Force on Stigma in Epilepsy. [PMID 34985766](https://pubmed.ncbi.nlm.nih.gov/34985766/).
+
+40. Kwon CS, Jacoby A, Ali A i wsp. Systematic review of frequency of felt and enacted stigma in epilepsy and determining factors and attitudes toward persons living with epilepsy. Epilepsia. 2022;63(3):573–597. [PMID 34985782](https://pubmed.ncbi.nlm.nih.gov/34985782/), DOI 10.1111/epi.17135. EN, odczyt obu 01.01.2027. Parafrazy autorskie; scenariusze syntetyczne. Bez reprodukowania narzędzi.
