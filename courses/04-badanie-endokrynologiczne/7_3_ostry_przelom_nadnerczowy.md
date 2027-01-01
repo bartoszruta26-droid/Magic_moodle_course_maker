@@ -1246,6 +1246,21 @@ Przelicz 64/767,5 × 100 = 8,34 epizodu na 100 osobolat. Jest to odtworzenie mia
 
 [H5P: cztery pola dokumentacji](h5p/07_03_cztery_pola_dokumentacji_nadnerczowej.h5p) — cztery hotspoty, etapy, GIF 3,2 s, trzy decyzje. Alternatywa tekstowa: zdarzenia, czas, dowód, pilna pomoc. Pakiet content-only, recenzja kliniczna i renderer Moodle otwarte.
 
+### 27.1. Pracownia porównawcza: odsetek uczestników i liczba epizodów
+
+W analizie rejestru EU-AIR [16] u 148 spośród 2694 osób odnotowano co najmniej jeden przełom nadnerczowy w okresie badania. Autorzy przedstawili także odrębne współczynniki zdarzeń odniesione do czasu obserwacji w grupach z pierwotną i wtórną niewydolnością nadnerczy. Odsetka 5,5% nie można interpretować jako rocznego prawdopodobieństwa kryzysu, ponieważ uczestnicy byli obserwowani przez różne okresy, a zdarzenia mogły się powtarzać. Rejestr obserwacyjny nie jest projektem pozwalającym przypisać różnice jednej określonej przyczynie. W dokumentacji dydaktycznej zachowujemy źródło, okres i definicję zdarzenia.
+
+| Karta | Modelowy problem | Klucz |
+|---|---|---|
+| PN7 | Liczbę osób z przynajmniej jednym zdarzeniem nazwano liczbą epizodów. | Rozróżnić jednostki. |
+| PN8 | Odsetek podczas obserwacji nazwano odsetkiem rocznym. | Zachować horyzont. |
+| PN9 | Współczynniki na osobolata porównano z odsetkiem osób. | Rozpoznać różne mianowniki. |
+| PN10 | Związek obserwacyjny opisano jako pewną przyczynę. | Zachować ograniczenie projektu. |
+| PN11 | Wynik rejestru zastosowano do prognozowania konkretnej osoby. | Nie dokonywać takiej oceny. |
+| PN12 | Nagłe zagrożenie ma czekać na uzupełnienie danych. | Nie opóźniać właściwej pomocy. |
+
+**Warsztat:** 148/2694 ≈ 5,49%. W fikcyjnej grupie 20 osób pięć doświadczyło po jednym zdarzeniu, a dwie po dwa. Zdarzeń jest dziewięć, osób ze zdarzeniem siedem; 35% osób miało zdarzenie podczas obserwacji. Bez czasu obserwacji nie da się obliczyć współczynnika na osobolata. To ćwiczenie rachunkowe, nie ocena indywidualnego ryzyka. Przy rzeczywistym zagrożeniu zdrowia lub życia należy niezwłocznie wezwać 112/999.
+
 ## 28. Bibliografia i źródła
 
 1. National Institute for Health and Care Excellence. Adrenal insufficiency: identification and management. NICE guideline NG243. London: NICE; 2024. Dostęp: https://www.nice.org.uk/guidance/ng243
@@ -1264,6 +1279,8 @@ Przelicz 64/767,5 × 100 = 8,34 epizodu na 100 osobolat. Jest to odtworzenie mia
 
 14. Hahner S, et al. [PMID 25419882](https://pubmed.ncbi.nlm.nih.gov/25419882/), EN, abstrakt badania prospektywnego [6], doi:10.1210/jc.2014-3191.
 15. NICE. NG243. [Rationale and impact](https://www.nice.org.uk/guidance/ng243/chapter/Rationale-and-impact), [niefarmakologiczne wsparcie, s. 50](https://www.nice.org.uk/guidance/ng243/resources/adrenal-insufficiency-identification-and-management-pdf-66143954919877#page=50), EN. Odczyt 29.12.2026; odsyłacze bez reprodukcji procedur.
+
+16. Characterization of patients with adrenal insufficiency and frequent adrenal crises. [PMID 33769953](https://pubmed.ncbi.nlm.nih.gov/33769953/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Bez reprodukowania procedury.
 
 ### Uwagi do korzystania ze źródeł
 
