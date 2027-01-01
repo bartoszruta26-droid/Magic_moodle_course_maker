@@ -1398,3 +1398,20 @@ NICE NG236, 1.12.4–1.12.5 i 1.12.13–1.12.16 [24], rozróżnia rolę przygoto
 | J24-6 | Zapis pomija wybraną przez osobę formę informacji. | Zachować preferencję, nie zastępować jej założeniem. |
 
 W fikcyjnych 16 kartach 12 wskazuje osobę ocenianą, 11 warunki, osiem oba. Oba: 50%; co najmniej jedno: 15/16; żadnego: 1/16. To kompletność opisu, nie skuteczność terapii. Uczestnik wskazuje granice dwóch kart i opisuje potrzebę dalszych informacji. [H5P: cztery pola opisu komunikacji](h5p/07_04_cztery_pola_opisu_komunikacji.h5p) · [rejestr](media/07_04_rejestr.md). Pakiet nie zastępuje niezależnej oceny; renderowanie i Moodle otwarte. W przypadku rzeczywistych nagłych zaburzeń mowy należy niezwłocznie wezwać 112/999.
+
+## 25. Pracownia interpretacji: wdrożenie wsparcia komunikacyjnego a dowód jego skuteczności
+
+Przegląd systematyczny dotyczący szkolenia znanych osobie z afazją partnerów komunikacyjnych [25] uwzględnił 17 badań spośród 2115 wyników wyszukiwania. Autorzy analizowali czynniki sprzyjające lub utrudniające wdrażanie szkolenia: m.in. organizację otoczenia, zasoby, kompetencje oraz przekonania uczestników. Przegląd barier wdrożeniowych odpowiada na inne pytanie niż badanie skuteczności klinicznej w określonym punkcie końcowym. Nie należy utożsamiać dostępności pomocniczego narzędzia z jego wykorzystaniem lub poprawą języka. Nieuwzględnienie konkretnej kategorii w publikacji nie dowodzi, że nie występuje ona w danym środowisku.
+
+| Karta | Modelowy materiał | Rozwiązanie |
+|---|---|---|
+| J25-1 | 2115 wyników wyszukiwania nazwano liczbą badań w syntezie. | Zachować etap selekcji. |
+| J25-2 | Barierę organizacyjną nazwano zaburzeniem językowym osoby. | Rozdzielić kontekst i funkcję. |
+| J25-3 | Dostępność pomocy uznano za dowód jej wykorzystania. | Określić status. |
+| J25-4 | Wynik syntetycznej oceny wdrożenia nazwano miarą skuteczności terapii. | Rozróżnić przedmiot badania. |
+| J25-5 | Opinię rozmówcy przypisano osobie z afazją. | Zachować źródło. |
+| J25-6 | W szkoleniu oczekuje się oceny rzeczywistych zdolności uczestnika. | Pozostać przy fikcyjnej karcie. |
+
+**Warsztat:** 17/2115 ≈ 0,8% wyników wyszukiwania uwzględniono w przeglądzie. Ta liczba nie opisuje odsetka skutecznych interwencji. W modelowym raporcie podaj osobno warunki dostępności, potwierdzone wykorzystanie wsparcia i obserwację komunikacyjną. Nie przeprowadzaj testów językowych ani terapii, nie wykorzystuj realnych danych. W nagłych zaburzeniach mowy należy niezwłocznie wezwać pomoc 112/999.
+
+25. Communication partner training with familiar partners of people with aphasia: A systematic review and synthesis of barriers and facilitators to implementation. [PMID 36417196](https://pubmed.ncbi.nlm.nih.gov/36417196/), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Niezależna recenzja neurologiczna/logopedyczna i test Moodle otwarte.
