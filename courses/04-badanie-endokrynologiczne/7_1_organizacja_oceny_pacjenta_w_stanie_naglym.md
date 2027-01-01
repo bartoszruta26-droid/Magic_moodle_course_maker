@@ -1422,4 +1422,22 @@ W ćwiczeniu nie wykonujemy pomiarów, nie korzystamy z rzeczywistych danych i n
 
 Na dwóch fikcyjnych kartach określ populację, właściwe źródło, czas i status przekazu. Brak danych nie jest wynikiem prawidłowym. W faktycznym zagrożeniu życia należy bezzwłocznie wezwać 112/999.
 
-[H5P: cztery pola aktualności i eskalacji](h5p/07_01_cztery_pola_aktualnosci.h5p) — cztery klikalne pola, wybór etapów, animacja GIF 3,2 s i trzy decyzje z indywidualnymi wyjaśnieniami. Alternatywa tekstowa: tabela OE1–OE6. Pakiet content-only, autorski wspólny szablon graficzny, renderowanie i import do sprawdzenia. Recenzja specjalistyczna pozostaje otwarta.
+[H5P: cztery pola aktualności i eskalacji](h5p/07_01_cztery_pola_aktualnosci.h5p) — cztery klikalne pola, wybór etapów, animacja GIF 3,2 s i trzy decyzje z indywidualnymi wyjaśnieniami. Alternatywa tekstowa: tabela OE1–OE12. Pakiet content-only, autorski wspólny szablon graficzny, renderowanie i import do sprawdzenia. Recenzja specjalistyczna pozostaje otwarta.
+
+
+## 22.1. Pracownia potwierdzania treści komunikatu i statusu zadania
+
+W narzędziu *Check-Back* programu TeamSTEPPS AHRQ [17] opisano komunikację zwrotną, w której odbiorca powtarza otrzymaną treść, a nadawca potwierdza jej poprawne zrozumienie lub koryguje rozbieżność. Samo wysłanie wiadomości nie potwierdza odbioru. Potwierdzenie odbioru również nie oznacza jeszcze wykonania zadania ani wyniku klinicznego. W stanach nagłych rozróżnienia te wspierają przekazywanie istotnych informacji; nie mogą opóźniać wezwania pomocy. W pracowni wykorzystujemy wyłącznie fikcyjne zadania organizacyjne bez poleceń medycznych, dawek i procedur.
+
+| Karta | Materiał do oceny | Rozwiązanie |
+|---|---|---|
+| OE7 | Wysłano prośbę o kontakt, lecz brak potwierdzenia. | Oznacz rzeczywisty status. |
+| OE8 | Odbiorca powtórzył inną godzinę. | Wyjaśnij różnicę w komunikacie. |
+| OE9 | Potwierdzenie wiadomości nazwano zakończeniem zadania. | Rozdziel odbiór i realizację. |
+| OE10 | Zapis automatyczny uznano za potwierdzenie przez właściwą osobę. | Ustal źródło potwierdzenia. |
+| OE11 | Dwa zespoły uznały się za zwolnione z odpowiedzialności. | Ustal rzeczywisty status przekazania. |
+| OE12 | Pilna sytuacja ma czekać na ćwiczenie komunikacji. | Nie opóźniaj właściwej pomocy. |
+
+**Warsztat:** rozpisz kartę z trzema momentami: wysłano wiadomość, potwierdzono poprawne zrozumienie, potwierdzono wykonanie. W 12 fikcyjnych rekordach organizacyjnych dziewięć zawiera odbiór, sześć zawiera potwierdzenie realizacji, pięć oba pola. Oba ma 5/12 ≈ 41,7%, co najmniej jedno 10/12 ≈ 83,3%. To kompletność zapisów, nie skuteczność ratunkowa. Porównaj znaczenie krótkiego „otrzymano” i „wykonano”. Nie uruchamiaj rzeczywistych procedur ani nie zbieraj danych o zdrowiu.
+
+17. AHRQ. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odczyt 01.01.2027. Parafraza autorska; scenariusze syntetyczne. Odsyłacz do materiałów szkoleniowych AHRQ bez kopiowania przykładów klinicznych lub nagrań. Recenzja specjalistyczna i Moodle otwarte.
