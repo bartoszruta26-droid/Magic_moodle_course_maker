@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category"><category><text>$course$/Badanie reumatologiczne/Moduł 1/01-01 GALS i REMS</text></category></question>
+  <question type="multichoice">
+    <name><text>GALS — cel przesiewu</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Jaki jest podstawowy cel badania GALS?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>GALS jest krótkim badaniem przesiewowym chodu, kończyn górnych, kończyn dolnych i kręgosłupa. Nie zastępuje badania regionalnego.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Wykrycie nieprawidłowości narządu ruchu i wskazanie obszaru do dalszego badania.]]></text><feedback format="html"><text><![CDATA[Poprawnie.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Potwierdzenie konkretnej choroby autoimmunologicznej.]]></text><feedback format="html"><text><![CDATA[GALS nie ustala samodzielnie etiologii.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Zastąpienie pełnego badania stawów i badań dodatkowych.]]></text><feedback format="html"><text><![CDATA[Nieprawidłowy wynik wymaga badania ukierunkowanego.]]></text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Ostry gorący staw — priorytet</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Pacjent ma nagły, silny ból, obrzęk i wzmożoną ciepłotę jednego stawu, ale nie ma gorączki. Co należy zrobić?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Brak gorączki nie wyklucza zakażenia stawu. Rutynowe badanie należy przerwać i zapewnić pilną ocenę lekarską.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Przerwać badanie planowe i zapewnić pilną ocenę lekarską.]]></text><feedback format="html"><text><![CDATA[Poprawnie.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Kontynuować GALS i wrócić do objawu na końcu.]]></text><feedback format="html"><text><![CDATA[Może to opóźnić rozpoznanie stanu wymagającego pilnej interwencji.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Odroczyć ocenę, ponieważ nie ma gorączki.]]></text><feedback format="html"><text><![CDATA[Brak gorączki nie wyklucza septycznego zapalenia stawu.]]></text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>REMS — kolejność badania</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Która sekwencja najlepiej opisuje podstawowe etapy badania regionalnego REMS?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Po oglądaniu i palpacji ocenia się ruch i funkcję; testy specjalne dobiera się do wskazań.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Oglądanie, palpacja, ruch, funkcja, a następnie testy specjalne, jeśli są wskazane.]]></text><feedback format="html"><text><![CDATA[Poprawnie.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Testy specjalne, ruch wymuszony, palpacja, wywiad.]]></text><feedback format="html"><text><![CDATA[Badanie musi być uporządkowane i bezpieczne.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wyłącznie pomiar zakresu ruchu.]]></text><feedback format="html"><text><![CDATA[Zakres ruchu jest tylko jednym z elementów badania.]]></text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Dokumentacja — obrzęk i tkliwość</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Jak najlepiej zapisać wynik badania stawów dłoni?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Opis powinien rozdzielać lokalizację, stronę, tkliwość, obrzęk i ograniczenie funkcji. Niewykonanej próby nie oznacza się jako ujemnej.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[Wskazać stronę i staw, osobno opisać tkliwość, obrzęk i funkcję.]]></text><feedback format="html"><text><![CDATA[Poprawnie.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Wpisać „staw dodatni” bez lokalizacji.]]></text><feedback format="html"><text><![CDATA[Zapis jest nieodtwarzalny i nie pozwala porównać wizyt.]]></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Oznaczyć pominięte badanie jako prawidłowe.]]></text><feedback format="html"><text><![CDATA[Zapisz „nie oceniono” wraz z przyczyną.]]></text></feedback></answer>
+  </question>
+</quiz>

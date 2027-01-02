@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2027-01-02T06:44:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="gals-rems-01" name="GALS i REMS">
+    <mxGraphModel dx="1100" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="2" value="Kontakt, zgoda i ocena bezpieczeństwa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16324a;fontColor=#ffffff;strokeColor=#16324a;" vertex="1" parent="1"><mxGeometry x="250" y="40" width="500" height="70" as="geometry"/></mxCell>
+        <mxCell id="3" value="Czerwona flaga? Ostry gorący staw / nagły deficyt" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe4c7;strokeColor=#b65c00;" vertex="1" parent="1"><mxGeometry x="360" y="150" width="280" height="110" as="geometry"/></mxCell>
+        <mxCell id="4" value="Przerwij badanie planowe&#xa;Pilna ocena medyczna" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f7c8c8;strokeColor=#a32626;" vertex="1" parent="1"><mxGeometry x="40" y="330" width="300" height="90" as="geometry"/></mxCell>
+        <mxCell id="5" value="GALS: chód, kończyny górne, dolne, kręgosłup" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d8efe2;strokeColor=#28734b;" vertex="1" parent="1"><mxGeometry x="660" y="330" width="300" height="90" as="geometry"/></mxCell>
+        <mxCell id="6" value="REMS: oglądanie, palpacja, ruch, funkcja" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbe8fb;strokeColor=#315d9b;" vertex="1" parent="1"><mxGeometry x="660" y="480" width="300" height="90" as="geometry"/></mxCell>
+        <mxCell id="7" value="Dokumentacja i plan dalszej oceny" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#16324a;fontColor=#ffffff;strokeColor=#16324a;" vertex="1" parent="1"><mxGeometry x="660" y="630" width="300" height="70" as="geometry"/></mxCell>
+        <mxCell id="8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="9" value="TAK" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;strokeColor=#a32626;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="10" value="NIE" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;strokeColor=#28734b;" edge="1" parent="1" source="3" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="12" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;" edge="1" parent="1" source="6" target="7"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">GALS i REMS — od przesiewu do badania regionalnego</title>
+<desc id="desc">Schemat bezpieczeństwa, przesiewu GALS i badania regionalnego REMS.</desc>
+<rect width="1000" height="760" fill="#f4f7fb"/>
+<text x="50" y="58" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#16324a">Badanie reumatologiczne: GALS → REMS</text>
+<rect x="70" y="95" width="860" height="88" rx="16" fill="#16324a"/>
+<text x="500" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#fff">1. Kontakt, zgoda, prywatność</text>
+<text x="500" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#fff">Zapytaj o ból, uraz, infekcję, ograniczenia i ryzyko upadku</text>
+<path d="M500 183 V220" stroke="#345" stroke-width="4" fill="none"/>
+<rect x="70" y="220" width="860" height="100" rx="16" fill="#ffe4c7" stroke="#b65c00" stroke-width="2"/>
+<text x="500" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#542900">2. Czerwona flaga?</text>
+<text x="500" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#542900">Ostry gorący staw, nagły deficyt, zagrożenie ogólne</text>
+<path d="M280 320 V360" stroke="#b65c00" stroke-width="4"/><text x="250" y="348" font-family="Arial,sans-serif" font-size="16" fill="#8a3c00">TAK</text>
+<rect x="70" y="360" width="420" height="105" rx="14" fill="#f7c8c8" stroke="#a32626" stroke-width="2"/>
+<text x="280" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#681919">Przerwij badanie planowe</text>
+<text x="280" y="434" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#681919">Zapewnij pilną ocenę medyczną</text>
+<path d="M720 320 V360" stroke="#28734b" stroke-width="4"/><text x="735" y="348" font-family="Arial,sans-serif" font-size="16" fill="#1e613d">NIE</text>
+<rect x="510" y="360" width="420" height="105" rx="14" fill="#d8efe2" stroke="#28734b" stroke-width="2"/>
+<text x="720" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#174b31">3. Przesiew GALS</text>
+<text x="720" y="434" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#174b31">Chód • kończyny górne • dolne • kręgosłup</text>
+<path d="M720 465 V505" stroke="#28734b" stroke-width="4"/>
+<rect x="510" y="505" width="420" height="110" rx="14" fill="#dbe8fb" stroke="#315d9b" stroke-width="2"/>
+<text x="720" y="548" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#183d70">4. Badanie regionalne REMS</text>
+<text x="720" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#183d70">Oglądanie • palpacja • ruch • funkcja</text>
+<path d="M720 615 V650" stroke="#315d9b" stroke-width="4"/>
+<rect x="510" y="650" width="420" height="75" rx="14" fill="#16324a"/>
+<text x="720" y="680" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">5. Dokumentacja i plan</text>
+<text x="720" y="706" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#fff">Strona, staw, tkliwość, obrzęk, ograniczenia</text>
+<text x="70" y="520" font-family="Arial,sans-serif" font-size="18" fill="#4a5568">Zasada:</text>
+<text x="70" y="550" font-family="Arial,sans-serif" font-size="16" fill="#4a5568">GALS jest przesiewem,</text>
+<text x="70" y="575" font-family="Arial,sans-serif" font-size="16" fill="#4a5568">a nie pełnym badaniem</text>
+<text x="70" y="600" font-family="Arial,sans-serif" font-size="16" fill="#4a5568">każdego stawu.</text>
+</svg>
