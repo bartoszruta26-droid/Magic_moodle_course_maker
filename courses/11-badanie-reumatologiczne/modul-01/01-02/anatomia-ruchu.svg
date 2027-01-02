@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+<title id="t">Ocena ruchu palca</title><desc id="d">Schemat kolejności bezpiecznej oceny palca i interpretacji różnicy ruchu czynnego i biernego.</desc>
+<rect width="1000" height="620" fill="#f7fafc"/>
+<text x="500" y="48" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#17324d">Ocena funkcjonalna palca — kolejność i interpretacja</text>
+<g font-family="Arial" font-size="18" fill="#17324d" stroke="#286a78" stroke-width="2">
+<rect x="310" y="85" width="380" height="62" rx="14" fill="#d9f0ec"/><text x="500" y="123" text-anchor="middle" stroke="none">Wywiad + bezpieczeństwo</text>
+<path d="M500 147 V180" fill="none"/><path d="M490 170 L500 182 L510 170" fill="none"/>
+<rect x="310" y="185" width="380" height="62" rx="14" fill="#e5edf8"/><text x="500" y="223" text-anchor="middle" stroke="none">Oglądanie i porównanie stron</text>
+<path d="M500 247 V280" fill="none"/><path d="M490 270 L500 282 L510 270" fill="none"/>
+<rect x="310" y="285" width="380" height="62" rx="14" fill="#e5edf8"/><text x="500" y="323" text-anchor="middle" stroke="none">Ruch czynny MCP / PIP / DIP</text>
+<path d="M500 347 V380" fill="none"/><path d="M490 370 L500 382 L510 370" fill="none"/>
+<rect x="310" y="385" width="380" height="62" rx="14" fill="#e5edf8"/><text x="500" y="423" text-anchor="middle" stroke="none">Ruch bierny — bez bólu</text>
+<path d="M500 447 V475" fill="none"/><path d="M490 465 L500 477 L510 465" fill="none"/>
+<rect x="60" y="490" width="410" height="92" rx="14" fill="#fff1d6"/><text x="265" y="524" text-anchor="middle" stroke="none">Czynny ograniczony, bierny zachowany</text><text x="265" y="552" text-anchor="middle" stroke="none" font-size="15">mięsień / ścięgno / nerw / ból</text>
+<rect x="530" y="490" width="410" height="92" rx="14" fill="#fbe3e3"/><text x="735" y="524" text-anchor="middle" stroke="none">Czynny i bierny ograniczone</text><text x="735" y="552" text-anchor="middle" stroke="none" font-size="15">staw / torebka / obrzęk / ból</text>
+</g>
+<text x="500" y="606" text-anchor="middle" font-family="Arial" font-size="13" fill="#465a68">Schemat edukacyjny — nie zastępuje pełnego badania klinicznego.</text>
+</svg>

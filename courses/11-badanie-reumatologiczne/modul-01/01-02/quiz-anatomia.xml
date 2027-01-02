@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category"><category><text>$course$/Badanie reumatologiczne/Moduł 1/1.2 Anatomia i fizjologia</text></category></question>
+  <question type="multichoice">
+    <name><text>01-02 — przyczep FDP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Do której struktury przyczepia się ścięgno zginacza głębokiego palców (FDP) w palcach II–V?</p>]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>Do podstawy paliczka dalszego</text><feedback><text>Tak. FDP przechodzi przez DIP i przyczepia się do paliczka dalszego.</text></feedback></answer>
+    <answer fraction="0"><text>Do paliczka środkowego</text><feedback><text>To typowy przyczep zginacza powierzchownego palców.</text></feedback></answer>
+    <answer fraction="0"><text>Do więzadła pobocznego MCP</text><feedback><text>Więzadło stabilizuje staw; nie jest przyczepem FDP.</text></feedback></answer>
+    <answer fraction="0"><text>Do chrząstki stawowej DIP</text><feedback><text>Chrząstka pokrywa powierzchnie stawowe, nie stanowi przyczepu ścięgna.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>01-02 — zakres czynny i bierny</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ograniczenie ruchu czynnego przy względnie zachowanym ruchu biernym może wskazywać na:</p>]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>Problem mięśniowo-ścięgnisty, neurologiczny, ból lub ograniczenie aktywacji</text><feedback><text>Prawidłowo. To wskazówka różnicująca, a nie samodzielne rozpoznanie.</text></feedback></answer>
+    <answer fraction="0"><text>Wyłącznie uszkodzenie chrząstki</text><feedback><text>Nie można wnioskować o chrząstce na podstawie samej różnicy zakresu.</text></feedback></answer>
+    <answer fraction="0"><text>Potwierdzone zakażenie stawu</text><feedback><text>Rozpoznanie zakażenia wymaga oceny klinicznej i odpowiednich badań.</text></feedback></answer>
+    <answer fraction="0"><text>Brak jakiejkolwiek patologii</text><feedback><text>Różnica zakresów może być istotną wskazówką i wymaga kontekstu.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>01-02 — bezpieczeństwo po urazie</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Po urazie palca wystąpiła nagła utrata czynnego zgięcia DIP. Co jest najbezpieczniejsze?</p>]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>Nie prowokować ruchu z oporem i zorganizować pilną ocenę lekarską</text><feedback><text>Tak. Należy rozważyć uraz aparatu zginacza głębokiego i pilną ocenę specjalistyczną.</text></feedback></answer>
+    <answer fraction="0"><text>Wielokrotnie powtarzać maksymalne zgięcie</text><feedback><text>Forsowanie ruchu może pogorszyć uraz.</text></feedback></answer>
+    <answer fraction="0"><text>Wykonać silny masaż ścięgna</text><feedback><text>Nie należy masować ani prowokować ruchu w świeżym urazie.</text></feedback></answer>
+    <answer fraction="0"><text>Odczekać kilka tygodni bez oceny</text><feedback><text>Opóźnienie może pogorszyć możliwości leczenia niektórych urazów ścięgien.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>01-02 — chrząstka i ból</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Które stwierdzenie o chrząstce stawowej jest prawidłowe?</p>]]></text></questiontext>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+    <answer fraction="100"><text>Jest zasadniczo pozbawiona naczyń i unerwienia; ból stawu może pochodzić z innych struktur</text><feedback><text>Prawidłowo. Błona maziowa, torebka i kość podchrzęstna mogą uczestniczyć w generowaniu bólu.</text></feedback></answer>
+    <answer fraction="0"><text>Jest głównym źródłem czucia bólu w stawie</text><feedback><text>Chrząstka stawowa nie ma typowego unerwienia bólowego.</text></feedback></answer>
+    <answer fraction="0"><text>Wytwarza siłę skurczu mięśnia</text><feedback><text>Siłę wytwarza mięsień, a ścięgno przenosi ją na kość.</text></feedback></answer>
+    <answer fraction="0"><text>Łączy mięsień z kością</text><feedback><text>Taką funkcję pełni ścięgno.</text></feedback></answer>
+  </question>
+</quiz>

@@ -8,6 +8,8 @@
 
 ### 1.2. Anatomia i fizjologia narządu ruchu
 
+Materiały: [ćwiczenie i źródła](modul-01/01-02/media.md) · [praktyka OSCE](modul-01/01-02/praktyka.md) · [quiz Moodle XML](modul-01/01-02/quiz-anatomia.xml) · [ćwiczenie H5P](modul-01/01-02/anatomia-ruchu.h5p) · [diagram SVG](modul-01/01-02/anatomia-ruchu.svg) · [źródło Mermaid](modul-01/01-02/anatomia-ruchu.mmd) · [diagram draw.io](modul-01/01-02/anatomia-ruchu.drawio.xml)
+
 ### 1.3. Immunologia kliniczna i autoimmunizacja
 
 ### 1.4. Patofizjologia zapalenia
