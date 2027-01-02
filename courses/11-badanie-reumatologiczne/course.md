@@ -114,7 +114,7 @@
 
 ### 8.6. Interpretacja i błędy
 
-Materiały: [rozdział 8.6](modul-08/08-06/interpretacja.md) · [H5P](modul-08/08-06/interpretacja.h5p) · [źródła](modul-08/08-06/media.md)
+Materiały: [rozdział 8.6](8_6_interpretacja_i_bledy_diagnostyczne.md) · [materiały i prawa](modul-08/08-06/media.md) · [ćwiczenie H5P](modul-08/08-06/interpretacja.h5p)
 
 ## Moduł 9. Obrazowanie
 
