@@ -20,7 +20,7 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 1.2.2. Klasyfikacje chorób
 - 1.2.3. Rozwój obrazowania
 
-[Teoria](modul-01/01-02/rozdzial.md)
+[Teoria](modul-01/01-02/rozdzial.md) · [Praktyka](modul-01/01-02/praktyka.md) · [Media](modul-01/01-02/media.md) · [Animacja H5P](modul-01/01-02/animacja.h5p) · [Infografika H5P](modul-01/01-02/infografika.h5p) · [Schemat SVG](modul-01/01-02/schemat.svg) · [Test Moodle XML](modul-01/01-02/quiz.xml)
 
 ### 1.3. Język kliniczny
 
@@ -28,7 +28,7 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 1.3.2. Wykwit pierwotny i wtórny
 - 1.3.3. Hipoteza a rozpoznanie
 
-[Teoria](modul-01/01-03/rozdzial.md)
+[Teoria](modul-01/01-03/rozdzial.md) · [Praktyka](modul-01/01-03/praktyka.md) · [Media](modul-01/01-03/media.md) · [Animacja H5P](modul-01/01-03/animacja.h5p) · [Infografika H5P](modul-01/01-03/infografika.h5p) · [Schemat SVG](modul-01/01-03/schemat.svg) · [Test Moodle XML](modul-01/01-03/quiz.xml)
 
 ## Moduł 2. Anatomia i fizjologia skóry
 
