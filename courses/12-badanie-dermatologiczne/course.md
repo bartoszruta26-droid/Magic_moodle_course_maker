@@ -338,6 +338,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 13.3.2. Testy punktowe
 - 13.3.3. Znaczenie kliniczne wyniku
 
+[Teoria](modul-13/13-03/rozdzial.md) · [Praktyka OSCE](modul-13/13-03/praktyka.md) · [Media](modul-13/13-03/media.md) · [Quiz Moodle XML](modul-13/13-03/quiz.xml) · [Diagram Mermaid](modul-13/13-03/decyzja.mmd) · [Schemat SVG](modul-13/13-03/schemat.svg) · [Sekwencja interaktywna H5P](modul-13/13-03/animacja.h5p) · [Infografika H5P](modul-13/13-03/infografika.h5p)
+
 [Teoria](modul-13/13-03/rozdzial.md)
 
 ## Moduł 14. Badanie w różnych grupach pacjentów
