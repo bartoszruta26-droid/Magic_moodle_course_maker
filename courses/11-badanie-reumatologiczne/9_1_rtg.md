@@ -183,12 +183,31 @@ flowchart TD
 7. ESSR — Current Role of Conventional Radiography of Sacroiliac Joints in Adults and Juveniles with Suspected axSpA, 2023: https://pubmed.ncbi.nlm.nih.gov/37816367/
 8. ACR — Clinical Practice Guidelines: https://rheumatology.org/clinical-practice-guidelines
 
-### Multimedia i licencje
-- Radiopaedia — przykłady obrazów i przypadków; licencje zależą od konkretnego materiału i autora: https://radiopaedia.org/
-- Wikimedia Commons — wyszukuj radiogramy dłoni, sacroiliitis, chondrocalcinosis i osteoarthritis; pobieraj wyłącznie pliki z jednoznaczną licencją i zachowuj atrybucję: https://commons.wikimedia.org/
-- NICE, EULAR i ACR — materiały anglojęzyczne; publiczny dostęp nie oznacza automatycznie prawa do kopiowania ilustracji. Linkuj do oryginałów i nie przedstawiaj własnego tłumaczenia jako oficjalnej wersji.
+### Zweryfikowane multimedia i licencje
 
-Nie osadzono fotografii radiogramów bez sprawdzonej licencji. Link do strony z obrazem nie jest równoznaczny z prawem do pobrania i redystrybucji. Własne diagramy i zadania należy oznaczyć autorstwem i licencją repozytorium.
+Poniższe pliki sprawdzono na stronach opisowych Wikimedia Commons. Każdy materiał ma stronę źródłową z informacją o autorze i licencji. Linkuj do strony pliku, aby zachować atrybucję i aktualne warunki wykorzystania; przed pobraniem sprawdź, czy licencja nie została zmieniona.
+
+| Materiał | Język opisu źródłowego | Autor / źródło | Licencja | Zastosowanie dydaktyczne |
+|---|---|---|---|---|
+| [Rheumatoid Arthritis Hand.jpg](https://commons.wikimedia.org/wiki/File:Rheumatoid_Arthritis_Hand.jpg) | angielski | Amm0nium, praca własna | CC BY-SA 4.0 | fotografia kliniczna dłoni; nie jest radiogramem |
+| [Chondrocalcinosis.jpg](https://commons.wikimedia.org/wiki/File:Chondrocalcinosis.jpg) | angielski | Taokinesis / Pixabay | CC0 1.0 | RTG kolana z chondrokalcynozą |
+| [X-ray of hand deformed by osteo-arthritis. Wellcome M0019124.jpg](https://commons.wikimedia.org/wiki/File:X-ray_of_hand_deformed_by_osteo-arthritis._Wellcome_M0019124.jpg) | angielski | Wellcome Collection | CC BY 4.0 | historyczny radiogram dłoni; opis źródłowy zaznacza niepewność etiologii |
+| [Rad 1300095.JPG](https://commons.wikimedia.org/wiki/File:Rad_1300095.JPG) | angielski | Nevit Dilmen, praca własna | CC BY-SA 3.0 (autor udostępnia także warianty GFDL) | radiogram sacroiliitis |
+
+**Przykładowe formuły atrybucji:**
+- Amm0nium, „Rheumatoid Arthritis Hand.jpg”, Wikimedia Commons, CC BY-SA 4.0; link do pliku i licencji; zaznacz każdą zmianę.
+- Taokinesis, „Chondrocalcinosis.jpg”, Wikimedia Commons, CC0 1.0; link do pliku.
+- Wellcome Collection, „X-ray of hand deformed by osteo-arthritis. Wellcome M0019124.jpg”, Wikimedia Commons, CC BY 4.0; link do pliku i licencji.
+- Nevit Dilmen, „Rad 1300095.JPG”, Wikimedia Commons, CC BY-SA 3.0; link do pliku i licencji.
+
+**Wielojęzyczność:** strony Commons udostępniają interfejs w wielu językach, ale opisy tych czterech plików są zasadniczo anglojęzyczne. W kursie można dodać własne podpisy po polsku i angielsku (oraz niemiecku, jeśli przydatne), jasno oznaczając je jako tłumaczenia redakcyjne, nie oficjalne podpisy autora. Nie wolno przypisywać plikowi wielojęzycznych opisów, których strona źródłowa nie zawiera. Własne podpisy powinny opisywać wyłącznie cechy widoczne na obrazie i nie stanowić diagnozy konkretnej osoby.
+
+Dodatkowe zasoby do wyszukiwania:
+- [Wikimedia Commons — radiogramy chorób reumatycznych](https://commons.wikimedia.org/wiki/Category:X-rays_of_rheumatic_diseases) — sprawdzaj licencję każdego pliku osobno.
+- [Radiopaedia](https://radiopaedia.org/) — przypadki edukacyjne; warunki wykorzystania zależą od materiału i nie należy zakładać, że można je redystrybuować.
+- [NICE NG65](https://www.nice.org.uk/guidance/ng65), [EULAR](https://www.eular.org/recommendations-home) i [ACR](https://rheumatology.org/clinical-practice-guidelines) — źródła anglojęzyczne do uzupełnienia materiału; publiczny dostęp nie oznacza automatycznie prawa do kopiowania ilustracji.
+
+Nie osadzono kopii zdjęć w repozytorium — zastosowano odnośniki do stron źródłowych, aby zachować metadane, autorstwo i warunki licencji. W razie późniejszego pobrania obrazu należy zachować jego stronę źródłową, nazwę autora, identyfikator licencji i informację o modyfikacjach.
 
 ## Podsumowanie
 RTG pozostaje ważną metodą oceny zmian strukturalnych, deformacji i późnych następstw chorób reumatycznych. Ma ograniczoną czułość dla wczesnego zapalenia i zmian szpiku. Bezpieczna praktyka wymaga precyzyjnego pytania klinicznego, systematycznego odczytu, oddzielenia opisu od rozpoznania i wyboru USG, MRI lub TK, gdy RTG nie odpowiada na pytanie. Przy czerwonych flagach pilna diagnostyka kliniczna ma pierwszeństwo przed rutynowym oczekiwaniem na obrazowanie.
