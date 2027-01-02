@@ -122,6 +122,8 @@ Materiały: [rozdział 8.6](8_6_interpretacja_i_bledy_diagnostyczne.md) · [mate
 
 ### 9.1. RTG
 
+Materiały: [rozdział 9.1 — radiografia (RTG)](9_1_rtg.md)
+
 ### 9.2. USG
 
 ### 9.3. Power Doppler
