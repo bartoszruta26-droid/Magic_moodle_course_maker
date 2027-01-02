@@ -1,0 +1,12 @@
+flowchart TD
+ A["Wywiad: ekspozycja, czas, morfologia"] --> B{"Objawy w minutach?"}
+ B -->|Tak| C["Ocena ryzyka reakcji natychmiastowej"]
+ C --> D["SPT lub swoiste IgE — decyzja specjalisty"]
+ B -->|Nie, wyprysk opóźniony| E["Ocena alergii kontaktowej i podrażnienia"]
+ E --> F["Test płatkowy — seria dobrana do ekspozycji"]
+ D --> G["Sprawdź kontrole i ograniczenia"]
+ F --> H["Odczyty seryjne i morfologia"]
+ G --> I{"Zgodność z objawami i ekspozycją?"}
+ H --> I
+ I -->|Tak| J["Wniosek kliniczny i plan"]
+ I -->|Nie / niepewne| K["Nie nadinterpretuj; wyjaśnij rozbieżność"]

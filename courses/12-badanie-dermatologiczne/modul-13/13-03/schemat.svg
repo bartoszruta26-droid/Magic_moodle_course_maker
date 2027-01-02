@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Dobór testów alergologicznych w dermatologii</title>
+<desc id="desc">Schemat porównujący reakcję opóźnioną, test płatkowy, reakcję natychmiastową, SPT lub swoiste IgE oraz korelację wyniku z ekspozycją.</desc>
+<rect width="1200" height="700" rx="24" fill="#f8fafc"/>
+<text x="60" y="58" font-family="Arial" font-size="32" font-weight="bold" fill="#17324d">Dobór badania według czasu i mechanizmu</text>
+<rect x="410" y="100" width="380" height="75" rx="16" fill="#dbeafe" stroke="#356b91" stroke-width="3"/>
+<text x="600" y="145" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#17324d">Wywiad + morfologia + ekspozycja</text>
+<path d="M600 175 V215 M600 215 H300 V255 M600 215 H900 V255" fill="none" stroke="#477c9e" stroke-width="4"/>
+<rect x="110" y="255" width="380" height="110" rx="14" fill="#e7f5ec" stroke="#39805a" stroke-width="3"/>
+<text x="300" y="295" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#174b32">Objawy opóźnione</text>
+<text x="300" y="330" text-anchor="middle" font-family="Arial" font-size="19" fill="#174b32">wyprysk po godzinach–dniach</text>
+<rect x="710" y="255" width="380" height="110" rx="14" fill="#fff1df" stroke="#b46b22" stroke-width="3"/>
+<text x="900" y="295" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#633b12">Objawy natychmiastowe</text>
+<text x="900" y="330" text-anchor="middle" font-family="Arial" font-size="19" fill="#633b12">bąble / objawy w minutach</text>
+<path d="M300 365 V415 M900 365 V415" stroke="#477c9e" stroke-width="4"/>
+<rect x="110" y="415" width="380" height="105" rx="14" fill="#fff" stroke="#39805a" stroke-width="3"/>
+<text x="300" y="455" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#174b32">Test płatkowy</text>
+<text x="300" y="490" text-anchor="middle" font-family="Arial" font-size="18" fill="#174b32">odczyty seryjne D2–D7</text>
+<rect x="710" y="415" width="380" height="105" rx="14" fill="#fff" stroke="#b46b22" stroke-width="3"/>
+<text x="900" y="455" text-anchor="middle" font-family="Arial" font-size="23" font-weight="bold" fill="#633b12">SPT / swoiste IgE</text>
+<text x="900" y="490" text-anchor="middle" font-family="Arial" font-size="18" fill="#633b12">SPT zwykle odczyt 15–20 min</text>
+<path d="M300 520 V570 H600 M900 520 V570 H600 V595" fill="none" stroke="#477c9e" stroke-width="4"/>
+<rect x="330" y="595" width="540" height="70" rx="14" fill="#e8eaf6" stroke="#5965a8" stroke-width="3"/>
+<text x="600" y="625" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#29345c">Czy wynik pasuje do ekspozycji i objawów?</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="17" fill="#29345c">Dodatni wynik nie oznacza automatycznie alergii klinicznej</text>
+</svg>
